@@ -1,268 +1,260 @@
 {
-  "as_of": "2026-11-30T09:38:29Z",
-  "provider": "claude-routine",
-  "model": "claude-session",
-  "depth": "full-text",
-  "articles_read": 45,
-  "read_urls": [
-    "https://mettisglobal.news/Attock-Cement-officially-changes-name-to-Falcon-Cement-65325",
-    "https://mettisglobal.news/Crude-Falls-Cracks-Stay-65323",
-    "https://mettisglobal.news/FFC-raises-Sona-Urea-prices-by-Rs16-per-50kg-bag-65316",
-    "https://mettisglobal.news/Finance-Minister-calls-for-tech-skills-enabling-ecosystem-for-youth-65315",
-    "https://mettisglobal.news/HTL-board-approves-demerger-reorganization-of-subsidiaries-65318",
-    "https://mettisglobal.news/Inflation-projected-at-910-in-November-FY27-65321",
-    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65311",
-    "https://mettisglobal.news/Oil-heads-for-20-monthly-drop-amid-Middle-East-tensions-65320",
-    "https://mettisglobal.news/PIA-sets-sights-on-50aircraft-order-in-2027-65310",
-    "https://mettisglobal.news/SBP-to-issue-Rs100-commemorative-coin-for-Akhuwats-silver-jubilee-65324",
-    "https://mettisglobal.news/SS-Oil-Mills-proposes-Rs380m-investment-in-associated-company-65326",
-    "https://mettisglobal.news/SSGC-quarterly-profit-falls-25-to-Rs589m-65322",
-    "https://mettisglobal.news/Senator-Aurangzeb-urges-development-of-bankable-climate-projects-to-attract-capital-65312",
-    "https://mettisglobal.news/Shabbir-Tiles-to-close-Landhi-plant-on-low-demand-65317",
-    "https://mettisglobal.news/THCCL-1QFY27-profit-holds-steady-at-Rs639m-65319",
-    "https://www.brecorder.com/news/40451270/alaska-tsunami-advisory-lifted-after-powerful-75-magnitude-offshore-quake",
-    "https://www.brecorder.com/news/40451271/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data",
-    "https://www.brecorder.com/news/40451272/psx-volatility-at-bourse-kse-100-down-nearly-300-points",
-    "https://www.brecorder.com/news/40451273/shabbir-tiles-to-shut-karachi-plant-amid-energy-freight-pressures",
-    "https://www.brecorder.com/news/40451274/chinese-banks-to-cut-rate-on-interbank-demand-deposits-sources-say",
-    "https://www.brecorder.com/news/40451275/australia-shares-ends-at-two-week-high-rbas-bullock-in-focus",
-    "https://www.brecorder.com/news/40451276/india-bonds-sink-as-traders-fear-larger-move-in-rbi-policy",
-    "https://www.brecorder.com/news/40451277/palm-oil-slips-as-weaker-crude-ample-supplies-outweigh-soyoil-support",
-    "https://www.brecorder.com/news/40451278/govt-unveils-roadmap-to-boost-shrimp-exports-to-1075mn",
-    "https://www.brecorder.com/news/40451279/japans-nikkei-rises-as-ai-shares-domestic-demand-plays-rally",
-    "https://www.brecorder.com/news/40451280/india-46-for-one-at-tea-need-372-runs-to-win-second-test-v-new-zealand",
-    "https://www.brecorder.com/news/40451281/kuwait-offers-more-december-naphtha-in-fob-tender-document-shows",
-    "https://www.brecorder.com/news/40451282/chinas-factory-sector-stays-in-reverse-contracts-for-fourth-time-in-five-months",
-    "https://www.brecorder.com/news/40451283/boj-chief-signals-strong-chance-of-december-rate-hike",
-    "https://www.brecorder.com/news/40451284/china-stocks-pause-after-beijing-pledge-drives-700-billion-rally",
-    "https://www.brecorder.com/news/40451285/wheat-rises-on-supply-woes-firm-demand",
-    "https://www.brecorder.com/news/40451286/chinas-yuan-hovers-at-4-week-high-set-for-5th-straight-monthly-rise",
-    "https://www.brecorder.com/news/40451287/copper-edges-higher-but-heads-for-worst-month-in-15-years",
-    "https://www.brecorder.com/news/40451288/sbp-to-issue-rs100-coin-to-honour-25-years-of-akhuwat",
-    "https://www.brecorder.com/news/40451289/thai-bahtus-dollar-weaker-on-monday",
-    "https://www.brecorder.com/news/40451290/sngpl-to-set-up-lpg-storage-bottling-plant",
-    "https://www.brecorder.com/news/40451291/trump-says-spain-has-chance-to-be-great-again-after-rights-election-win",
-    "https://www.brecorder.com/news/40451292/venezuela-forms-worlds-largest-marching-band-with-13000-members",
-    "https://www.brecorder.com/news/40451293/musetti-guides-italy-past-alcarazs-spain-to-davis-cup-glory",
-    "https://www.brecorder.com/news/40451294/raphinha-hat-trick-helps-liga-leaders-barca-thrash-depor",
-    "https://www.brecorder.com/news/40451295/barcelonas-de-jong-suffers-another-injury-setback",
-    "https://www.brecorder.com/news/40451296/man-city-to-seek-explanation-from-pro-ref-after-contentious-arsenal-draw",
-    "https://www.brecorder.com/news/40451297/spains-sanchez-convenes-party-leadership-after-election-defeat",
-    "https://www.brecorder.com/news/40451298/european-shares-gain-on-tech-boost-spain-election-optimism",
-    "https://www.brecorder.com/news/40451299/pm-shehbaz-departs-for-russia-on-four-day-official-visit"
-  ],
-  "count": 4,
-  "ratings": {
-    "FFC": {
-      "rating": "positive",
-      "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.6,
-      "reason": "Urea price raised Rs16/bag effective Nov 28; direct margin uplift, small size",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/FFC-raises-Sona-Urea-prices-by-Rs16-per-50kg-bag-65316"
-      ]
-    },
-    "SNGP": {
-      "rating": "positive",
-      "horizon": "long_term",
-      "causality": "causal",
-      "confidence": 0.45,
-      "reason": "Board approved Rs1.7bn-paid-up LPG storage/bottling subsidiary; new revenue line, early stage",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40451290/sngpl-to-set-up-lpg-storage-bottling-plant"
-      ]
-    },
-    "SSGC": {
-      "rating": "negative",
-      "horizon": "single_session",
-      "causality": "causal",
-      "confidence": 0.65,
-      "reason": "1Q consolidated profit -25% YoY on lower other income, higher finance cost",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/SSGC-quarterly-profit-falls-25-to-Rs589m-65322"
-      ]
-    },
-    "THCCL": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "causal",
-      "confidence": 0.55,
-      "reason": "1QFY27 profit flat at Rs639m despite 11% sales drop; no surprise",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/THCCL-1QFY27-profit-holds-steady-at-Rs639m-65319"
-      ]
-    }
+ "as_of": "2026-12-01T04:39:24Z",
+ "provider": "claude-routine",
+ "model": "claude-session",
+ "depth": "full-text",
+ "articles_read": 55,
+ "read_urls": [
+  "https://mettisglobal.news/Asian-markets-open-December-on-positive-note-amid-AI-optimism-65344",
+  "https://mettisglobal.news/Attock-Cement-officially-changes-name-to-Falcon-Cement-65325",
+  "https://mettisglobal.news/Crude-Falls-Cracks-Stay-65323",
+  "https://mettisglobal.news/FFC-raises-Sona-Urea-prices-by-Rs16-per-50kg-bag-65316",
+  "https://mettisglobal.news/Four-refineries-sign-upgrade-agreements-PARCO-yet-to-sign-65338",
+  "https://mettisglobal.news/Gold-climbs-to-3659-amid-fragile-sentiment-65329",
+  "https://mettisglobal.news/Gold-price-in-Pakistan-rises-Rs1000-per-tola-65335",
+  "https://mettisglobal.news/Govt-targets-Rs250bn-Sukuk-purchase-through-Bai-Muajjal-auction-65340",
+  "https://mettisglobal.news/HTL-board-approves-demerger-reorganization-of-subsidiaries-65318",
+  "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65343",
+  "https://mettisglobal.news/NBP-issues-foreign-exchange-rates-65345",
+  "https://mettisglobal.news/OGRA-holds-public-hearing-on-SNGPL-review-petition-65331",
+  "https://mettisglobal.news/PLL-rejects-January-cargo-bids-ranging-up-to-2888MMBtu-65341",
+  "https://mettisglobal.news/PSX-Closing-Bell-Green-Goes-Missing-65333",
+  "https://mettisglobal.news/Pakistan-Bangladesh-sign-MoU-for-G2G-supply-of-essential-commodities-65334",
+  "https://mettisglobal.news/Pakistan-IFC-discuss-avenues-to-unlock-private-investment-65337",
+  "https://mettisglobal.news/Petrol-falls-to-Rs310-diesel-drops-to-Rs341-per-litre-65342",
+  "https://mettisglobal.news/SBPs-August-FX-purchases-slow-to-529m-65339",
+  "https://mettisglobal.news/SECP-secures-75-court-case-disposals-since-July-2026-65330",
+  "https://mettisglobal.news/SS-Oil-Mills-proposes-Rs380m-investment-in-associated-company-65326",
+  "https://mettisglobal.news/SSGC-quarterly-profit-falls-25-to-Rs589m-65322",
+  "https://mettisglobal.news/Shabbir-Tiles-to-close-Landhi-plant-on-low-demand-65317",
+  "https://mettisglobal.news/Single-digit-inflation-expected-to-hold-at-96-for-November-65328",
+  "https://mettisglobal.news/THCCL-1QFY27-profit-holds-steady-at-Rs639m-65319",
+  "https://mettisglobal.news/Unjustified-subsidies-tax-evasion-fuel-Pakistans-debt-burden-PM-65336",
+  "https://www.brecorder.com/news/40451398/pti-demands-details-of-foreign-visits-by-pm-maryam",
+  "https://www.brecorder.com/news/40451399/na-body-defers-pc-bill-till-next-meeting",
+  "https://www.brecorder.com/news/40451401/federal-govt-asks-provinces-to-freeze-properties-assets-of-amanullah",
+  "https://www.brecorder.com/news/40451402/arrest-of-pashtun-origin-citizens-panel-summons-nadra-chief-for-cnics-blockage",
+  "https://www.brecorder.com/news/40451403/cjp-launches-free-legal-aid-programme-for-underprivileged",
+  "https://www.brecorder.com/news/40451404/marginal-prices-stay-high",
+  "https://www.brecorder.com/news/40451405/25-years-of-akhuwat-services-sbp-to-issue-rs100-commemorative-coin",
+  "https://www.brecorder.com/news/40451407/cm-punjab-thanks-nobel-sustainability-trust-for-honour",
+  "https://www.brecorder.com/news/40451408/stakeholders-call-for-revising-tariff-formula-at-ogra-public-hearing",
+  "https://www.brecorder.com/news/40451409/halal-meat-icci-urges-govt-to-help-achieve-usd700m-export-target",
+  "https://www.brecorder.com/news/40451410/various-political-parties-pbc-condemns-raids-on-residences-offices-of-leaders-workers",
+  "https://www.brecorder.com/news/40451411/atc-orders-facilities-to-ex-cm-g-b-as-per-jails-rules",
+  "https://www.brecorder.com/news/40451412/detecting-substandard-drugs-drap-says-its-developing-software-based-monitoring-system",
+  "https://www.brecorder.com/news/40451413/plan-to-increase-shrimp-exports-finalised",
+  "https://www.brecorder.com/news/40451422/pa-passes-punjab-holy-quran-printing-and-recording-amendment-bill-2026",
+  "https://www.brecorder.com/news/40451425/jamshoro-coal-fired-power-plant-halt-demanded-over-unsafe-dumping",
+  "https://www.brecorder.com/news/40451430/ubl-and-visa-enter-into-strategic-growth-partnership",
+  "https://www.brecorder.com/news/40451496/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern",
+  "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
+  "https://www.brecorder.com/news/40451498/dollar-hovers-near-20-month-high-ahead-of-us-labour-data",
+  "https://www.brecorder.com/news/40451499/indian-rupee-likely-to-extend-rally-as-corporate-dollar-sales-bolster-inflows",
+  "https://www.brecorder.com/news/40451500/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment",
+  "https://www.brecorder.com/news/40451501/sheikh-hasina-says-ready-to-risk-death-cross-into-bangladesh-by-land-if-needed",
+  "https://www.brecorder.com/news/40451502/belarus-president-set-for-vietnam-visit-to-advance-strategic-partnership",
+  "https://www.brecorder.com/news/40451503/amazons-aws-unveils-new-software-bugfinder-at-annual-conference",
+  "https://www.brecorder.com/news/40451504/australia-imposes-1000-onshore-visa-fee-to-curb-migration-visa-overstays",
+  "https://www.brecorder.com/news/40451505/north-koreas-kim-jong-un-leaves-for-china-visit-kcna-reports",
+  "https://www.brecorder.com/news/40451506/japan-manufacturing-growth-picks-up-in-november-pmi-shows",
+  "https://www.brecorder.com/news/40451507/germany-to-fund-treatment-of-sick-and-injured-gaza-children-source-says",
+  "https://www.brecorder.com/news/40451508/lvmh-replaces-ceo-at-its-biggest-brand-louis-vuitton-as-sales-slide"
+ ],
+ "count": 9,
+ "ratings": {
+  "PRL": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.6,
+   "reason": "PRL signed upgrade agreement; ministry asks OGRA to settle refinery financial issues per policy",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Four-refineries-sign-upgrade-agreements-PARCO-yet-to-sign-65338"
+   ]
   },
-  "sectors": {
-    "Fertilizer": {
-      "rating": "positive",
-      "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.45,
-      "reason": "FFC urea price hike signals sector pricing power; peers may follow",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/FFC-raises-Sona-Urea-prices-by-Rs16-per-50kg-bag-65316"
-      ]
-    },
-    "Refinery": {
-      "rating": "positive",
-      "horizon": "multi_session",
-      "causality": "correlated",
-      "confidence": 0.4,
-      "reason": "Global refiners guide crack spreads high to mid-2027 even as crude eases",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Crude-Falls-Cracks-Stay-65323",
-        "https://www.brecorder.com/news/40451276/india-bonds-sink-as-traders-fear-larger-move-in-rbi-policy",
-        "https://mettisglobal.news/Oil-heads-for-20-monthly-drop-amid-Middle-East-tensions-65320"
-      ]
-    },
-    "Oil Marketing": {
-      "rating": "negative",
-      "horizon": "multi_session",
-      "causality": "correlated",
-      "confidence": 0.35,
-      "reason": "Crude down ~20% in November; inventory loss risk for OMCs",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Crude-Falls-Cracks-Stay-65323",
-        "https://www.brecorder.com/news/40451276/india-bonds-sink-as-traders-fear-larger-move-in-rbi-policy",
-        "https://mettisglobal.news/Oil-heads-for-20-monthly-drop-amid-Middle-East-tensions-65320"
-      ]
-    },
-    "Oil & Gas Exploration": {
-      "rating": "negative",
-      "horizon": "multi_session",
-      "causality": "correlated",
-      "confidence": 0.4,
-      "reason": "Brent heads for ~20% monthly drop; lower realised prices for E&Ps",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Crude-Falls-Cracks-Stay-65323",
-        "https://www.brecorder.com/news/40451276/india-bonds-sink-as-traders-fear-larger-move-in-rbi-policy",
-        "https://mettisglobal.news/Oil-heads-for-20-monthly-drop-amid-Middle-East-tensions-65320"
-      ]
-    },
-    "Gas Distribution": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "correlated",
-      "confidence": 0.3,
-      "reason": "SSGC profit fall vs SNGPL LPG expansion; company-specific, mixed",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40451290/sngpl-to-set-up-lpg-storage-bottling-plant",
-        "https://mettisglobal.news/SSGC-quarterly-profit-falls-25-to-Rs589m-65322"
-      ]
-    },
-    "Cement": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.3,
-      "reason": "Name change and flat peer results; no sector-wide mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Attock-Cement-officially-changes-name-to-Falcon-Cement-65325",
-        "https://mettisglobal.news/THCCL-1QFY27-profit-holds-steady-at-Rs639m-65319"
-      ]
-    },
-    "Cement/Conglomerate": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.25,
-      "reason": "ACPL rename and THCCL flat results; no sector mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Attock-Cement-officially-changes-name-to-Falcon-Cement-65325",
-        "https://mettisglobal.news/THCCL-1QFY27-profit-holds-steady-at-Rs639m-65319"
-      ]
-    },
-    "Islamic Banking": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.2,
-      "reason": "Commemorative coin and Indian bonds; no PSX bank mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40451288/sbp-to-issue-rs100-coin-to-honour-25-years-of-akhuwat",
-        "https://mettisglobal.news/SBP-to-issue-Rs100-commemorative-coin-for-Akhuwats-silver-jubilee-65324",
-        "https://www.brecorder.com/news/40451276/india-bonds-sink-as-traders-fear-larger-move-in-rbi-policy"
-      ]
-    },
-    "Logistics/Ports": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.2,
-      "reason": "Kuwaiti naphtha tender; no Pakistani port mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40451281/kuwait-offers-more-december-naphtha-in-fob-tender-document-shows"
-      ]
-    },
-    "Logistics/Transport": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.2,
-      "reason": "Tile plant shutdown cites freight costs; not about logistics firms",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40451273/shabbir-tiles-to-shut-karachi-plant-amid-energy-freight-pressures"
-      ]
-    },
-    "Technology/IT": {
-      "rating": "positive",
-      "horizon": "long_term",
-      "causality": "correlated",
-      "confidence": 0.3,
-      "reason": "Freelancer exports +47% YoY, govt tax relief stance; supportive backdrop",
-      "text_depth": "headline",
-      "sources": [
-        "https://www.dawn.com/news/2048013/freelancers-brought-in-760m-in-four-months-says-aurangzeb"
-      ]
-    },
-    "Technology/IT Exports": {
-      "rating": "positive",
-      "horizon": "long_term",
-      "causality": "correlated",
-      "confidence": 0.3,
-      "reason": "Freelancer earnings $760m in 4M, +47% YoY; supportive for IT exporters",
-      "text_depth": "headline",
-      "sources": [
-        "https://www.dawn.com/news/2048013/freelancers-brought-in-760m-in-four-months-says-aurangzeb"
-      ]
-    },
-    "Technology/Telecom": {
-      "rating": "neutral",
-      "horizon": "long_term",
-      "causality": "noise",
-      "confidence": 0.15,
-      "reason": "Opinion piece on digital usage gap; no mechanism",
-      "text_depth": "headline",
-      "sources": [
-        "https://www.dawn.com/news/2047965/bridging-digital-usage-gap"
-      ]
-    },
-    "Technology/Telecom Devices": {
-      "rating": "neutral",
-      "horizon": "long_term",
-      "causality": "noise",
-      "confidence": 0.15,
-      "reason": "Opinion piece on device affordability; no policy change",
-      "text_depth": "headline",
-      "sources": [
-        "https://www.dawn.com/news/2047965/bridging-digital-usage-gap"
-      ]
-    }
+  "CNERGY": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.6,
+   "reason": "CNERGY signed upgrade agreement; ministry asks OGRA to settle refinery financial issues per policy",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Four-refineries-sign-upgrade-agreements-PARCO-yet-to-sign-65338"
+   ]
+  },
+  "ATRL": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.6,
+   "reason": "ATRL signed upgrade agreement; ministry asks OGRA to settle refinery financial issues per policy",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Four-refineries-sign-upgrade-agreements-PARCO-yet-to-sign-65338"
+   ]
+  },
+  "NRL": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.6,
+   "reason": "NRL signed upgrade agreement; ministry asks OGRA to settle refinery financial issues per policy",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Four-refineries-sign-upgrade-agreements-PARCO-yet-to-sign-65338"
+   ]
+  },
+  "SNGP": {
+   "rating": "negative",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.4,
+   "reason": "Stakeholders urge OGRA to disallow Rs90bn SNGPL tariff claims; decision pending",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40451408/stakeholders-call-for-revising-tariff-formula-at-ogra-public-hearing",
+    "https://mettisglobal.news/OGRA-holds-public-hearing-on-SNGPL-review-petition-65331"
+   ]
+  },
+  "SSGC": {
+   "rating": "negative",
+   "horizon": "single_session",
+   "causality": "causal",
+   "confidence": 0.75,
+   "reason": "1QFY27 profit down 25% YoY to Rs589m on lower other income, higher finance cost",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/SSGC-quarterly-profit-falls-25-to-Rs589m-65322"
+   ]
+  },
+  "THCCL": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "causal",
+   "confidence": 0.6,
+   "reason": "1QFY27 profit flat at Rs639m, EPS unchanged; sales down 11%",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/THCCL-1QFY27-profit-holds-steady-at-Rs639m-65319"
+   ]
+  },
+  "FFC": {
+   "rating": "positive",
+   "horizon": "single_session",
+   "causality": "causal",
+   "confidence": 0.45,
+   "reason": "Small urea price hike of Rs16/bag effective Nov 28 lifts margins marginally",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/FFC-raises-Sona-Urea-prices-by-Rs16-per-50kg-bag-65316"
+   ]
+  },
+  "PIBTL": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
+   "confidence": 0.2,
+   "reason": "Headline only: PIBTL rebuts Jamshoro coal supply disruption concerns; no quantified impact",
+   "text_depth": "headline",
+   "sources": [
+    "https://www.dawn.com/news/2048288/pakistan-international-bulk-terminal-rejects-jamshoro-plants-concerns-over-coal-supply-disruption"
+   ]
   }
+ },
+ "sectors": {
+  "Refinery": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.6,
+   "reason": "Four refineries signed upgrade deals; ministry pushes OGRA to settle refinery financial issues",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Four-refineries-sign-upgrade-agreements-PARCO-yet-to-sign-65338"
+   ]
+  },
+  "Oil Marketing": {
+   "rating": "negative",
+   "horizon": "single_session",
+   "causality": "correlated",
+   "confidence": 0.35,
+   "reason": "Petrol Rs2, diesel Rs5 cut from Dec 1 implies minor inventory losses for OMCs",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Petrol-falls-to-Rs310-diesel-drops-to-Rs341-per-litre-65342"
+   ]
+  },
+  "Gas Distribution": {
+   "rating": "negative",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.4,
+   "reason": "Pushback at OGRA hearing seeks disallowing Rs90bn SNGPL claims; RLNG price up 10%",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40451408/stakeholders-call-for-revising-tariff-formula-at-ogra-public-hearing",
+    "https://mettisglobal.news/OGRA-holds-public-hearing-on-SNGPL-review-petition-65331",
+    "https://www.dawn.com/news/2048118/ogra-notifies-101pc-increase-in-rlng-price-for-november-due-to-higher-crude-prices"
+   ]
+  },
+  "Oil & Gas Exploration": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "correlated",
+   "confidence": 0.35,
+   "reason": "Brent ~$90.7 firm on Hormuz attacks supports E&P realisations",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40451496/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern"
+   ]
+  },
+  "Fertilizer": {
+   "rating": "positive",
+   "horizon": "single_session",
+   "causality": "causal",
+   "confidence": 0.4,
+   "reason": "FFC urea price increase signals pricing power across urea makers",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/FFC-raises-Sona-Urea-prices-by-Rs16-per-50kg-bag-65316"
+   ]
+  },
+  "Islamic Banking": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
+   "confidence": 0.3,
+   "reason": "Routine Rs250bn Bai Muajjal sukuk auction; no margin mechanism",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Govt-targets-Rs250bn-Sukuk-purchase-through-Bai-Muajjal-auction-65340"
+   ]
+  },
+  "Cement": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
+   "confidence": 0.3,
+   "reason": "Name change of ACPL and one flat result don't reprice the sector",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Attock-Cement-officially-changes-name-to-Falcon-Cement-65325",
+    "https://mettisglobal.news/THCCL-1QFY27-profit-holds-steady-at-Rs639m-65319"
+   ]
+  },
+  "Logistics/Ports": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "correlated",
+   "confidence": 0.25,
+   "reason": "LNG cargo bids rejected and Hormuz shipping risk; no direct port cash-flow mechanism",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/PLL-rejects-January-cargo-bids-ranging-up-to-2888MMBtu-65341"
+   ]
+  }
+ }
 }
