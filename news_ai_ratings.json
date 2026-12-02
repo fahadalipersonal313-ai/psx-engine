@@ -1,20 +1,21 @@
 {
-  "as_of": "2026-12-02T07:39:29Z",
+  "as_of": "2026-12-02T08:39:18Z",
   "provider": "claude-routine",
   "model": "claude-session",
   "depth": "full-text",
-  "articles_read": 50,
+  "articles_read": 49,
   "read_urls": [
     "https://mettisglobal.news/Asian-markets-rally-on-Wall-Street-gains-AI-stocks-extend-recovery-65371",
     "https://mettisglobal.news/Brazil-extends-cotton-RD-support-to-Pakistan-65372",
+    "https://mettisglobal.news/Business-outlook-turns-negative-as-inflation-returns-to-top-of-concerns-Gallup-65378",
     "https://mettisglobal.news/Diesel-price-drops-to-Rs340-petrol-remains-unchanged-65367",
     "https://mettisglobal.news/Dolmen-City-REIT-Abbott-Pakistan-join-MII30-65348",
+    "https://mettisglobal.news/FO-sales-lift-refinery-upliftment-to-993000-tons-in-November-65379",
     "https://mettisglobal.news/Gold-falls-to-3630-US-jobs-data-awaited-65354",
     "https://mettisglobal.news/Gold-price-in-Pakistan-falls-Rs1900-per-tola-65358",
     "https://mettisglobal.news/Govt-bets-on-PPPs-for-infrastructure-push-65376",
     "https://mettisglobal.news/Indus-Motor-Company-to-suspend-production-for-maintenance-65361",
     "https://mettisglobal.news/KMI-All-Share-Islamic-Index-cut-to-297-companies-65347",
-    "https://mettisglobal.news/Karandaaz-Pakistan-IFC-join-hands-to-widen-MSME-access-to-finance-65364",
     "https://mettisglobal.news/Kia-offers-18month-instalment-plan-with-50-down-payment-65374",
     "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65368",
     "https://mettisglobal.news/NBP-issues-foreign-exchange-rates-65370",
@@ -23,15 +24,6 @@
     "https://mettisglobal.news/Oxford-names-Slopaganda-Word-of-the-Year-2026-65375",
     "https://mettisglobal.news/PSX-Closing-Bell-The-Upside-Takes-Over-65362",
     "https://mettisglobal.news/Pakistan-Russia-agree-to-expand-ties-across-key-sectors-65373",
-    "https://mettisglobal.news/SIFC-promotes-agriculture-investment-at-FoodAg-2026-65357",
-    "https://mettisglobal.news/Warren-Buffett-legendary-investor-who-built-Berkshire-Hathaway-dies-at-96-65369",
-    "https://www.brecorder.com/news/40451700/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk",
-    "https://www.brecorder.com/news/40451701/indian-shares-set-for-a-muted-start-as-higher-crude-us-yields-weigh",
-    "https://www.brecorder.com/news/40451702/thai-court-upholds-acquittal-of-ex-pm-thaksin-in-royal-insult-case",
-    "https://www.brecorder.com/news/40451703/firmer-dollar-rbis-partial-easing-of-fx-measures-may-temper-indian-rupee-rally",
-    "https://www.brecorder.com/news/40451704/canada-eyes-g20-summit-as-window-for-us-tariff-deal-globe-and-mail-says",
-    "https://www.brecorder.com/news/40451705/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets",
-    "https://www.brecorder.com/news/40451706/us-lawmakers-say-nvidias-huang-was-evasive-after-denying-sharing-secrets",
     "https://www.brecorder.com/news/40451707/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports",
     "https://www.brecorder.com/news/40451708/south-korea-to-introduce-public-ai-service-on-december-15-minister-says",
     "https://www.brecorder.com/news/40451709/us-house-approves-bill-to-force-release-of-more-epstein-files",
@@ -54,27 +46,45 @@
     "https://www.brecorder.com/news/40451726/copper-nudges-higher-on-tight-stocks-in-china-strong-dollar-caps-gains",
     "https://www.brecorder.com/news/40451727/china-stocks-consolidate-as-investors-assess-beijings-pledge-to-support-market",
     "https://www.brecorder.com/news/40451728/tributes-pour-in-for-warren-buffett-after-legendary-investor-dies",
-    "https://www.brecorder.com/news/40451729/india-bonds-fall-as-treasury-selloff-adds-to-caution-before-rbi-decision"
+    "https://www.brecorder.com/news/40451729/india-bonds-fall-as-treasury-selloff-adds-to-caution-before-rbi-decision",
+    "https://www.brecorder.com/news/40451730/yuan-slips-against-dollar-climbs-to-strongest-trade-weighted-level-since-2022",
+    "https://www.brecorder.com/news/40451731/australia-nz-dollars-lag-as-us-yields-climb-gdp-disappoints",
+    "https://www.brecorder.com/news/40451732/japans-nikkei-climbs-to-near-3-week-high-as-ai-stocks-gain",
+    "https://www.brecorder.com/news/40451733/security-forces-kill-16-terrorists-in-balochistan-operations-ispr",
+    "https://www.brecorder.com/news/40451734/moitt-finalises-draft-telecom-competition-rules-sends-them-to-ccp-for-scrutiny",
+    "https://www.brecorder.com/news/40451735/china-north-korea-agree-to-tighten-ties-on-historic-kim-visit-xi",
+    "https://www.brecorder.com/news/40451736/pakistans-trade-deficit-surges-33-yoy-to-29bn-in-november-2025"
   ],
-  "count": 3,
+  "count": 5,
   "ratings": {
-    "DCR": {
+    "ATRL": {
       "rating": "positive",
       "horizon": "multi_session",
       "causality": "causal",
-      "confidence": 0.45,
-      "reason": "Added to MII30 Islamic index from Dec 1; index-tracking Shariah fund demand",
+      "confidence": 0.55,
+      "reason": "5MFY27 refinery upliftment +22.7% YoY on FO demand; ATRL named an outperformer",
       "text_depth": "full",
       "sources": [
-        "https://mettisglobal.news/Dolmen-City-REIT-Abbott-Pakistan-join-MII30-65348"
+        "https://mettisglobal.news/FO-sales-lift-refinery-upliftment-to-993000-tons-in-November-65379"
+      ]
+    },
+    "CNERGY": {
+      "rating": "positive",
+      "horizon": "multi_session",
+      "causality": "causal",
+      "confidence": 0.5,
+      "reason": "5MFY27 refinery upliftment +22.7% YoY on FO demand; CNERGY named an outperformer",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/FO-sales-lift-refinery-upliftment-to-993000-tons-in-November-65379"
       ]
     },
     "KEL": {
       "rating": "negative",
-      "horizon": "multi_session",
+      "horizon": "single_session",
       "causality": "causal",
-      "confidence": 0.55,
-      "reason": "Dropped from MII30 and KMI All Share from Dec 1; Shariah funds must exit",
+      "confidence": 0.4,
+      "reason": "Dropped from MII30 and KMI All Share effective Dec 1; Shariah fund selling, partly priced",
       "text_depth": "full",
       "sources": [
         "https://mettisglobal.news/Dolmen-City-REIT-Abbott-Pakistan-join-MII30-65348",
@@ -83,10 +93,21 @@
     },
     "PAEL": {
       "rating": "negative",
-      "horizon": "multi_session",
+      "horizon": "single_session",
       "causality": "causal",
-      "confidence": 0.45,
-      "reason": "Dropped from MII30 from Dec 1; index-fund selling pressure",
+      "confidence": 0.35,
+      "reason": "Dropped from MII30 effective Dec 1; Islamic index fund outflow, partly priced",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/Dolmen-City-REIT-Abbott-Pakistan-join-MII30-65348"
+      ]
+    },
+    "DCR": {
+      "rating": "positive",
+      "horizon": "single_session",
+      "causality": "causal",
+      "confidence": 0.35,
+      "reason": "Added to MII30 effective Dec 1; Islamic index fund inflow, partly priced",
       "text_depth": "full",
       "sources": [
         "https://mettisglobal.news/Dolmen-City-REIT-Abbott-Pakistan-join-MII30-65348"
@@ -94,27 +115,36 @@
     }
   },
   "sectors": {
-    "Oil Marketing": {
-      "rating": "negative",
+    "Refinery": {
+      "rating": "positive",
       "horizon": "multi_session",
       "causality": "causal",
       "confidence": 0.5,
-      "reason": "Nov OMC volumes -1% YoY, -5% MoM, diesel -9% YoY; weaker volume-driven earnings",
+      "reason": "Upliftment +22.7% YoY in 5MFY27, FO up; Brent +4% supports inventory gains",
       "text_depth": "full",
       "sources": [
-        "https://mettisglobal.news/OMC-sales-decline-1-YoY-to-over-1m-tons-in-Nov26-65377"
+        "https://mettisglobal.news/FO-sales-lift-refinery-upliftment-to-993000-tons-in-November-65379",
+        "https://mettisglobal.news/OMC-sales-decline-1-YoY-to-over-1m-tons-in-Nov26-65377",
+        "https://www.brecorder.com/news/40451716/pakistan-inflation-would-have-been-3-without-gulf-war-says-pm-shehbaz",
+        "https://www.dawn.com/news/2048466/psx-bounces-back-after-overnight-losses",
+        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65368",
+        "https://www.dawn.com/news/2048470/oil-surges-4pc-as-demand-rebounds"
       ]
     },
-    "Refinery": {
-      "rating": "neutral",
-      "horizon": "multi_session",
-      "causality": "correlated",
-      "confidence": 0.3,
-      "reason": "Diesel demand -9% YoY offsets inventory gains from Brent +4%",
+    "Oil Marketing": {
+      "rating": "negative",
+      "horizon": "single_session",
+      "causality": "causal",
+      "confidence": 0.45,
+      "reason": "Nov OMC volumes -1% YoY, -5% MoM, diesel -9% YoY; weaker volumes hit margins",
       "text_depth": "full",
       "sources": [
+        "https://mettisglobal.news/FO-sales-lift-refinery-upliftment-to-993000-tons-in-November-65379",
         "https://mettisglobal.news/OMC-sales-decline-1-YoY-to-over-1m-tons-in-Nov26-65377",
-        "https://www.dawn.com/news/2048470/oil-surges-4pc-as-demand-rebounds"
+        "https://www.brecorder.com/news/40451716/pakistan-inflation-would-have-been-3-without-gulf-war-says-pm-shehbaz",
+        "https://www.brecorder.com/news/40451713/psx-stocks-surge-kse-100-up-200-points",
+        "https://www.dawn.com/news/2048466/psx-bounces-back-after-overnight-losses",
+        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65368"
       ]
     },
     "Oil & Gas Exploration": {
@@ -122,32 +152,46 @@
       "horizon": "multi_session",
       "causality": "causal",
       "confidence": 0.5,
-      "reason": "Brent +4% to ~$94 on Hormuz risk lifts oil-linked E&P realised prices",
+      "reason": "Brent +4% to $94 on Hormuz risk lifts realised oil prices for E&Ps",
       "text_depth": "full",
       "sources": [
-        "https://www.dawn.com/news/2048470/oil-surges-4pc-as-demand-rebounds",
-        "https://www.brecorder.com/news/40451716/pakistan-inflation-would-have-been-3-without-gulf-war-says-pm-shehbaz"
+        "https://www.brecorder.com/news/40451716/pakistan-inflation-would-have-been-3-without-gulf-war-says-pm-shehbaz",
+        "https://www.dawn.com/news/2048466/psx-bounces-back-after-overnight-losses",
+        "https://www.dawn.com/news/2048470/oil-surges-4pc-as-demand-rebounds"
       ]
     },
-    "Auto Assembler": {
-      "rating": "negative",
+    "Technology/Telecom": {
+      "rating": "neutral",
       "horizon": "long_term",
       "causality": "causal",
       "confidence": 0.3,
-      "reason": "IMF objections pending on Auto Policy 2026-31 threaten protection; early stage",
-      "text_depth": "headline",
+      "reason": "Draft telecom competition rules sent to CCP; roaming duty on dominant players, early stage",
+      "text_depth": "full",
       "sources": [
-        "https://propakistani.pk/2026/12/02/govt-to-issue-final-response-to-imf-objections-before-approving-auto-policy-2026-31/"
+        "https://www.brecorder.com/news/40451734/moitt-finalises-draft-telecom-competition-rules-sends-them-to-ccp-for-scrutiny"
       ]
     },
-    "Textile": {
+    "Technology/Telecom Devices": {
       "rating": "neutral",
       "horizon": "long_term",
       "causality": "noise",
       "confidence": 0.2,
-      "reason": "Brazil cotton R&D offer is early-stage; Buffett obituary irrelevant",
+      "reason": "Telecom competition draft rules have no mechanism for device makers",
       "text_depth": "full",
       "sources": [
+        "https://www.brecorder.com/news/40451734/moitt-finalises-draft-telecom-competition-rules-sends-them-to-ccp-for-scrutiny"
+      ]
+    },
+    "Textile": {
+      "rating": "positive",
+      "horizon": "long_term",
+      "causality": "causal",
+      "confidence": 0.25,
+      "reason": "Brazil offers cotton R&D support and trade expansion; early-stage, no number",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451728/tributes-pour-in-for-warren-buffett-after-legendary-investor-dies",
+        "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96",
         "https://mettisglobal.news/Brazil-extends-cotton-RD-support-to-Pakistan-65372"
       ]
     },
@@ -156,77 +200,12 @@
       "horizon": "long_term",
       "causality": "noise",
       "confidence": 0.15,
-      "reason": "Only Buffett obituary and cotton R&D offer; no fibre mechanism",
+      "reason": "Buffett obituary and cotton R&D offer have no synthetic-fibre mechanism",
       "text_depth": "full",
       "sources": [
+        "https://www.brecorder.com/news/40451728/tributes-pour-in-for-warren-buffett-after-legendary-investor-dies",
+        "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96",
         "https://mettisglobal.news/Brazil-extends-cotton-RD-support-to-Pakistan-65372"
-      ]
-    },
-    "Cement": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "correlated",
-      "confidence": 0.25,
-      "reason": "Only market-wrap buying and index recomposition; no cement mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/PSX-Closing-Bell-The-Upside-Takes-Over-65362",
-        "https://mettisglobal.news/KMI-All-Share-Islamic-Index-cut-to-297-companies-65347"
-      ]
-    },
-    "Cement/Conglomerate": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "correlated",
-      "confidence": 0.2,
-      "reason": "Market-wrap mentions only; no sector mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/PSX-Closing-Bell-The-Upside-Takes-Over-65362"
-      ]
-    },
-    "Gas Distribution": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.2,
-      "reason": "Re1 diesel cut does not affect gas utility returns",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Diesel-price-drops-to-Rs340-petrol-remains-unchanged-65367"
-      ]
-    },
-    "Power Generation": {
-      "rating": "neutral",
-      "horizon": "long_term",
-      "causality": "noise",
-      "confidence": 0.2,
-      "reason": "Grid SCADA upgrade completed; no IPP cash-flow mechanism",
-      "text_depth": "headline",
-      "sources": [
-        "https://www.dawn.com/news/2048474/power-sector-monitoring-system-goes-live"
-      ]
-    },
-    "Fertilizer": {
-      "rating": "neutral",
-      "horizon": "long_term",
-      "causality": "noise",
-      "confidence": 0.15,
-      "reason": "Agri investment expo and index weights; no mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/SIFC-promotes-agriculture-investment-at-FoodAg-2026-65357"
-      ]
-    },
-    "Islamic Banking": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.15,
-      "reason": "Global gold move; no Islamic bank mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40451710/gold-drops-as-dollar-firms-us-jobs-data-in-focus"
       ]
     },
     "Logistics/Ports": {
@@ -234,21 +213,106 @@
       "horizon": "single_session",
       "causality": "noise",
       "confidence": 0.15,
-      "reason": "Black Sea strike and Hormuz shipping risk; no Pakistani port mechanism",
+      "reason": "Black Sea strikes and Hormuz shipping risk have no direct Pakistan port mechanism",
       "text_depth": "full",
       "sources": [
-        "https://www.brecorder.com/news/40451722/russia-says-it-struck-vessel-with-cargo-for-ukrainian-military-in-black-sea"
+        "https://www.brecorder.com/news/40451722/russia-says-it-struck-vessel-with-cargo-for-ukrainian-military-in-black-sea",
+        "https://www.dawn.com/news/2048470/oil-surges-4pc-as-demand-rebounds"
       ]
     },
     "Logistics/Transport": {
       "rating": "neutral",
       "horizon": "single_session",
       "causality": "noise",
-      "confidence": 0.1,
-      "reason": "Foreign war report; no domestic logistics mechanism",
+      "confidence": 0.15,
+      "reason": "Black Sea military strike report has no Pakistan transport mechanism",
       "text_depth": "full",
       "sources": [
         "https://www.brecorder.com/news/40451722/russia-says-it-struck-vessel-with-cargo-for-ukrainian-military-in-black-sea"
+      ]
+    },
+    "Cement": {
+      "rating": "positive",
+      "horizon": "single_session",
+      "causality": "correlated",
+      "confidence": 0.25,
+      "reason": "Cement among sectors bought in market rally; sentiment only, no fundamental news",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451713/psx-stocks-surge-kse-100-up-200-points",
+        "https://mettisglobal.news/PSX-Closing-Bell-The-Upside-Takes-Over-65362",
+        "https://mettisglobal.news/KMI-All-Share-Islamic-Index-cut-to-297-companies-65347"
+      ]
+    },
+    "Cement/Conglomerate": {
+      "rating": "positive",
+      "horizon": "single_session",
+      "causality": "correlated",
+      "confidence": 0.25,
+      "reason": "Cement buying in broad market rally; sentiment only",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451713/psx-stocks-surge-kse-100-up-200-points",
+        "https://mettisglobal.news/PSX-Closing-Bell-The-Upside-Takes-Over-65362",
+        "https://mettisglobal.news/KMI-All-Share-Islamic-Index-cut-to-297-companies-65347"
+      ]
+    },
+    "Auto Assembler": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "noise",
+      "confidence": 0.3,
+      "reason": "INDU routine annual plant maintenance Dec 10-29; market buying is sentiment only",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451713/psx-stocks-surge-kse-100-up-200-points",
+        "https://mettisglobal.news/Indus-Motor-Company-to-suspend-production-for-maintenance-65361"
+      ]
+    },
+    "Islamic Banking": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "noise",
+      "confidence": 0.15,
+      "reason": "Gold price drift has no mechanism for Islamic banks",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451710/gold-drops-as-dollar-firms-us-jobs-data-in-focus"
+      ]
+    },
+    "Gas Distribution": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "noise",
+      "confidence": 0.2,
+      "reason": "Re1 diesel price cut has no gas distribution mechanism",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65368",
+        "https://mettisglobal.news/Diesel-price-drops-to-Rs340-petrol-remains-unchanged-65367",
+        "https://www.dawn.com/news/2048352/govt-reduces-diesel-price-by-re1-per-litre-keeps-petrol-price-unchanged"
+      ]
+    },
+    "Power Generation": {
+      "rating": "neutral",
+      "horizon": "long_term",
+      "causality": "noise",
+      "confidence": 0.2,
+      "reason": "NGP SCADA-III grid monitoring live; no generation cash-flow mechanism",
+      "text_depth": "headline",
+      "sources": [
+        "https://www.dawn.com/news/2048474/power-sector-monitoring-system-goes-live"
+      ]
+    },
+    "Fertilizer": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "noise",
+      "confidence": 0.15,
+      "reason": "FFC only cited as largest MII30 weight; no sector mechanism",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/Dolmen-City-REIT-Abbott-Pakistan-join-MII30-65348"
       ]
     }
   }
