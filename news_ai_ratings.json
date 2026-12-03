@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T08:39:16Z",
+  "as_of": "2026-12-03T09:38:59Z",
   "provider": "claude-routine",
   "model": "claude-session",
   "depth": "full-text",
@@ -29,10 +29,6 @@
     "https://mettisglobal.news/Senator-Aurangzeb-arrives-in-Washington-set-to-meet-US-Treasury-IMF-65386",
     "https://mettisglobal.news/Senator-Aurangzeb-briefs-US-Treasury-on-tax-energy-and-privatization-reforms-65399",
     "https://mettisglobal.news/Trade-deficit-widens-45-YoY-to-4bn-in-November-65380",
-    "https://www.brecorder.com/news/40451881/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes",
-    "https://www.brecorder.com/news/40451882/death-toll-from-papua-riots-rises-to-10-officials-say",
-    "https://www.brecorder.com/news/40451883/bangladesh-ex-pm-hasina-defers-planned-homecoming-local-media-and-party-leader-say",
-    "https://www.brecorder.com/news/40451884/german-embassy-damaged-as-russia-pounds-ukraine-killing-at-least-21",
     "https://www.brecorder.com/news/40451885/taylor-swift-wins-hollywood-leadership-honor-with-oscar-in-sight",
     "https://www.brecorder.com/news/40451886/pakistans-ubl-launches-internal-investigation-amid-fincen-concerns-over-uae-operations",
     "https://www.brecorder.com/news/40451887/psx-selling-engulfs-bourse-kse-100-down-over-3000-points",
@@ -58,7 +54,11 @@
     "https://www.brecorder.com/news/40451907/pti-to-fully-participate-in-punjab-local-govt-elections-gohar-khan",
     "https://www.brecorder.com/news/40451908/pochettino-becomes-first-man-united-manager-in-105-years-to-lose-opening-three-league-games",
     "https://www.brecorder.com/news/40451909/haaland-reaches-100-home-goals-as-manchester-city-return-to-winning-ways",
-    "https://www.brecorder.com/news/40451910/pta-sets-conditions-for-foreign-airlines-satellite-broadband-services"
+    "https://www.brecorder.com/news/40451910/pta-sets-conditions-for-foreign-airlines-satellite-broadband-services",
+    "https://www.brecorder.com/news/40451911/do-not-ignore-this-big-tech-warns-world-to-adopt-advanced-encryption-as-ai-advances",
+    "https://www.brecorder.com/news/40451912/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz-fars-reports",
+    "https://www.brecorder.com/news/40451913/european-shares-gain-on-industrials-tech-boost-ahead-of-huang-testimony-economic-data",
+    "https://www.brecorder.com/news/40451914/crypto-prices-sink-as-us-tech-companies-sound-quantum-security-alarm"
   ],
   "count": 2,
   "ratings": {
@@ -71,7 +71,8 @@
       "text_depth": "full",
       "sources": [
         "https://mettisglobal.news/Air-Link-completes-1MW-solar-installation-at-Lahore-facilities-65410",
-        "https://www.brecorder.com/news/40451903/airlink-installs-1-mw-solar-system-at-lahore-plants"
+        "https://www.brecorder.com/news/40451903/airlink-installs-1-mw-solar-system-at-lahore-plants",
+        "https://mettisglobal.news/Petrol-up-Rs2litre-diesel-price-unchanged-65396"
       ]
     },
     "MARI": {
@@ -87,26 +88,53 @@
     }
   },
   "sectors": {
-    "Oil & Gas Exploration": {
-      "rating": "positive",
-      "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.5,
-      "reason": "Brent ~$95 after third day of gains on Iranian tanker attacks lifts E&P realised prices",
+    "Technology/Telecom": {
+      "rating": "neutral",
+      "horizon": "long_term",
+      "causality": "correlated",
+      "confidence": 0.25,
+      "reason": "FY26 record Rs1.3tr telecom revenue is backward-looking; PTA 5-year plan lacks numbers",
       "text_depth": "full",
       "sources": [
-        "https://mettisglobal.news/Oil-rises-for-third-day-on-Middle-East-supply-concerns-65406"
+        "https://www.brecorder.com/news/40451910/pta-sets-conditions-for-foreign-airlines-satellite-broadband-services",
+        "https://propakistani.pk/2026/12/03/pakistans-fiber-expansion-held-back-by-75-of-telecom-infrastructure-companies/",
+        "https://www.dawn.com/news/2048712/pta-unveils-five-year-plan-to-modernise-regulatory-licensing-and-spectrum-frameworks"
       ]
     },
-    "Oil Marketing": {
-      "rating": "positive",
-      "horizon": "single_session",
-      "causality": "causal",
-      "confidence": 0.4,
-      "reason": "Petrol ex-depot +Rs2/litre from Dec 3 gives OMCs small inventory gains; diesel unchanged",
+    "Technology/Telecom Devices": {
+      "rating": "neutral",
+      "horizon": "multi_session",
+      "causality": "correlated",
+      "confidence": 0.2,
+      "reason": "PTA in-flight broadband rules and five-year plan; no device-maker cash-flow mechanism",
       "text_depth": "full",
       "sources": [
-        "https://mettisglobal.news/Petrol-up-Rs2litre-diesel-price-unchanged-65396"
+        "https://www.brecorder.com/news/40451910/pta-sets-conditions-for-foreign-airlines-satellite-broadband-services",
+        "https://propakistani.pk/2026/12/03/pakistans-fiber-expansion-held-back-by-75-of-telecom-infrastructure-companies/",
+        "https://www.dawn.com/news/2048712/pta-unveils-five-year-plan-to-modernise-regulatory-licensing-and-spectrum-frameworks"
+      ]
+    },
+    "Fertilizer": {
+      "rating": "neutral",
+      "horizon": "long_term",
+      "causality": "correlated",
+      "confidence": 0.25,
+      "reason": "Pakistan-Russia $5bn-by-2030 trade goal and MoUs; no fertilizer-specific mechanism",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/Pakistan-Russia-target-5bn-bilateral-trade-by-2030-65408",
+        "https://mettisglobal.news/PSX-recomposes-KMI30-index-with-five-incoming-five-outgoing-companies-65400"
+      ]
+    },
+    "Pharmaceuticals": {
+      "rating": "neutral",
+      "horizon": "long_term",
+      "causality": "correlated",
+      "confidence": 0.25,
+      "reason": "Pakistan-Russia MoUs include pharma; early-stage, no quantified export or pricing effect",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/Pakistan-Russia-target-5bn-bilateral-trade-by-2030-65408"
       ]
     },
     "Refinery": {
@@ -117,9 +145,136 @@
       "reason": "Temporary MS pricing kept to Dec 31, refiners remit differential levy; offsets higher crude/petrol",
       "text_depth": "full",
       "sources": [
-        "https://mettisglobal.news/Govt-extends-temporary-petrol-pricing-arrangement-until-Dec-31-65387",
+        "https://www.brecorder.com/news/40451896/india-bonds-steady-before-rbi-policy-verdict",
+        "https://mettisglobal.news/Oil-rises-for-third-day-on-Middle-East-supply-concerns-65406",
+        "https://mettisglobal.news/Pakistan-Russia-offer-major-opportunities-in-solar-AI-and-hydropower-PM-Shehbaz-65402",
+        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65397",
+        "https://www.dawn.com/news/2048679/profit-taking-drags-psx-into-red",
+        "https://mettisglobal.news/Petrol-up-Rs2litre-diesel-price-unchanged-65396"
+      ]
+    },
+    "Oil Marketing": {
+      "rating": "positive",
+      "horizon": "single_session",
+      "causality": "causal",
+      "confidence": 0.4,
+      "reason": "Petrol ex-depot +Rs2/litre from Dec 3 gives OMCs small inventory gains; diesel unchanged",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451896/india-bonds-steady-before-rbi-policy-verdict",
+        "https://mettisglobal.news/Oil-rises-for-third-day-on-Middle-East-supply-concerns-65406",
+        "https://mettisglobal.news/Pakistan-Russia-offer-major-opportunities-in-solar-AI-and-hydropower-PM-Shehbaz-65402",
+        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65397",
+        "https://www.dawn.com/news/2048679/profit-taking-drags-psx-into-red",
+        "https://mettisglobal.news/Petrol-up-Rs2litre-diesel-price-unchanged-65396"
+      ]
+    },
+    "Oil & Gas Exploration": {
+      "rating": "positive",
+      "horizon": "multi_session",
+      "causality": "causal",
+      "confidence": 0.5,
+      "reason": "Brent ~$95 after third day of gains on Iranian tanker attacks lifts E&P realised prices",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451896/india-bonds-steady-before-rbi-policy-verdict",
+        "https://mettisglobal.news/Oil-rises-for-third-day-on-Middle-East-supply-concerns-65406",
+        "https://mettisglobal.news/Pakistan-Russia-offer-major-opportunities-in-solar-AI-and-hydropower-PM-Shehbaz-65402",
+        "https://www.dawn.com/news/2048679/profit-taking-drags-psx-into-red"
+      ]
+    },
+    "Logistics/Ports": {
+      "rating": "neutral",
+      "horizon": "long_term",
+      "causality": "correlated",
+      "confidence": 0.25,
+      "reason": "Minister invites Saudi port/shipping investment; talks only, no deal or number",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451894/pakistan-ksa-discuss-investment-opportunities-in-maritime-sector"
+      ]
+    },
+    "Logistics/Transport": {
+      "rating": "neutral",
+      "horizon": "long_term",
+      "causality": "correlated",
+      "confidence": 0.2,
+      "reason": "Saudi maritime investment talks and BYD Hungary plant; no number or PSX-listed sponsor",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451894/pakistan-ksa-discuss-investment-opportunities-in-maritime-sector",
+        "https://www.brecorder.com/news/40451892/chinas-byd-to-increase-investment-in-hungary-expand-bus-factory"
+      ]
+    },
+    "Textile": {
+      "rating": "neutral",
+      "horizon": "multi_session",
+      "causality": "correlated",
+      "confidence": 0.25,
+      "reason": "Cotton arrivals +6% YoY to 5.43m bales eases local fibre supply slightly (headline)",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/Pakistan-Russia-offer-major-opportunities-in-solar-AI-and-hydropower-PM-Shehbaz-65402",
+        "https://propakistani.pk/2026/12/03/cotton-production-rises-6-as-sowing-falls-short-of-target/"
+      ]
+    },
+    "Islamic Banking": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "noise",
+      "confidence": 0.2,
+      "reason": "SBP routinely renews VIS/PACRA ECAI status; no change to bank capital or margins",
+      "text_depth": "full",
+      "sources": [
+        "https://propakistani.pk/2026/12/03/sbp-renews-vis-pacra-recognition-as-eligible-credit-rating-agencies/",
+        "https://mettisglobal.news/SBP-renews-ECAI-status-of-VIS-PACRA-till-end2026-65395"
+      ]
+    },
+    "Real Estate": {
+      "rating": "neutral",
+      "horizon": "long_term",
+      "causality": "correlated",
+      "confidence": 0.2,
+      "reason": "CDA begins regularising 160 illegal Islamabad societies; early stage, headline only",
+      "text_depth": "headline",
+      "sources": [
+        "https://propakistani.pk/2026/12/03/islamabads-illegal-housing-societies-could-soon-get-cda-approval/"
+      ]
+    },
+    "Textile/Synthetic Fibre": {
+      "rating": "neutral",
+      "horizon": "multi_session",
+      "causality": "correlated",
+      "confidence": 0.2,
+      "reason": "Higher cotton arrivals mildly compete with polyester fibre demand (headline)",
+      "text_depth": "headline",
+      "sources": [
+        "https://propakistani.pk/2026/12/03/cotton-production-rises-6-as-sowing-falls-short-of-target/"
+      ]
+    },
+    "Power Generation": {
+      "rating": "negative",
+      "horizon": "multi_session",
+      "causality": "causal",
+      "confidence": 0.3,
+      "reason": "NEPRA rejects advance fuel cost adjustment plan; delays cost recovery, liquidity risk (headline)",
+      "text_depth": "headline",
+      "sources": [
+        "https://www.dawn.com/news/2048713/nepra-blocks-power-divisions-advance-fuel-cost-adjustments"
+      ]
+    },
+    "Gas Distribution": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "correlated",
+      "confidence": 0.2,
+      "reason": "Petrol +Rs2/litre and MS pricing extension do not change gas utility tariffs or returns",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65397",
         "https://mettisglobal.news/Petrol-up-Rs2litre-diesel-price-unchanged-65396",
-        "https://mettisglobal.news/Oil-rises-for-third-day-on-Middle-East-supply-concerns-65406"
+        "https://www.dawn.com/news/2048567/govt-increases-petrol-price-by-rs2-per-litre-keeps-diesel-price-unchanged",
+        "https://mettisglobal.news/Govt-extends-temporary-petrol-pricing-arrangement-until-Dec-31-65387"
       ]
     },
     "Cement": {
@@ -142,63 +297,6 @@
       "text_depth": "full",
       "sources": [
         "https://mettisglobal.news/Cement-despatches-rise-2-YoY-to-4m-tons-in-November-65392"
-      ]
-    },
-    "Power Generation": {
-      "rating": "negative",
-      "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.3,
-      "reason": "NEPRA rejects advance fuel cost adjustment plan; delays cost recovery, liquidity risk (headline)",
-      "text_depth": "headline",
-      "sources": [
-        "https://www.dawn.com/news/2048713/nepra-blocks-power-divisions-advance-fuel-cost-adjustments",
-        "https://propakistani.pk/2026/12/03/nepra-sends-back-govts-plan-to-recover-fuel-costs/"
-      ]
-    },
-    "Technology/Telecom": {
-      "rating": "neutral",
-      "horizon": "long_term",
-      "causality": "correlated",
-      "confidence": 0.25,
-      "reason": "FY26 record Rs1.3tr telecom revenue is backward-looking; PTA 5-year plan lacks numbers",
-      "text_depth": "headline",
-      "sources": [
-        "https://www.dawn.com/news/2048712/pta-unveils-five-year-plan-to-modernise-regulatory-licensing-and-spectrum-frameworks",
-        "https://propakistani.pk/2026/12/03/pakistan-telecom-sector-revenue-tops-rs-1-3-trillion-in-fy2025-26/"
-      ]
-    },
-    "Fertilizer": {
-      "rating": "neutral",
-      "horizon": "long_term",
-      "causality": "correlated",
-      "confidence": 0.25,
-      "reason": "Pakistan-Russia $5bn-by-2030 trade goal and MoUs; no fertilizer-specific mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Pakistan-Russia-target-5bn-bilateral-trade-by-2030-65408"
-      ]
-    },
-    "Pharmaceuticals": {
-      "rating": "neutral",
-      "horizon": "long_term",
-      "causality": "correlated",
-      "confidence": 0.25,
-      "reason": "Pakistan-Russia MoUs include pharma; early-stage, no quantified export or pricing effect",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Pakistan-Russia-target-5bn-bilateral-trade-by-2030-65408"
-      ]
-    },
-    "Logistics/Ports": {
-      "rating": "neutral",
-      "horizon": "long_term",
-      "causality": "correlated",
-      "confidence": 0.25,
-      "reason": "Minister invites Saudi port/shipping investment; talks only, no deal or number",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40451894/pakistan-ksa-discuss-investment-opportunities-in-maritime-sector"
       ]
     }
   }
