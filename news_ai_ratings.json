@@ -1,20 +1,22 @@
 {
-  "as_of": "2026-12-03T04:39:07Z",
+  "as_of": "2026-12-03T05:38:48Z",
   "provider": "claude-routine",
   "model": "claude-session",
   "depth": "full-text",
-  "articles_read": 50,
+  "articles_read": 51,
   "read_urls": [
     "https://mettisglobal.news/ADB-approves-150m-loan-for-rural-water-and-sanitation-in-Sindh-65385",
     "https://mettisglobal.news/Asian-markets-rally-on-tech-gains-Nikkei-and-Kospi-lead-65403",
     "https://mettisglobal.news/BF-Biosciences-adds-4-products-to-diabetes-antiobesity-portfolio-65391",
+    "https://mettisglobal.news/Bitcoin-falls-below-60000-as-tech-jitters-spill-into-crypto-65405",
     "https://mettisglobal.news/Cement-despatches-rise-2-YoY-to-4m-tons-in-November-65392",
-    "https://mettisglobal.news/Gold-extends-losses-as-rate-hike-bets-weigh-65382",
+    "https://mettisglobal.news/Gold-climbs-to-3663-as-attention-shifts-to-US-payrolls-65404",
     "https://mettisglobal.news/Gold-price-in-Pakistan-falls-Rs2000-per-tola-65390",
     "https://mettisglobal.news/Govt-FBR-leather-industry-agree-to-continue-consultations-on-tax-issues-65394",
     "https://mettisglobal.news/Govt-extends-temporary-petrol-pricing-arrangement-until-Dec-31-65387",
     "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65397",
     "https://mettisglobal.news/NBP-issues-foreign-exchange-rates-65401",
+    "https://mettisglobal.news/Oil-rises-for-third-day-on-Middle-East-supply-concerns-65406",
     "https://mettisglobal.news/PSX-Closing-Bell-The-Downside-Diaries-65388",
     "https://mettisglobal.news/PSX-recomposes-KMI30-index-with-five-incoming-five-outgoing-companies-65400",
     "https://mettisglobal.news/Pakistan-Russia-offer-major-opportunities-in-solar-AI-and-hydropower-PM-Shehbaz-65402",
@@ -24,7 +26,6 @@
     "https://mettisglobal.news/Senator-Aurangzeb-arrives-in-Washington-set-to-meet-US-Treasury-IMF-65386",
     "https://mettisglobal.news/Senator-Aurangzeb-briefs-US-Treasury-on-tax-energy-and-privatization-reforms-65399",
     "https://mettisglobal.news/Trade-deficit-widens-45-YoY-to-4bn-in-November-65380",
-    "https://mettisglobal.news/US-moves-to-restrict-UBLs-UAE-branches-over-Iran-links-65393",
     "https://www.brecorder.com/news/40451844/3-children-martyred-10-injured-in-ied-blast",
     "https://www.brecorder.com/news/40451845/governors-rule-in-kp-to-remain-in-force-for-four-more-months-minister",
     "https://www.brecorder.com/news/40451846/business-community-opposes-pds-proposed-ffca-mechanism",
@@ -41,8 +42,6 @@
     "https://www.brecorder.com/news/40451857/governor-urges-youth-to-turn-quaid-e-azams-ideals-into-action",
     "https://www.brecorder.com/news/40451858/govt-accused-of-exploiting-security-economic-challenges-in-kp",
     "https://www.brecorder.com/news/40451859/hong-kong-ce-accords-warm-welcome-to-cm-maryam",
-    "https://www.brecorder.com/news/40451860/kati-for-extending-scope-of-economic-ties-with-russia",
-    "https://www.brecorder.com/news/40451861/lums-secures-grant-from-gates-foundation-to-set-up-global-edge-ai-lab",
     "https://www.brecorder.com/news/40451875/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries",
     "https://www.brecorder.com/news/40451876/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report",
     "https://www.brecorder.com/news/40451877/hawkish-fed-outlook-pickup-in-merchant-dollar-demand-to-weigh-on-indian-rupee",
@@ -54,7 +53,9 @@
     "https://www.brecorder.com/news/40451883/bangladesh-ex-pm-hasina-defers-planned-return-to-the-country-local-media-says",
     "https://www.brecorder.com/news/40451884/german-embassy-damaged-as-russia-pounds-ukraine-killing-at-least-21",
     "https://www.brecorder.com/news/40451885/taylor-swift-wins-hollywood-leadership-honor-with-oscar-in-sight",
-    "https://www.brecorder.com/news/40451886/pakistans-ubl-launches-internal-investigation-amid-fincen-concerns-over-uae-operations"
+    "https://www.brecorder.com/news/40451886/pakistans-ubl-launches-internal-investigation-amid-fincen-concerns-over-uae-operations",
+    "https://www.brecorder.com/news/40451887/",
+    "https://www.brecorder.com/news/40451888/aurangzeb-meets-us-treasury-secretary-discusses-economic-cooperation"
   ],
   "count": 1,
   "ratings": {
@@ -62,8 +63,8 @@
       "rating": "negative",
       "horizon": "multi_session",
       "causality": "causal",
-      "confidence": 0.35,
-      "reason": "NEPRA hearing pushes back on forward fuel-cost recovery; delays KE's fuel cost pass-through",
+      "confidence": 0.4,
+      "reason": "Nepra blocks/opposition to forward-looking FCA delays KE's fuel-cost recovery mechanism",
       "text_depth": "full",
       "sources": [
         "https://www.brecorder.com/news/40451846/business-community-opposes-pds-proposed-ffca-mechanism"
@@ -74,69 +75,200 @@
     "Oil & Gas Exploration": {
       "rating": "positive",
       "horizon": "multi_session",
-      "causality": "correlated",
-      "confidence": 0.35,
-      "reason": "Brent up third day to ~$95.5 on Gulf tanker attacks; lifts upstream realised prices",
+      "causality": "causal",
+      "confidence": 0.5,
+      "reason": "Brent ~$95 after third daily gain on Gulf tanker attacks lifts E&P realised prices",
       "text_depth": "full",
       "sources": [
-        "https://www.brecorder.com/news/40451875/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries"
+        "https://mettisglobal.news/Oil-rises-for-third-day-on-Middle-East-supply-concerns-65406",
+        "https://mettisglobal.news/Pakistan-Russia-offer-major-opportunities-in-solar-AI-and-hydropower-PM-Shehbaz-65402",
+        "https://www.brecorder.com/news/40451878/indian-shares-may-open-higher-after-2-day-losses-rbi-policy-awaited",
+        "https://www.brecorder.com/news/40451875/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries",
+        "https://www.dawn.com/news/2048679/profit-taking-drags-psx-into-red",
+        "https://mettisglobal.news/Petrol-up-Rs2litre-diesel-price-unchanged-65396"
       ]
     },
     "Refinery": {
-      "rating": "positive",
-      "horizon": "single_session",
+      "rating": "neutral",
+      "horizon": "multi_session",
       "causality": "correlated",
       "confidence": 0.3,
-      "reason": "Firm crude and Rs2 petrol hike support refinery inventory gains; temporary MS levy arrangement extended",
+      "reason": "Crude up on Gulf risk; margin effect unclear, MS pricing arrangement with levy extended",
       "text_depth": "full",
       "sources": [
+        "https://mettisglobal.news/Oil-rises-for-third-day-on-Middle-East-supply-concerns-65406",
+        "https://mettisglobal.news/Pakistan-Russia-offer-major-opportunities-in-solar-AI-and-hydropower-PM-Shehbaz-65402",
+        "https://www.brecorder.com/news/40451878/indian-shares-may-open-higher-after-2-day-losses-rbi-policy-awaited",
         "https://www.brecorder.com/news/40451875/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries",
-        "https://mettisglobal.news/Petrol-up-Rs2litre-diesel-price-unchanged-65396",
-        "https://mettisglobal.news/Govt-extends-temporary-petrol-pricing-arrangement-until-Dec-31-65387"
+        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65397",
+        "https://www.dawn.com/news/2048679/profit-taking-drags-psx-into-red"
       ]
     },
     "Oil Marketing": {
       "rating": "positive",
       "horizon": "single_session",
-      "causality": "correlated",
+      "causality": "causal",
       "confidence": 0.3,
-      "reason": "Rs2/litre petrol increase from Dec 3 gives OMCs small inventory gains",
+      "reason": "Petrol ex-depot +Rs2/litre, diesel flat: small inventory gains for OMCs",
       "text_depth": "full",
       "sources": [
-        "https://mettisglobal.news/Petrol-up-Rs2litre-diesel-price-unchanged-65396"
+        "https://mettisglobal.news/Oil-rises-for-third-day-on-Middle-East-supply-concerns-65406",
+        "https://mettisglobal.news/Pakistan-Russia-offer-major-opportunities-in-solar-AI-and-hydropower-PM-Shehbaz-65402",
+        "https://www.brecorder.com/news/40451878/indian-shares-may-open-higher-after-2-day-losses-rbi-policy-awaited",
+        "https://www.brecorder.com/news/40451875/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries",
+        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65397",
+        "https://www.dawn.com/news/2048679/profit-taking-drags-psx-into-red"
+      ]
+    },
+    "Gas Distribution": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "noise",
+      "confidence": 0.2,
+      "reason": "Petrol pricing stories carry no mechanism for gas utility cash flows",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65397",
+        "https://mettisglobal.news/Petrol-up-Rs2litre-diesel-price-unchanged-65396",
+        "https://www.dawn.com/news/2048567/govt-increases-petrol-price-by-rs2-per-litre-keeps-diesel-price-unchanged",
+        "https://mettisglobal.news/Govt-extends-temporary-petrol-pricing-arrangement-until-Dec-31-65387"
       ]
     },
     "Cement": {
       "rating": "positive",
       "horizon": "multi_session",
       "causality": "causal",
-      "confidence": 0.55,
-      "reason": "November despatches +2.3% YoY, domestic +2.8%, North +3.6%; modest volume growth",
+      "confidence": 0.6,
+      "reason": "APCMA Nov despatches +2.3% YoY, domestic +2.8%; exports -1%",
       "text_depth": "full",
       "sources": [
+        "https://www.brecorder.com/news/40451881/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes",
         "https://mettisglobal.news/Cement-despatches-rise-2-YoY-to-4m-tons-in-November-65392"
       ]
     },
-    "Food": {
-      "rating": "negative",
+    "Cement/Conglomerate": {
+      "rating": "positive",
       "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.35,
-      "reason": "FBR orders ghee/edible oil makers to install AI production monitoring by Dec 10; compliance and tax documentation cost",
+      "causality": "correlated",
+      "confidence": 0.45,
+      "reason": "Modest domestic cement volume growth in November supports cement-exposed groups",
       "text_depth": "full",
       "sources": [
-        "https://www.brecorder.com/news/40451847/installation-of-monitoring-system-fbr-gives-ghee-manufacturers-deadline"
+        "https://www.brecorder.com/news/40451881/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes",
+        "https://mettisglobal.news/Cement-despatches-rise-2-YoY-to-4m-tons-in-November-65392"
+      ]
+    },
+    "Power Generation": {
+      "rating": "neutral",
+      "horizon": "multi_session",
+      "causality": "correlated",
+      "confidence": 0.3,
+      "reason": "FFCA dispute concerns Disco/KE tariff recovery, not generator payments directly",
+      "text_depth": "full",
+      "sources": [
+        "https://www.dawn.com/news/2048713/nepra-blocks-power-divisions-advance-fuel-cost-adjustments",
+        "https://www.brecorder.com/news/40451846/business-community-opposes-pds-proposed-ffca-mechanism"
       ]
     },
     "Technology/Telecom": {
       "rating": "positive",
       "horizon": "long_term",
       "causality": "causal",
-      "confidence": 0.3,
-      "reason": "PTA five-year plan to modernise licensing and spectrum frameworks; early-stage, headline only",
+      "confidence": 0.25,
+      "reason": "PTA five-year plan to modernise licensing and spectrum; early stage, no figures",
       "text_depth": "headline",
       "sources": [
         "https://www.dawn.com/news/2048712/pta-unveils-five-year-plan-to-modernise-regulatory-licensing-and-spectrum-frameworks"
+      ]
+    },
+    "Technology/Telecom Devices": {
+      "rating": "neutral",
+      "horizon": "long_term",
+      "causality": "noise",
+      "confidence": 0.2,
+      "reason": "PTA regulatory plan headline has no clear device-maker mechanism",
+      "text_depth": "headline",
+      "sources": [
+        "https://www.dawn.com/news/2048712/pta-unveils-five-year-plan-to-modernise-regulatory-licensing-and-spectrum-frameworks"
+      ]
+    },
+    "Islamic Banking": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "noise",
+      "confidence": 0.2,
+      "reason": "Routine ECAI renewal and foreign central bank remarks; no sector mechanism",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451879/chinas-central-bank-to-assess-ai-impact-keep-policy-supportive-governor-says",
+        "https://mettisglobal.news/SBP-renews-ECAI-status-of-VIS-PACRA-till-end2026-65395"
+      ]
+    },
+    "Logistics/Ports": {
+      "rating": "neutral",
+      "horizon": "multi_session",
+      "causality": "correlated",
+      "confidence": 0.25,
+      "reason": "Gulf shipping attacks raise freight risk; direction for local ports unclear",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451875/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries"
+      ]
+    },
+    "Food": {
+      "rating": "negative",
+      "horizon": "multi_session",
+      "causality": "causal",
+      "confidence": 0.4,
+      "reason": "FBR orders AI production monitoring for ghee makers by Dec 10: tax capture/compliance cost",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451847/installation-of-monitoring-system-fbr-gives-ghee-manufacturers-deadline"
+      ]
+    },
+    "Textile": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "noise",
+      "confidence": 0.15,
+      "reason": "Buffett obituary and generic Pakistan-Russia remarks; no textile mechanism",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/Pakistan-Russia-offer-major-opportunities-in-solar-AI-and-hydropower-PM-Shehbaz-65402",
+        "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96"
+      ]
+    },
+    "Textile/Synthetic Fibre": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "noise",
+      "confidence": 0.1,
+      "reason": "Buffett obituary mentions textiles only historically",
+      "text_depth": "headline",
+      "sources": [
+        "https://www.dawn.com/news/2048503/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96"
+      ]
+    },
+    "Real Estate": {
+      "rating": "neutral",
+      "horizon": "long_term",
+      "causality": "noise",
+      "confidence": 0.15,
+      "reason": "ADB rural water loan in Sindh; no real-estate cash-flow mechanism",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40451848/adb-approves-usd150m-for-rural-water-hygiene-services-in-sindh"
+      ]
+    },
+    "Fertilizer": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "noise",
+      "confidence": 0.2,
+      "reason": "KMI30 recomposition affects single names (Fatima), not the fertilizer sector",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/PSX-recomposes-KMI30-index-with-five-incoming-five-outgoing-companies-65400"
       ]
     }
   }
