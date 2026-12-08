@@ -1,249 +1,253 @@
 {
-  "as_of": "2026-12-08T08:38:23Z",
-  "provider": "claude-routine",
-  "model": "claude-session",
-  "depth": "full-text",
-  "articles_read": 80,
-  "read_urls": [
-    "https://mettisglobal.news/Air-Link-rolls-out-all-11-AirV-electric-motorcycle-models-65500",
-    "https://mettisglobal.news/Apple-pay-goes-live-in-Pakistan-65503",
-    "https://mettisglobal.news/Asian-markets-slide-as-Japan-South-Korea-lead-losses-65496",
-    "https://mettisglobal.news/CCP-reduces-AlGhazi-Tractors-penalty-to-Rs15m-65478",
-    "https://mettisglobal.news/Collect-the-levy-keep-the-investor-65487",
-    "https://mettisglobal.news/ECNEC-greenlights-water-supply-wastewater-and-hydropower-projects-65495",
-    "https://mettisglobal.news/Gold-price-in-Pakistan-falls-Rs2600-per-tola-65474",
-    "https://mettisglobal.news/Gold-stays-flat-ahead-of-Fed-rate-decision-US-CPI-data-65501",
-    "https://mettisglobal.news/Govt-borrows-Rs963bn-debt-in-a-week-65481",
-    "https://mettisglobal.news/Hoechst-Pakistan-board-approves-acquisition-of-100-stake-in-Sante-Limited-65479",
-    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65492",
-    "https://mettisglobal.news/Macpac-Films-takes-next-step-in-CPP-capacity-expansion-65482",
-    "https://mettisglobal.news/Mobilink-Microfinance-revives-Apna-Bank-takeover-bid-65488",
-    "https://mettisglobal.news/Mobilink-Microfinance-withdraws-PAI-for-Apna-Microfinance-Bank-acquisition-65483",
-    "https://mettisglobal.news/NA-panel-seeks-realistic-export-roadmap-says-isolated-incentives-not-enough-65493",
-    "https://mettisglobal.news/NBP-issues-foreign-exchange-rates-65494",
-    "https://mettisglobal.news/OGRA-hears-SSGC-plea-on-revised-FY27-gas-price-65477",
-    "https://mettisglobal.news/Oil-falls-for-fourth-session-hovers-near-90-65502",
-    "https://mettisglobal.news/PM-orders-steps-to-ensure-smooth-wheat-and-flour-supply-65489",
-    "https://mettisglobal.news/PSX-Closing-Bell-The-Bears-Field-Day-65486",
-    "https://mettisglobal.news/Pakistan-markets-threeyear-rupeedenominated-bond-at-125-yield-65484",
-    "https://mettisglobal.news/Pakistan-raises-Rs130bn-through-debut-rupeedenominated-international-bond-at-125-65497",
-    "https://mettisglobal.news/Petrol-price-rises-Rs2-per-litre-diesel-unchanged-65491",
-    "https://mettisglobal.news/SECP-recovers-Rs5m-fine-from-Barwaqt-loan-app-operator-65490",
-    "https://mettisglobal.news/SHC-orders-SECP-to-call-Unity-Foods-EGM-appoint-auditors-65475",
-    "https://mettisglobal.news/SPSL-to-focus-on-restoring-volumes-cutting-debt-amid-challenging-outlook-65504",
-    "https://mettisglobal.news/Select-Technologies-goes-solar-to-cut-energy-costs-at-Lahore-plant-65498",
-    "https://propakistani.pk/2026/12/08/efu-life-introduces-a-new-way-to-experience-takaful-with-thrive/",
-    "https://propakistani.pk/2026/12/08/elon-musks-3-trillion-dream-falls-apart-as-tesla-spacex-merger-talks-collapse/",
-    "https://propakistani.pk/2026/12/08/fbi-praises-pakistans-cybercrime-agency-after-arrest-in-leakbase-case/",
-    "https://propakistani.pk/2026/12/08/gilgit-baltistan-to-get-its-first-electric-public-transport/",
-    "https://propakistani.pk/2026/12/08/lhc-directs-pemra-to-decide-on-ban-petition-against-dar-e-nijaat/",
-    "https://propakistani.pk/2026/12/08/new-rules-announced-for-sale-of-vapes-and-nicotine-products/",
-    "https://propakistani.pk/2026/12/08/pcb-allows-franchises-to-make-more-direct-signings-for-psl-12/",
-    "https://propakistani.pk/2026/12/08/six-months-jail-rs-100000-fine-punjabs-new-rules-for-unauthorized-gathering/",
-    "https://propakistani.pk/2026/12/08/this-rs-43000-phone-gets-one-of-xiaomis-biggest-flagship-features/",
-    "https://propakistani.pk/2026/12/08/unilever-pakistan-hosts-industry-convening-on-road-safety/",
-    "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
-    "https://www.brecorder.com/news/40452590/zelenskiy-to-visit-finland-for-summit-on-ukraines-civilian-defence",
-    "https://www.brecorder.com/news/40452591/thai-bahtus-dollar-stronger-on-tuesday",
-    "https://www.brecorder.com/news/40452592/australias-central-bank-holds-rates-policy-to-stay-restrictive",
-    "https://www.brecorder.com/news/40452593/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall",
-    "https://www.brecorder.com/news/40452594/japans-nikkei-falls-as-tech-shares-track-us-peer-weakness",
-    "https://www.brecorder.com/news/40452595/lionel-messi-says-he-must-take-future-year-by-year-as-he-seeks-to-rediscover-joy",
-    "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision",
-    "https://www.brecorder.com/news/40452597/aussie-dollar-near-one-year-low-after-rba-hold-fed-looms",
-    "https://www.brecorder.com/news/40452598/china-stocks-climb-on-politburo-stability-pledge-record-trade-surplus",
-    "https://www.brecorder.com/news/40452599/indian-rupee-draws-support-from-lower-oil-softer-dollar-traders-track-inflows",
-    "https://www.brecorder.com/news/40452600/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says",
-    "https://www.brecorder.com/news/40452601/russia-hits-mining-facility-in-ukraines-kryvyi-rih-defence-ministry-says",
-    "https://www.brecorder.com/news/40452602/west-indies-great-walsh-named-zimbabwe-mens-coach-houghton-takes-womens-job",
-    "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
-    "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan",
-    "https://www.brecorder.com/news/40452605/china-november-iron-ore-imports-post-annual-declines-for-a-third-month",
-    "https://www.brecorder.com/news/40452606/chinas-yuan-eases-ahead-of-fed-decision-shrugs-off-record-trade-surplus",
-    "https://www.brecorder.com/news/40452607/south-korea-shares-rise-on-dip-buying",
-    "https://www.brecorder.com/news/40452608/un-security-council-condemns-reko-diq-terrorist-attack",
-    "https://www.brecorder.com/news/40452609/australian-shares-pare-losses-after-rba-holds-rates-at-near-two-decade-high",
-    "https://www.brecorder.com/news/40452610/australia-dollar-hits-one-year-low-as-market-brings-forward-rate-cuts",
-    "https://www.brecorder.com/news/40452611/south-african-rand-treads-water-as-focus-turns-to-fed-decision",
-    "https://www.brecorder.com/news/40452612/renault-india-hikes-vehicle-prices-by-up-to-35",
-    "https://www.brecorder.com/news/40452613/pm-shehbaz-his-australian-counterpart-discuss-reko-diq-attack-security-of-foreign-nationals",
-    "https://www.brecorder.com/news/40452614/chinese-experts-installed-machinery-at-iranian-factory-run-by-us-sanctioned-aerospace-firm-sources-say",
-    "https://www.brecorder.com/news/40452615/tom-cruise-plans-golden-globes-return-five-years-after-his-protest",
-    "https://www.brecorder.com/news/40452616/cummins-says-players-may-have-to-agree-to-disagree-over-sandpapergate",
-    "https://www.brecorder.com/news/40452617/mariah-carey-wins-attorneys-fees-in-all-i-want-for-christmas-is-you-case",
-    "https://www.brecorder.com/news/40452618/doha-says-iran-targeted-one-of-its-lng-tankers-in-hostile-act",
-    "https://www.dawn.com/news/2049628/psx-opens-week-in-red-declines-by-1900-points",
-    "https://www.dawn.com/news/2049650/industrial-tariff-expected-to-reduce-in-next-2-3-months-power-minister",
-    "https://www.dawn.com/news/2049658/tesla-spacex-call-off-merger-talks-over-valuation-deadlock",
-    "https://www.dawn.com/news/2049676/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-price-unchanged",
-    "https://www.dawn.com/news/2049769/quetta-traders-discuss-business-scope-in-russia",
-    "https://www.dawn.com/news/2049783/global-goods-trade-to-exceed-31tr",
-    "https://www.dawn.com/news/2049785/steps-to-boost-agriculture-competitiveness-discussed",
-    "https://www.dawn.com/news/2049788/saudi-arabias-public-investment-fund-launches-logistics-firm",
-    "https://www.dawn.com/news/2049789/high-energy-costs-expensive-financing-hit-export-growth",
-    "https://www.dawn.com/news/2049804/us-ai-giants-join-top-arms-makers-amid-record-sales-sipri",
-    "https://www.dawn.com/news/2049823/govt-seeks-up-to-500m-through-rupee-linked-bond",
-    "https://www.dawn.com/news/2049830/private-sector-credit-doubles-but-remains-insufficient-to-boost-economy",
-    "https://www.dawn.com/news/2049858/apple-pay-launches-in-pakistan-as-country-moves-towards-cashless-economy"
-  ],
-  "count": 4,
-  "ratings": {
-    "FABL": {
-      "rating": "neutral",
-      "horizon": "long_term",
-      "causality": "correlated",
-      "confidence": 0.3,
-      "reason": "Among first Apple Pay issuers; small fee/deposit upside, not material near term",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan"
-      ]
-    },
-    "MEBL": {
-      "rating": "neutral",
-      "horizon": "long_term",
-      "causality": "correlated",
-      "confidence": 0.3,
-      "reason": "Among first Apple Pay issuers; small fee/deposit upside, not material near term",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan"
-      ]
-    },
-    "AIRLINK": {
-      "rating": "positive",
-      "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.5,
-      "reason": "All 11 AirV e-bike models supplied, 50+ dealer network built: new revenue line now live",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Air-Link-rolls-out-all-11-AirV-electric-motorcycle-models-65500",
-        "https://mettisglobal.news/Select-Technologies-goes-solar-to-cut-energy-costs-at-Lahore-plant-65498"
-      ]
-    },
-    "SSGC": {
-      "rating": "neutral",
-      "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.35,
-      "reason": "OGRA heard FY27 revenue-requirement review (Rs2,060.84/MMBTU sought); decision pending",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/OGRA-hears-SSGC-plea-on-revised-FY27-gas-price-65477"
-      ]
-    }
+ "as_of": "2026-12-08T09:38:31Z",
+ "provider": "claude-routine",
+ "model": "claude-session",
+ "depth": "full-text",
+ "articles_read": 80,
+ "read_urls": [
+  "https://mettisglobal.news/Air-Link-rolls-out-all-11-AirV-electric-motorcycle-models-65500",
+  "https://mettisglobal.news/Apple-pay-goes-live-in-Pakistan-65503",
+  "https://mettisglobal.news/CCP-reduces-AlGhazi-Tractors-penalty-to-Rs15m-65478",
+  "https://mettisglobal.news/Collect-the-levy-keep-the-investor-65487",
+  "https://mettisglobal.news/ECNEC-greenlights-water-supply-wastewater-and-hydropower-projects-65495",
+  "https://mettisglobal.news/Gold-dips-to-3765-ahead-of-Fed-decision-US-inflation-data-65467",
+  "https://mettisglobal.news/Gold-price-in-Pakistan-falls-Rs2600-per-tola-65474",
+  "https://mettisglobal.news/Gold-stays-flat-ahead-of-Fed-rate-decision-US-CPI-data-65501",
+  "https://mettisglobal.news/Hoechst-Pakistan-board-approves-acquisition-of-100-stake-in-Sante-Limited-65479",
+  "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65492",
+  "https://mettisglobal.news/Macpac-Films-takes-next-step-in-CPP-capacity-expansion-65482",
+  "https://mettisglobal.news/Mobilink-Microfinance-revives-Apna-Bank-takeover-bid-65488",
+  "https://mettisglobal.news/Mobilink-Microfinance-withdraws-PAI-for-Apna-Microfinance-Bank-acquisition-65483",
+  "https://mettisglobal.news/NA-panel-seeks-realistic-export-roadmap-says-isolated-incentives-not-enough-65493",
+  "https://mettisglobal.news/OGRA-hears-SSGC-plea-on-revised-FY27-gas-price-65477",
+  "https://mettisglobal.news/Oil-falls-for-fourth-session-hovers-near-90-65502",
+  "https://mettisglobal.news/PM-orders-steps-to-ensure-smooth-wheat-and-flour-supply-65489",
+  "https://mettisglobal.news/PSX-Closing-Bell-The-Bears-Field-Day-65486",
+  "https://mettisglobal.news/Pakistan-markets-threeyear-rupeedenominated-bond-at-125-yield-65484",
+  "https://mettisglobal.news/Pakistan-raises-Rs130bn-through-debut-rupeedenominated-international-bond-at-125-65497",
+  "https://mettisglobal.news/Petrol-price-rises-Rs2-per-litre-diesel-unchanged-65491",
+  "https://mettisglobal.news/Private-sector-credit-climbs-Rs88bn-in-a-week-65505",
+  "https://mettisglobal.news/SECP-recovers-Rs5m-fine-from-Barwaqt-loan-app-operator-65490",
+  "https://mettisglobal.news/SHC-orders-SECP-to-call-Unity-Foods-EGM-appoint-auditors-65475",
+  "https://mettisglobal.news/SPSL-to-focus-on-restoring-volumes-cutting-debt-amid-challenging-outlook-65504",
+  "https://mettisglobal.news/Saudi-Arabia-widens-Asia-crude-discount-to-8bbl-for-January-65506",
+  "https://mettisglobal.news/Select-Technologies-goes-solar-to-cut-energy-costs-at-Lahore-plant-65498",
+  "https://propakistani.pk/2026/12/08/another-chinese-car-brand-officially-enters-pakistan/",
+  "https://propakistani.pk/2026/12/08/bank-of-khyber-suspends-digital-banking-services-after-cyber-attack/",
+  "https://propakistani.pk/2026/12/08/china-supplies-fire-trucks-that-can-reach-88-meters-high-buildings/",
+  "https://propakistani.pk/2026/12/08/efu-life-introduces-a-new-way-to-experience-takaful-with-thrive/",
+  "https://propakistani.pk/2026/12/08/flour-mill-owners-threaten-shutdown-over-wheat-allocation/",
+  "https://propakistani.pk/2026/12/08/pakistan-could-use-ai-and-satellites-to-detect-crop-diseases/",
+  "https://propakistani.pk/2026/12/08/pcb-allows-franchises-to-make-more-direct-signings-for-psl-12/",
+  "https://propakistani.pk/2026/12/08/safeguarding-pakistans-economic-lifeline-inside-marsew-9-aboard-pns-shahjahan/",
+  "https://propakistani.pk/2026/12/08/six-months-jail-rs-100000-fine-punjabs-new-rules-for-unauthorized-gathering/",
+  "https://propakistani.pk/2026/12/08/this-rs-43000-phone-gets-one-of-xiaomis-biggest-flagship-features/",
+  "https://www.brecorder.com/news/40452590/zelenskiy-to-visit-finland-for-summit-on-ukraines-civilian-defence",
+  "https://www.brecorder.com/news/40452591/thai-bahtus-dollar-stronger-on-tuesday",
+  "https://www.brecorder.com/news/40452592/australias-central-bank-holds-rates-policy-to-stay-restrictive",
+  "https://www.brecorder.com/news/40452593/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall",
+  "https://www.brecorder.com/news/40452594/japans-nikkei-falls-as-tech-shares-track-us-peer-weakness",
+  "https://www.brecorder.com/news/40452595/lionel-messi-says-he-must-take-future-year-by-year-as-he-seeks-to-rediscover-joy",
+  "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision",
+  "https://www.brecorder.com/news/40452597/aussie-dollar-near-one-year-low-after-rba-hold-fed-looms",
+  "https://www.brecorder.com/news/40452598/china-stocks-climb-on-politburo-stability-pledge-record-trade-surplus",
+  "https://www.brecorder.com/news/40452599/indian-rupee-draws-support-from-lower-oil-softer-dollar-traders-track-inflows",
+  "https://www.brecorder.com/news/40452600/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says",
+  "https://www.brecorder.com/news/40452601/russia-hits-mining-facility-in-ukraines-kryvyi-rih-defence-ministry-says",
+  "https://www.brecorder.com/news/40452602/west-indies-great-walsh-named-zimbabwe-mens-coach-houghton-takes-womens-job",
+  "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
+  "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan",
+  "https://www.brecorder.com/news/40452605/china-november-iron-ore-imports-post-annual-declines-for-a-third-month",
+  "https://www.brecorder.com/news/40452606/chinas-yuan-eases-ahead-of-fed-decision-shrugs-off-record-trade-surplus",
+  "https://www.brecorder.com/news/40452607/south-korea-shares-rise-on-dip-buying",
+  "https://www.brecorder.com/news/40452608/un-security-council-condemns-reko-diq-terrorist-attack",
+  "https://www.brecorder.com/news/40452609/australian-shares-pare-losses-after-rba-holds-rates-at-near-two-decade-high",
+  "https://www.brecorder.com/news/40452610/australia-dollar-hits-one-year-low-as-market-brings-forward-rate-cuts",
+  "https://www.brecorder.com/news/40452611/south-african-rand-treads-water-as-focus-turns-to-fed-decision",
+  "https://www.brecorder.com/news/40452612/renault-india-hikes-vehicle-prices-by-up-to-35",
+  "https://www.brecorder.com/news/40452613/pm-shehbaz-his-australian-counterpart-discuss-reko-diq-attack-security-of-foreign-nationals",
+  "https://www.brecorder.com/news/40452614/chinese-experts-installed-machinery-at-iranian-factory-run-by-us-sanctioned-aerospace-firm-sources-say",
+  "https://www.brecorder.com/news/40452615/tom-cruise-plans-golden-globes-return-five-years-after-his-protest",
+  "https://www.brecorder.com/news/40452616/cummins-says-players-may-have-to-agree-to-disagree-over-sandpapergate",
+  "https://www.brecorder.com/news/40452617/mariah-carey-wins-attorneys-fees-in-all-i-want-for-christmas-is-you-case",
+  "https://www.brecorder.com/news/40452618/doha-says-iran-targeted-one-of-its-lng-tankers-in-hostile-act",
+  "https://www.brecorder.com/news/40452619/nine-killed-as-wedding-party-vehicle-plunges-into-ravine-in-lower-kohistan",
+  "https://www.dawn.com/news/2049628/psx-opens-week-in-red-declines-by-1900-points",
+  "https://www.dawn.com/news/2049650/industrial-tariff-expected-to-reduce-in-next-2-3-months-power-minister",
+  "https://www.dawn.com/news/2049658/tesla-spacex-call-off-merger-talks-over-valuation-deadlock",
+  "https://www.dawn.com/news/2049676/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-price-unchanged",
+  "https://www.dawn.com/news/2049769/quetta-traders-discuss-business-scope-in-russia",
+  "https://www.dawn.com/news/2049783/global-goods-trade-to-exceed-31tr",
+  "https://www.dawn.com/news/2049785/steps-to-boost-agriculture-competitiveness-discussed",
+  "https://www.dawn.com/news/2049788/saudi-arabias-public-investment-fund-launches-logistics-firm",
+  "https://www.dawn.com/news/2049789/high-energy-costs-expensive-financing-hit-export-growth",
+  "https://www.dawn.com/news/2049804/us-ai-giants-join-top-arms-makers-amid-record-sales-sipri",
+  "https://www.dawn.com/news/2049830/private-sector-credit-doubles-but-remains-insufficient-to-boost-economy",
+  "https://www.dawn.com/news/2049851/govt-raises-471m-through-inaugural-rupee-linked-bond",
+  "https://www.dawn.com/news/2049858/apple-pay-launches-in-pakistan-as-country-moves-towards-cashless-economy"
+ ],
+ "count": 4,
+ "ratings": {
+  "FABL": {
+   "rating": "neutral",
+   "horizon": "long_term",
+   "causality": "correlated",
+   "confidence": 0.3,
+   "reason": "Among first Apple Pay issuers; small fee/deposit upside, not material near term",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan"
+   ]
   },
-  "sectors": {
-    "Oil & Gas Exploration": {
-      "rating": "negative",
-      "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.45,
-      "reason": "Brent down 4th session to ~$89.6 on surplus outlook; lowers E&P realised prices",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
-        "https://mettisglobal.news/Oil-falls-for-fourth-session-hovers-near-90-65502",
-        "https://www.brecorder.com/news/40452599/indian-rupee-draws-support-from-lower-oil-softer-dollar-traders-track-inflows",
-        "https://www.brecorder.com/news/40452593/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall",
-        "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
-        "https://mettisglobal.news/Petrol-price-rises-Rs2-per-litre-diesel-unchanged-65491"
-      ]
-    },
-    "Refinery": {
-      "rating": "negative",
-      "horizon": "single_session",
-      "causality": "correlated",
-      "confidence": 0.3,
-      "reason": "Falling crude risks inventory losses for refiners; no margin policy change",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
-        "https://mettisglobal.news/Oil-falls-for-fourth-session-hovers-near-90-65502",
-        "https://www.brecorder.com/news/40452599/indian-rupee-draws-support-from-lower-oil-softer-dollar-traders-track-inflows",
-        "https://www.brecorder.com/news/40452593/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall",
-        "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
-        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65492"
-      ]
-    },
-    "Oil Marketing": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "correlated",
-      "confidence": 0.3,
-      "reason": "Petrol +Rs2/l vs falling crude; SPSL 1Q profit -48% flags weak volumes, mixed sector effect",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/SPSL-to-focus-on-restoring-volumes-cutting-debt-amid-challenging-outlook-65504",
-        "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
-        "https://mettisglobal.news/Oil-falls-for-fourth-session-hovers-near-90-65502",
-        "https://www.brecorder.com/news/40452599/indian-rupee-draws-support-from-lower-oil-softer-dollar-traders-track-inflows",
-        "https://www.brecorder.com/news/40452593/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall",
-        "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk"
-      ]
-    },
-    "Power Generation": {
-      "rating": "neutral",
-      "horizon": "multi_session",
-      "causality": "correlated",
-      "confidence": 0.3,
-      "reason": "Planned bank-financed industrial tariff cut to 9c helps users, not generator cash flows",
-      "text_depth": "full",
-      "sources": [
-        "https://www.dawn.com/news/2049650/industrial-tariff-expected-to-reduce-in-next-2-3-months-power-minister"
-      ]
-    },
-    "Gas Distribution": {
-      "rating": "neutral",
-      "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.3,
-      "reason": "SSGC FY27 revenue-requirement review heard by OGRA; guaranteed-return ruling still pending",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Petrol-price-rises-Rs2-per-litre-diesel-unchanged-65491",
-        "https://www.dawn.com/news/2049676/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-price-unchanged",
-        "https://mettisglobal.news/OGRA-hears-SSGC-plea-on-revised-FY27-gas-price-65477"
-      ]
-    },
-    "Technology/Telecom": {
-      "rating": "neutral",
-      "horizon": "multi_session",
-      "causality": "noise",
-      "confidence": 0.2,
-      "reason": "Apple Pay launch and Tesla/SpaceX talks: no cash-flow mechanism for listed PSX tech",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Apple-pay-goes-live-in-Pakistan-65503",
-        "https://propakistani.pk/2026/12/08/elon-musks-3-trillion-dream-falls-apart-as-tesla-spacex-merger-talks-collapse/",
-        "https://www.dawn.com/news/2049658/tesla-spacex-call-off-merger-talks-over-valuation-deadlock"
-      ]
-    },
-    "Technology/Telecom Devices": {
-      "rating": "neutral",
-      "horizon": "multi_session",
-      "causality": "noise",
-      "confidence": 0.2,
-      "reason": "Apple Pay go-live is a payments service; no mechanism for local device makers",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Apple-pay-goes-live-in-Pakistan-65503"
-      ]
-    },
-    "Islamic Banking": {
-      "rating": "neutral",
-      "horizon": "multi_session",
-      "causality": "correlated",
-      "confidence": 0.25,
-      "reason": "Private credit Jul-Nov doubled to Rs392bn but still small; global market chatter",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40452611/south-african-rand-treads-water-as-focus-turns-to-fed-decision",
-        "https://www.brecorder.com/news/40452593/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall",
-        "https://mettisglobal.news/Asian-markets-slide-as-Japan-South-Korea-lead-losses-65496",
-        "https://www.dawn.com/news/2049830/private-sector-credit-doubles-but-remains-insufficient-to-boost-economy"
-      ]
-    }
+  "MEBL": {
+   "rating": "neutral",
+   "horizon": "long_term",
+   "causality": "correlated",
+   "confidence": 0.3,
+   "reason": "Among first Apple Pay issuers; small fee/deposit upside, not material near term",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40452604/apple-pay-arrives-in-pakistan"
+   ]
+  },
+  "AIRLINK": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.5,
+   "reason": "All 11 AirV e-bike models supplied, 50+ dealer network built: new revenue line now live",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Air-Link-rolls-out-all-11-AirV-electric-motorcycle-models-65500",
+    "https://mettisglobal.news/Select-Technologies-goes-solar-to-cut-energy-costs-at-Lahore-plant-65498"
+   ]
+  },
+  "SSGC": {
+   "rating": "neutral",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.35,
+   "reason": "OGRA heard FY27 revenue-requirement review (Rs2,060.84/MMBTU sought); decision pending",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/OGRA-hears-SSGC-plea-on-revised-FY27-gas-price-65477"
+   ]
   }
+ },
+ "sectors": {
+  "Oil & Gas Exploration": {
+   "rating": "negative",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.45,
+   "reason": "Brent down 4th session ~$89.6, Saudi widens Asia discount: lower E&P realised prices",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
+    "https://mettisglobal.news/Oil-falls-for-fourth-session-hovers-near-90-65502",
+    "https://www.brecorder.com/news/40452599/indian-rupee-draws-support-from-lower-oil-softer-dollar-traders-track-inflows",
+    "https://www.brecorder.com/news/40452593/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall",
+    "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
+    "https://mettisglobal.news/Petrol-price-rises-Rs2-per-litre-diesel-unchanged-65491",
+    "https://mettisglobal.news/Saudi-Arabia-widens-Asia-crude-discount-to-8bbl-for-January-65506"
+   ]
+  },
+  "Refinery": {
+   "rating": "negative",
+   "horizon": "single_session",
+   "causality": "correlated",
+   "confidence": 0.35,
+   "reason": "Saudi OSP cut 3rd month amid slumping refining margins; crude drift weighs on refiner inventory",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
+    "https://mettisglobal.news/Oil-falls-for-fourth-session-hovers-near-90-65502",
+    "https://www.brecorder.com/news/40452599/indian-rupee-draws-support-from-lower-oil-softer-dollar-traders-track-inflows",
+    "https://www.brecorder.com/news/40452593/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall",
+    "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
+    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65492",
+    "https://mettisglobal.news/Saudi-Arabia-widens-Asia-crude-discount-to-8bbl-for-January-65506"
+   ]
+  },
+  "Oil Marketing": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "correlated",
+   "confidence": 0.3,
+   "reason": "Petrol +Rs2/l vs falling crude; SPSL 1Q profit -48% flags weak volumes, mixed sector effect",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/SPSL-to-focus-on-restoring-volumes-cutting-debt-amid-challenging-outlook-65504",
+    "https://www.brecorder.com/news/40452603/chinas-november-crude-oil-imports-surge-back-to-prewar-levels",
+    "https://mettisglobal.news/Oil-falls-for-fourth-session-hovers-near-90-65502",
+    "https://www.brecorder.com/news/40452599/indian-rupee-draws-support-from-lower-oil-softer-dollar-traders-track-inflows",
+    "https://www.brecorder.com/news/40452593/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall",
+    "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk",
+    "https://mettisglobal.news/Saudi-Arabia-widens-Asia-crude-discount-to-8bbl-for-January-65506"
+   ]
+  },
+  "Power Generation": {
+   "rating": "neutral",
+   "horizon": "multi_session",
+   "causality": "correlated",
+   "confidence": 0.3,
+   "reason": "Planned bank-financed industrial tariff cut to 9c helps users, not generator cash flows",
+   "text_depth": "full",
+   "sources": [
+    "https://www.dawn.com/news/2049650/industrial-tariff-expected-to-reduce-in-next-2-3-months-power-minister"
+   ]
+  },
+  "Gas Distribution": {
+   "rating": "neutral",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.3,
+   "reason": "SSGC FY27 revenue-requirement review heard by OGRA; guaranteed-return ruling still pending",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Petrol-price-rises-Rs2-per-litre-diesel-unchanged-65491",
+    "https://www.dawn.com/news/2049676/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-price-unchanged",
+    "https://mettisglobal.news/OGRA-hears-SSGC-plea-on-revised-FY27-gas-price-65477"
+   ]
+  },
+  "Technology/Telecom": {
+   "rating": "neutral",
+   "horizon": "multi_session",
+   "causality": "noise",
+   "confidence": 0.2,
+   "reason": "Apple Pay launch and Tesla/SpaceX talks: no cash-flow mechanism for listed PSX tech",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Apple-pay-goes-live-in-Pakistan-65503",
+    "https://propakistani.pk/2026/12/08/elon-musks-3-trillion-dream-falls-apart-as-tesla-spacex-merger-talks-collapse/",
+    "https://www.dawn.com/news/2049658/tesla-spacex-call-off-merger-talks-over-valuation-deadlock"
+   ]
+  },
+  "Technology/Telecom Devices": {
+   "rating": "neutral",
+   "horizon": "multi_session",
+   "causality": "noise",
+   "confidence": 0.2,
+   "reason": "Apple Pay go-live is a payments service; no mechanism for local device makers",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Apple-pay-goes-live-in-Pakistan-65503"
+   ]
+  },
+  "Islamic Banking": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.4,
+   "reason": "SBP data: Islamic bank branch lending +1.16% WoW, fastest channel; credit growth supports NII",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40452611/south-african-rand-treads-water-as-focus-turns-to-fed-decision",
+    "https://www.brecorder.com/news/40452593/asian-shares-edge-higher-as-ai-concerns-weigh-oil-aussie-dollar-fall",
+    "https://mettisglobal.news/Asian-markets-slide-as-Japan-South-Korea-lead-losses-65496",
+    "https://www.dawn.com/news/2049830/private-sector-credit-doubles-but-remains-insufficient-to-boost-economy",
+    "https://mettisglobal.news/Private-sector-credit-climbs-Rs88bn-in-a-week-65505"
+   ]
+  }
+ }
 }
