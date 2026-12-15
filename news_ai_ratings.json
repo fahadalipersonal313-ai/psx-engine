@@ -1,200 +1,234 @@
 {
- "as_of": "2026-12-15T04:38:27Z",
- "provider": "claude-routine",
- "model": "claude-session",
- "depth": "full-text",
- "articles_read": 71,
- "read_urls": [
-  "https://mettisglobal.news/Asian-markets-slide-on-Wall-Street-selloff-AI-spending-concerns-65642",
-  "https://mettisglobal.news/Business-confidence-edges-up-to-502-in-December-65637",
-  "https://mettisglobal.news/Consumer-confidence-improves-to-336-points-in-December-65635",
-  "https://mettisglobal.news/Faysal-Bank-to-issue-Rs10bn-TierII-sukuk-including-Rs2bn-greenshoe-65615",
-  "https://mettisglobal.news/Gold-clings-to-3700-level-as-Fed-bets-weigh-65619",
-  "https://mettisglobal.news/Gold-price-in-Pakistan-falls-Rs4600-per-tola-65633",
-  "https://mettisglobal.news/Govt-cuts-petrol-price-by-Rs2-diesel-by-Rs5-per-litre-65639",
-  "https://mettisglobal.news/Huawei-reaffirms-commitment-to-Pakistans-digital-transformation-65627",
-  "https://mettisglobal.news/IMF-flags-higher-fiscal-deficit-inflation-for-Pakistan-in-FY27-65626",
-  "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65640",
-  "https://mettisglobal.news/McCormick-offers-Rs22189share-to-Unilever-Pakistan-minority-investors-65630",
-  "https://mettisglobal.news/NBP-issues-foreign-exchange-rates-65641",
-  "https://mettisglobal.news/PKR-extends-gains-closes-at-27625-per-dollar-65636",
-  "https://mettisglobal.news/PSX-Closing-Bell-A-Red-Brushstroke-65632",
-  "https://mettisglobal.news/PTCL-board-approves-amalgamation-of-Telenor-LDI-Communications-into-company-65614",
-  "https://mettisglobal.news/Pakistan-Germany-join-hands-to-boost-textile-recycling-sustainability-65624",
-  "https://mettisglobal.news/Pakistans-first-full-KSE100-tracking-ETF-lists-on-PSX-65634",
-  "https://mettisglobal.news/Power-Cement-signs-term-sheet-for-additional-75MW-wind-power-project-65628",
-  "https://mettisglobal.news/Railways-sets-endFebruary-deadline-for-track-safety-works-on-key-sections-65629",
-  "https://mettisglobal.news/SBP-keeps-policy-rate-unchanged-at-12-65631",
-  "https://mettisglobal.news/SECP-registers-two-Shariahcompliant-REIT-schemes-worth-around-Rs3bn-65625",
-  "https://mettisglobal.news/Unity-auditor-never-quit-SECP-admits-65638",
-  "https://propakistani.pk/2026/12/14/doogees-new-phone-has-a-smaller-screen-that-shows-more/",
-  "https://propakistani.pk/2026/12/14/fbr-seals-three-popular-restaurants-in-islamabad/",
-  "https://propakistani.pk/2026/12/14/petrol-near-rs-300-per-litre-first-time-since-july-2026/",
-  "https://propakistani.pk/2026/12/14/pm-shehbaz-raises-kp-police-salaries-by-up-to-75/",
-  "https://propakistani.pk/2026/12/14/punjab-allows-private-schools-to-adjust-winter-vacation-dates/",
-  "https://propakistani.pk/2026/12/14/punjab-issues-clarification-on-winter-vacations-extension/",
-  "https://propakistani.pk/2026/12/14/punjab-to-register-cases-against-drivers-using-high-beam-lights/",
-  "https://propakistani.pk/2026/12/14/qualcomms-most-powerful-chip-could-come-with-too-many-compromises/",
-  "https://propakistani.pk/2026/12/14/vivo-s70-launches-with-big-upgrades-but-loses-two-important-features/",
-  "https://propakistani.pk/2026/12/15/coal-terminal-breakdowns-threaten-power-supply-could-push-costs-to-rs-70-per-unit/",
-  "https://www.brecorder.com/news/40453617/secp-registers-two-new-reit-schemes",
-  "https://www.brecorder.com/news/40453621/ji-organises-pakistan-zindabad-caravan",
-  "https://www.brecorder.com/news/40453622/fbr-working-to-make-customs-valuation-system-more-transparent-official",
-  "https://www.brecorder.com/news/40453623/iran-barter-trade-continues-psw-coo-aftab",
-  "https://www.brecorder.com/news/40453624/early-childhood-education-punjab-to-establish-divisional-centres",
-  "https://www.brecorder.com/news/40453625/pmdc-recommends-approval-of-postgraduate-programmes",
-  "https://www.brecorder.com/news/40453626/yango-invests-usd08m-since-launch",
-  "https://www.brecorder.com/news/40453627/dutch-ambassador-visits-prgmea-house",
-  "https://www.brecorder.com/news/40453628/ipp-begins-preparations-for-lg-elections",
-  "https://www.brecorder.com/news/40453630/fight-against-terrorism-cdf-stresses-criticality-of-synergy-between-army-leas",
-  "https://www.brecorder.com/news/40453631/criminal-laws-bill-among-6-bills-cleared-by-senate",
-  "https://www.brecorder.com/news/40453680/cm-slams-attack-on-polio-team-in-bajaur",
-  "https://www.brecorder.com/news/40453681/lg-elections-lhc-asks-ecp-to-seek-instructions-from-authorities",
-  "https://www.brecorder.com/news/40453682/afghan-medical-students-lhc-strikes-down-expulsion-order",
-  "https://www.brecorder.com/news/40453683/ombudsman-secures-rs61m-relief-for-wasa-complainants",
-  "https://www.brecorder.com/news/40453684/pfa-directs-karyana-association-to-ensure-food-safety-laws",
-  "https://www.brecorder.com/news/40453685/registration-of-business-centres-under-way-in-punjab",
-  "https://www.brecorder.com/news/40453686/spa-launches-app-for-field-monitoring",
-  "https://www.brecorder.com/news/40453687/gold-golf-and-a-grilling-for-putin-takeaways-from-trumps-g20-summit-in-florida",
-  "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output",
-  "https://www.brecorder.com/news/40453689/dollar-at-one-year-high-pressure-ahead-from-central-bank-rate-moves",
-  "https://www.brecorder.com/news/40453690/us-india-trade-deal-to-lift-indian-rupee-ballooning-trade-deficit-dollar-pose-risks",
-  "https://www.brecorder.com/news/40453691/indian-shares-likely-to-open-higher-as-us-trade-deal-boosts-sentiment",
-  "https://www.brecorder.com/news/40453692/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
-  "https://www.brecorder.com/news/40453693/trump-signs-trade-deal-with-india-tariff-details-pending",
-  "https://www.brecorder.com/news/40453694/chinas-economy-limps-towards-year-end-as-trade-risks-mount",
-  "https://www.brecorder.com/news/40453695/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-as-contract-talks-continue",
-  "https://www.brecorder.com/news/40453696/colombia-cuts-spending-amid-widening-deficit-severs-ties-with-cuba-and-nicaragua",
-  "https://www.brecorder.com/news/40453697/trump-says-turkiye-made-a-deal-to-get-rid-of-russian-s-400s",
-  "https://www.brecorder.com/news/40453698/trump-invites-tech-ceos-to-g20-dinner-but-jensen-huang-will-not-attend-source-says",
-  "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
-  "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre",
-  "https://www.dawn.com/news/2051205/india-opens-first-commercial-scale-rare-earth-magnet-plant",
-  "https://www.dawn.com/news/2051342/imf-tranche-fails-to-lift-sentiments-on-psx",
-  "https://www.dawn.com/news/2051344/two-more-real-estate-investment-trust-schemes-registered",
-  "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
-  "https://www.dawn.com/news/2051362/food-security-ministry-directs-provinces-to-lift-allocated-wheat-stocks-from-passco-reserves",
-  "https://www.dawn.com/news/2051368/coal-terminal-failures-threaten-electricity-generation-jamshoro-power-company-ltd",
-  "https://www.dawn.com/news/2051370/local-businesses-reject-high-interest-rate-warn-industry-cannot-survive-high-debt-servicing-burden"
- ],
- "count": 3,
- "ratings": {
-  "PIBTL": {
-   "rating": "negative",
-   "horizon": "multi_session",
-   "causality": "causal",
-   "confidence": 0.4,
-   "reason": "JPCL seeking alternative coal handling over PIBT conveyor failures; volume/reputational risk to sole coal terminal",
-   "text_depth": "full",
-   "sources": [
-    "https://www.dawn.com/news/2051368/coal-terminal-failures-threaten-electricity-generation-jamshoro-power-company-ltd",
-    "https://propakistani.pk/2026/12/15/coal-terminal-breakdowns-threaten-power-supply-could-push-costs-to-rs-70-per-unit/"
-   ]
-  },
-  "POWER": {
-   "rating": "positive",
-   "horizon": "long_term",
-   "causality": "causal",
-   "confidence": 0.45,
-   "reason": "Term sheet signed for 7.5MW wind plant, cutting grid power cost; to 33.5MW renewables",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/Power-Cement-signs-term-sheet-for-additional-75MW-wind-power-project-65628"
-   ]
-  },
-  "FABL": {
-   "rating": "neutral",
-   "horizon": "long_term",
-   "causality": "noise",
-   "confidence": 0.3,
-   "reason": "Board-approved Rs10bn Tier-II sukuk, pending approvals; routine capital raise",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/Faysal-Bank-to-issue-Rs10bn-TierII-sukuk-including-Rs2bn-greenshoe-65615"
-   ]
-  }
- },
- "sectors": {
-  "Islamic Banking": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "correlated",
-   "confidence": 0.5,
-   "reason": "SBP held policy rate at 12% as widely expected; spreads unchanged, already priced",
-   "text_depth": "full",
-   "sources": [
-    "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
-    "https://mettisglobal.news/SBP-keeps-policy-rate-unchanged-at-12-65631"
-   ]
-  },
-  "Oil Marketing": {
-   "rating": "negative",
-   "horizon": "single_session",
-   "causality": "causal",
-   "confidence": 0.4,
-   "reason": "Petrol -Rs2, diesel -Rs5 per litre effective Dec 15; inventory losses on falling prices",
-   "text_depth": "full",
-   "sources": [
+  "as_of": "2026-12-15T05:38:33Z",
+  "provider": "claude-routine",
+  "model": "claude-session",
+  "depth": "full-text",
+  "articles_read": 74,
+  "read_urls": [
+    "https://mettisglobal.news/Asian-markets-slide-on-Wall-Street-selloff-AI-spending-concerns-65642",
+    "https://mettisglobal.news/Business-confidence-edges-up-to-502-in-December-65637",
+    "https://mettisglobal.news/Consumer-confidence-improves-to-336-points-in-December-65635",
+    "https://mettisglobal.news/Economic-stability-key-to-Pakistans-Islamic-finance-transition-Schehzad-65645",
+    "https://mettisglobal.news/Faysal-Bank-to-issue-Rs10bn-TierII-sukuk-including-Rs2bn-greenshoe-65615",
+    "https://mettisglobal.news/First-Paramount-Modaraba-cleared-to-resume-fresh-COM-issuance-65647",
+    "https://mettisglobal.news/Gold-clings-to-3700-level-as-Fed-bets-weigh-65619",
+    "https://mettisglobal.news/Gold-price-in-Pakistan-falls-Rs4600-per-tola-65633",
     "https://mettisglobal.news/Govt-cuts-petrol-price-by-Rs2-diesel-by-Rs5-per-litre-65639",
-    "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre"
-   ]
-  },
-  "Oil & Gas Exploration": {
-   "rating": "negative",
-   "horizon": "multi_session",
-   "causality": "causal",
-   "confidence": 0.4,
-   "reason": "Brent near multi-month lows (~$84) on surplus outlook lowers realised oil prices",
-   "text_depth": "full",
-   "sources": [
-    "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output"
-   ]
-  },
-  "Refinery": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "correlated",
-   "confidence": 0.3,
-   "reason": "Lower crude and retail fuel prices; no direct margin change for refiners reported",
-   "text_depth": "full",
-   "sources": [
+    "https://mettisglobal.news/Huawei-reaffirms-commitment-to-Pakistans-digital-transformation-65627",
+    "https://mettisglobal.news/IMF-flags-higher-fiscal-deficit-inflation-for-Pakistan-in-FY27-65626",
+    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65640",
+    "https://mettisglobal.news/McCormick-offers-Rs22189share-to-Unilever-Pakistan-minority-investors-65630",
+    "https://mettisglobal.news/NBP-issues-foreign-exchange-rates-65641",
+    "https://mettisglobal.news/Oil-falls-to-85-on-global-oversupply-concerns-65643",
+    "https://mettisglobal.news/PSX-Closing-Bell-A-Red-Brushstroke-65632",
+    "https://mettisglobal.news/PTCL-board-approves-amalgamation-of-Telenor-LDI-Communications-into-company-65614",
+    "https://mettisglobal.news/Pakistans-first-full-KSE100-tracking-ETF-lists-on-PSX-65634",
+    "https://mettisglobal.news/Power-Cement-signs-term-sheet-for-additional-75MW-wind-power-project-65628",
+    "https://mettisglobal.news/Railways-sets-endFebruary-deadline-for-track-safety-works-on-key-sections-65629",
+    "https://mettisglobal.news/SBP-Governor-clarifies-UBL-has-met-all-obligations-no-LCs-refused-65646",
+    "https://mettisglobal.news/SBP-Holds-Policy-Rate-at-12-Is-Inflation-Control-Taking-Priority-Over-Economic-Recovery-65644",
+    "https://mettisglobal.news/SBP-keeps-policy-rate-unchanged-at-12-65631",
+    "https://mettisglobal.news/SECP-registers-two-Shariahcompliant-REIT-schemes-worth-around-Rs3bn-65625",
+    "https://mettisglobal.news/Unity-auditor-never-quit-SECP-admits-65638",
+    "https://propakistani.pk/2026/12/14/petrol-near-rs-300-per-litre-first-time-since-july-2026/",
+    "https://propakistani.pk/2026/12/14/pm-shehbaz-raises-kp-police-salaries-by-up-to-75/",
+    "https://propakistani.pk/2026/12/14/punjab-allows-private-schools-to-adjust-winter-vacation-dates/",
+    "https://propakistani.pk/2026/12/14/punjab-to-register-cases-against-drivers-using-high-beam-lights/",
+    "https://propakistani.pk/2026/12/14/qualcomms-most-powerful-chip-could-come-with-too-many-compromises/",
+    "https://propakistani.pk/2026/12/14/vivo-s70-launches-with-big-upgrades-but-loses-two-important-features/",
+    "https://propakistani.pk/2026/12/15/coal-terminal-breakdowns-threaten-power-supply-could-push-costs-to-rs-70-per-unit/",
+    "https://propakistani.pk/2026/12/15/fixed-export-dates-hurting-pakistans-kinnow-industry/",
+    "https://propakistani.pk/2026/12/15/govt-plans-fbr-style-ratings-for-senior-bureaucrats/",
+    "https://propakistani.pk/2026/12/15/govt-plans-pension-guarantee-for-civil-servants-who-resign-after-20-years/",
+    "https://www.brecorder.com/news/40453617/secp-registers-two-new-reit-schemes",
+    "https://www.brecorder.com/news/40453621/ji-organises-pakistan-zindabad-caravan",
+    "https://www.brecorder.com/news/40453622/fbr-working-to-make-customs-valuation-system-more-transparent-official",
+    "https://www.brecorder.com/news/40453623/iran-barter-trade-continues-psw-ceo-aftab",
+    "https://www.brecorder.com/news/40453624/early-childhood-education-punjab-to-establish-divisional-centres",
+    "https://www.brecorder.com/news/40453625/pmdc-recommends-approval-of-postgraduate-programmes",
+    "https://www.brecorder.com/news/40453626/yango-invests-usd08m-since-launch",
+    "https://www.brecorder.com/news/40453627/dutch-ambassador-visits-prgmea-house",
+    "https://www.brecorder.com/news/40453628/ipp-begins-preparations-for-lg-elections",
+    "https://www.brecorder.com/news/40453630/fight-against-terrorism-cdf-stresses-criticality-of-synergy-between-army-leas",
+    "https://www.brecorder.com/news/40453680/cm-slams-attack-on-polio-team-in-bajaur",
+    "https://www.brecorder.com/news/40453681/lg-elections-lhc-asks-ecp-to-seek-instructions-from-authorities",
+    "https://www.brecorder.com/news/40453682/afghan-medical-students-lhc-strikes-down-expulsion-order",
+    "https://www.brecorder.com/news/40453683/ombudsman-secures-rs61m-relief-for-wasa-complainants",
+    "https://www.brecorder.com/news/40453684/pfa-directs-karyana-association-to-ensure-food-safety-laws",
+    "https://www.brecorder.com/news/40453685/registration-of-business-centres-under-way-in-punjab",
+    "https://www.brecorder.com/news/40453686/spa-launches-app-for-field-monitoring",
+    "https://www.brecorder.com/news/40453687/gold-golf-and-a-grilling-for-putin-takeaways-from-trumps-g20-summit-in-florida",
     "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output",
-    "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre"
-   ]
-  },
-  "Real Estate": {
-   "rating": "neutral",
-   "horizon": "long_term",
-   "causality": "correlated",
-   "confidence": 0.25,
-   "reason": "SECP registered two small REITs (Rs2.86bn); marginal for listed sector",
-   "text_depth": "full",
-   "sources": [
+    "https://www.brecorder.com/news/40453689/dollar-at-one-year-high-pressure-ahead-from-central-bank-rate-moves",
+    "https://www.brecorder.com/news/40453690/us-india-trade-deal-to-lift-indian-rupee-ballooning-trade-deficit-dollar-pose-risks",
+    "https://www.brecorder.com/news/40453691/indian-shares-likely-to-open-higher-as-us-trade-deal-boosts-sentiment",
+    "https://www.brecorder.com/news/40453692/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+    "https://www.brecorder.com/news/40453693/trump-signs-trade-deal-with-india-tariff-details-pending",
+    "https://www.brecorder.com/news/40453694/chinas-economy-limps-towards-year-end-as-trade-risks-mount",
+    "https://www.brecorder.com/news/40453695/canadas-porter-airlines-pilots-issue-72-hour-strike-notice-as-contract-talks-continue",
+    "https://www.brecorder.com/news/40453696/colombia-cuts-spending-amid-widening-deficit-severs-ties-with-cuba-and-nicaragua",
+    "https://www.brecorder.com/news/40453697/trump-says-turkiye-made-a-deal-to-get-rid-of-russian-s-400s",
+    "https://www.brecorder.com/news/40453698/trump-invites-tech-ceos-to-g20-dinner-but-jensen-huang-will-not-attend-source-says",
+    "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
+    "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
+    "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre",
+    "https://www.dawn.com/news/2051205/india-opens-first-commercial-scale-rare-earth-magnet-plant",
+    "https://www.dawn.com/news/2051342/imf-tranche-fails-to-lift-sentiments-on-psx",
     "https://www.dawn.com/news/2051344/two-more-real-estate-investment-trust-schemes-registered",
-    "https://mettisglobal.news/SECP-registers-two-Shariahcompliant-REIT-schemes-worth-around-Rs3bn-65625"
-   ]
+    "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
+    "https://www.dawn.com/news/2051362/food-security-ministry-directs-provinces-to-lift-allocated-wheat-stocks-from-passco-reserves",
+    "https://www.dawn.com/news/2051368/coal-terminal-failures-threaten-electricity-generation-jamshoro-power-company-ltd",
+    "https://www.dawn.com/news/2051370/local-businesses-reject-high-interest-rate-warn-industry-cannot-survive-high-debt-servicing-burden"
+  ],
+  "count": 3,
+  "ratings": {
+    "PIBTL": {
+      "rating": "negative",
+      "horizon": "multi_session",
+      "causality": "causal",
+      "confidence": 0.4,
+      "reason": "Recurring conveyor failures; JPCL seeking alternative coal handling, reputational/volume risk",
+      "text_depth": "full",
+      "sources": [
+        "https://www.dawn.com/news/2051368/coal-terminal-failures-threaten-electricity-generation-jamshoro-power-company-ltd",
+        "https://propakistani.pk/2026/12/15/coal-terminal-breakdowns-threaten-power-supply-could-push-costs-to-rs-70-per-unit/"
+      ]
+    },
+    "POWER": {
+      "rating": "positive",
+      "horizon": "long_term",
+      "causality": "causal",
+      "confidence": 0.5,
+      "reason": "Term sheet signed for 7.5MW captive wind; lowers energy cost once built",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/Power-Cement-signs-term-sheet-for-additional-75MW-wind-power-project-65628"
+      ]
+    },
+    "FABL": {
+      "rating": "neutral",
+      "horizon": "long_term",
+      "causality": "noise",
+      "confidence": 0.3,
+      "reason": "Routine Rs10bn Tier-II sukuk, pending sponsor approval; capital buffer only",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/Faysal-Bank-to-issue-Rs10bn-TierII-sukuk-including-Rs2bn-greenshoe-65615"
+      ]
+    }
   },
-  "Technology/Telecom": {
-   "rating": "neutral",
-   "horizon": "long_term",
-   "causality": "noise",
-   "confidence": 0.2,
-   "reason": "Govt-Huawei talks on 5G FWA and digital cooperation; no deal or numbers",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/Huawei-reaffirms-commitment-to-Pakistans-digital-transformation-65627"
-   ]
-  },
-  "Textile": {
-   "rating": "neutral",
-   "horizon": "long_term",
-   "causality": "correlated",
-   "confidence": 0.25,
-   "reason": "Commerce-GIZ circular textile project signed; technical aid, no cash-flow mechanism near-term",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/Pakistan-Germany-join-hands-to-boost-textile-recycling-sustainability-65624"
-   ]
+  "sectors": {
+    "Islamic Banking": {
+      "rating": "neutral",
+      "horizon": "multi_session",
+      "causality": "correlated",
+      "confidence": 0.4,
+      "reason": "Policy rate held at 12% keeps spreads steady; SBP calmed UBL UAE concerns",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/SBP-Governor-clarifies-UBL-has-met-all-obligations-no-LCs-refused-65646",
+        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
+        "https://mettisglobal.news/SBP-Holds-Policy-Rate-at-12-Is-Inflation-Control-Taking-Priority-Over-Economic-Recovery-65644",
+        "https://www.dawn.com/news/2051370/local-businesses-reject-high-interest-rate-warn-industry-cannot-survive-high-debt-servicing-burden",
+        "https://www.dawn.com/news/2051342/imf-tranche-fails-to-lift-sentiments-on-psx",
+        "https://mettisglobal.news/Business-confidence-edges-up-to-502-in-December-65637"
+      ]
+    },
+    "Refinery": {
+      "rating": "negative",
+      "horizon": "single_session",
+      "causality": "correlated",
+      "confidence": 0.3,
+      "reason": "Brent at multi-month lows and fuel price cut imply inventory losses",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
+        "https://mettisglobal.news/Oil-falls-to-85-on-global-oversupply-concerns-65643",
+        "https://www.brecorder.com/news/40453690/us-india-trade-deal-to-lift-indian-rupee-ballooning-trade-deficit-dollar-pose-risks",
+        "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output",
+        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65640",
+        "https://mettisglobal.news/Govt-cuts-petrol-price-by-Rs2-diesel-by-Rs5-per-litre-65639"
+      ]
+    },
+    "Oil Marketing": {
+      "rating": "negative",
+      "horizon": "single_session",
+      "causality": "causal",
+      "confidence": 0.4,
+      "reason": "Petrol -Rs2, diesel -Rs5 effective today: inventory losses on stocks held",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
+        "https://mettisglobal.news/Oil-falls-to-85-on-global-oversupply-concerns-65643",
+        "https://www.brecorder.com/news/40453690/us-india-trade-deal-to-lift-indian-rupee-ballooning-trade-deficit-dollar-pose-risks",
+        "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output",
+        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65640",
+        "https://mettisglobal.news/Govt-cuts-petrol-price-by-Rs2-diesel-by-Rs5-per-litre-65639"
+      ]
+    },
+    "Oil & Gas Exploration": {
+      "rating": "negative",
+      "horizon": "multi_session",
+      "causality": "causal",
+      "confidence": 0.45,
+      "reason": "Brent ~$84, lowest since August on 2027 surplus view, cuts wellhead revenue",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
+        "https://mettisglobal.news/Oil-falls-to-85-on-global-oversupply-concerns-65643",
+        "https://www.brecorder.com/news/40453690/us-india-trade-deal-to-lift-indian-rupee-ballooning-trade-deficit-dollar-pose-risks",
+        "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output",
+        "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
+        "https://mettisglobal.news/SBP-keeps-policy-rate-unchanged-at-12-65631"
+      ]
+    },
+    "Cement": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "correlated",
+      "confidence": 0.3,
+      "reason": "Rate hold, no rate-cut relief for leveraged builders; early buying only",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
+        "https://mettisglobal.news/PSX-Closing-Bell-A-Red-Brushstroke-65632",
+        "https://mettisglobal.news/Power-Cement-signs-term-sheet-for-additional-75MW-wind-power-project-65628"
+      ]
+    },
+    "Cement/Conglomerate": {
+      "rating": "neutral",
+      "horizon": "single_session",
+      "causality": "correlated",
+      "confidence": 0.25,
+      "reason": "General market rebound after rate hold; no sector-specific mechanism",
+      "text_depth": "full",
+      "sources": [
+        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
+        "https://mettisglobal.news/PSX-Closing-Bell-A-Red-Brushstroke-65632",
+        "https://mettisglobal.news/Power-Cement-signs-term-sheet-for-additional-75MW-wind-power-project-65628"
+      ]
+    },
+    "Real Estate": {
+      "rating": "neutral",
+      "horizon": "long_term",
+      "causality": "noise",
+      "confidence": 0.2,
+      "reason": "Two small REIT schemes (Rs2.86bn) registered; immaterial to listed names",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/SECP-registers-two-Shariahcompliant-REIT-schemes-worth-around-Rs3bn-65625"
+      ]
+    },
+    "Technology/Telecom": {
+      "rating": "positive",
+      "horizon": "long_term",
+      "causality": "correlated",
+      "confidence": 0.25,
+      "reason": "Govt-Huawei talks on 5G FWA/AI: early-stage intention, no numbers",
+      "text_depth": "full",
+      "sources": [
+        "https://mettisglobal.news/Huawei-reaffirms-commitment-to-Pakistans-digital-transformation-65627"
+      ]
+    }
   }
- }
 }
