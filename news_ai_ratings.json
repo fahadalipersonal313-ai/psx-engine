@@ -1,298 +1,269 @@
 {
-  "as_of": "2026-12-15T09:38:52Z",
-  "provider": "claude-routine",
-  "model": "claude-session",
-  "depth": "full-text",
-  "articles_read": 72,
-  "read_urls": [
-    "https://mettisglobal.news/ABHI-Microfinance-Bank-partners-with-Mahaana-to-distribute-Islamic-Gold-Fund-65658",
-    "https://mettisglobal.news/Economic-stability-key-to-Pakistans-Islamic-finance-transition-Schehzad-65645",
-    "https://mettisglobal.news/FBR-seals-Dunkin-Donuts-Munchies-Wrap-Lab-over-POS-violations-65649",
-    "https://mettisglobal.news/Fecto-Cement-board-approves-5MW-solar-power-plant-65652",
-    "https://mettisglobal.news/First-Paramount-Modaraba-cleared-to-resume-fresh-COM-issuance-65647",
-    "https://mettisglobal.news/Gold-clings-to-3700-level-as-Fed-bets-weigh-65619",
-    "https://mettisglobal.news/Gold-price-in-Pakistan-falls-Rs4600-per-tola-65633",
-    "https://mettisglobal.news/Govt-pushes-NBFC-lending-datadriven-credit-to-widen-SME-financing-65659",
-    "https://mettisglobal.news/Govt-retires-Rs109bn-debt-in-a-week-65655",
-    "https://mettisglobal.news/M2-falls-by-Rs225bn-in-a-week-65654",
-    "https://mettisglobal.news/MARI-charts-growth-across-Mari-Field-offshore-and-minerals-65657",
-    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65640",
-    "https://mettisglobal.news/McCormick-offers-Rs22189share-to-Unilever-Pakistan-minority-investors-65630",
-    "https://mettisglobal.news/National-Foods-directors-shareholdings-rise-fivefold-after-51-share-split-65650",
-    "https://mettisglobal.news/Nazir-Cotton-Mills-changes-name-to-Nazir-Ventures-65648",
-    "https://mettisglobal.news/PSX-Closing-Bell-A-Red-Brushstroke-65632",
-    "https://mettisglobal.news/Pakistans-first-full-KSE100-tracking-ETF-lists-on-PSX-65634",
-    "https://mettisglobal.news/Private-sector-credit-rises-Rs128bn-WoW-to-Rs12tr-65656",
-    "https://mettisglobal.news/Provinces-told-to-lift-PASSCO-wheat-on-time-to-stabilize-flour-prices-65651",
-    "https://mettisglobal.news/SBP-Governor-clarifies-UBL-has-met-all-obligations-no-LCs-refused-65646",
-    "https://mettisglobal.news/SBP-keeps-policy-rate-unchanged-at-12-65631",
-    "https://mettisglobal.news/Unity-auditor-never-quit-SECP-admits-65638",
-    "https://mettisglobal.news/Why-the-auto-policy-is-late-65653",
-    "https://propakistani.pk/2026/12/15/agritech-pushes-rs-5-billion-debt-to-2029/",
-    "https://propakistani.pk/2026/12/15/cloudflares-8-6-billion-ai-deal-has-an-unusual-escape-clause/",
-    "https://propakistani.pk/2026/12/15/national-bank-of-pakistan-and-fauree-sign-agreement-to-digitise-supply-chain-finance-for-smes/",
-    "https://propakistani.pk/2026/12/15/peshawar-zalmi-re-sign-star-new-zealand-all-rounder-for-psl-12/",
-    "https://propakistani.pk/2026/12/15/pfa-sets-new-standards-for-grocery-outlets/",
-    "https://propakistani.pk/2026/12/15/punjab-officially-launches-electric-bike-sharing-service/",
-    "https://propakistani.pk/2026/12/15/saudi-arabia-moves-closer-to-buying-f-35-fighter-jets-in-24-3-billion-deal/",
-    "https://propakistani.pk/2026/12/15/sindh-unveils-new-features-on-iwork4sindh-platform/",
-    "https://propakistani.pk/2026/12/15/suthra-punjab-launches-app-for-field-monitoring/",
-    "https://propakistani.pk/2026/12/15/vvip-route-upgrade-among-5-development-schemes-approved/",
-    "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
-    "https://www.brecorder.com/news/40453700/black-caps-to-give-henry-time-to-prove-fitness-for-second-australia-test",
-    "https://www.brecorder.com/news/40453701/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports",
-    "https://www.brecorder.com/news/40453702/russia-hits-dnipro-river-bridge-in-ukraines-zaporizhzhia-defence-ministry-says",
-    "https://www.brecorder.com/news/40453703/aid-group-criticizes-g20-for-ignoring-conflict-proliferation",
-    "https://www.brecorder.com/news/40453704/palm-rises-on-demand-hopes-lower-output-expectations",
-    "https://www.brecorder.com/news/40453705/south-korean-shares-slump-over-4-on-ai-boom-concerns-won-weakens",
-    "https://www.brecorder.com/news/40453706/china-hk-stocks-fall-on-weak-economic-data-ai-jitters",
-    "https://www.brecorder.com/news/40453707/copper-falls-to-lowest-in-a-year-as-stock-markets-slide",
-    "https://www.brecorder.com/news/40453708/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields",
-    "https://www.brecorder.com/news/40453709/chinas-yuan-slips-to-two-month-low-breaches-key-threshold",
-    "https://www.brecorder.com/news/40453710/thai-bahtus-dollar-stronger-on-tuesday",
-    "https://www.brecorder.com/news/40453711/japans-nikkei-slips-as-ai-worries-weigh-on-tech-shares",
-    "https://www.brecorder.com/news/40453712/australia-shares-hit-near-3-week-low-as-miners-and-banks-drag",
-    "https://www.brecorder.com/news/40453713/australia-nz-dollars-keep-sliding-bonds-outperform",
-    "https://www.brecorder.com/news/40453714/two-killed-three-injured-in-blast-at-khairpur-police-station",
-    "https://www.brecorder.com/news/40453715/pakistans-fecto-cement-approves-5-mw-solar-plant-to-cut-power-costs",
-    "https://www.brecorder.com/news/40453716/khawaja-asif-says-18th-amendment-agenda-remains-incomplete-calls-for-new-provinces",
-    "https://www.brecorder.com/news/40453717/china-premier-set-for-royal-invite-on-uk-visit-burnham-says",
-    "https://www.brecorder.com/news/40453718/trott-appointed-bangladesh-head-coach-as-simmons-departs",
-    "https://www.brecorder.com/news/40453719/mari-energies-advances-offshore-exploration-in-indus-sea-report",
-    "https://www.brecorder.com/news/40453720/warner-seeks-psychological-help-to-deal-with-sandpapergate-flare-up",
-    "https://www.brecorder.com/news/40453721/ousted-pm-hasinas-planned-return-deepens-bangladesh-political-divide",
-    "https://www.brecorder.com/news/40453722/tails-of-two-planes-collide-on-ground-at-new-yorks-jfk-airport-three-people-slightly-hurt",
-    "https://www.brecorder.com/news/40453723/rybakina-named-wta-player-of-the-year-after-two-grand-slam-triumphs",
-    "https://www.brecorder.com/news/40453724/carey-hopes-australia-skipper-cummins-plays-in-second-nz-test",
-    "https://www.brecorder.com/news/40453725/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry",
-    "https://www.brecorder.com/news/40453726/gold-prices-climb-with-us-inflation-data-in-focus",
-    "https://www.brecorder.com/news/40453727/kp-bans-unauthorised-police-aman-committees-warn-of-legal-action",
-    "https://www.brecorder.com/news/40453729/govt-seeks-to-expand-sme-credit-via-nbfcs-data-driven-lending",
-    "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
-    "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre",
-    "https://www.dawn.com/news/2051205/india-opens-first-commercial-scale-rare-earth-magnet-plant",
-    "https://www.dawn.com/news/2051342/imf-tranche-fails-to-lift-sentiments-on-psx",
-    "https://www.dawn.com/news/2051344/two-more-real-estate-investment-trust-schemes-registered",
-    "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
-    "https://www.dawn.com/news/2051362/food-security-ministry-directs-provinces-to-lift-allocated-wheat-stocks-from-passco-reserves",
-    "https://www.dawn.com/news/2051368/coal-terminal-failures-threaten-electricity-generation-jamshoro-power-company-ltd",
-    "https://www.dawn.com/news/2051370/local-businesses-reject-high-interest-rate-warn-industry-cannot-survive-high-debt-servicing-burden"
-  ],
-  "count": 2,
-  "ratings": {
-    "MARI": {
-      "rating": "positive",
-      "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.55,
-      "reason": "Q1 FY27 briefing: $246mn PEF 77% done by Dec-26 adding ~800bcf, offshore seismic, lease to 2065",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/MARI-charts-growth-across-Mari-Field-offshore-and-minerals-65657",
-        "https://www.brecorder.com/news/40453719/mari-energies-advances-offshore-exploration-in-indus-sea-report"
-      ]
-    },
-    "PIBTL": {
-      "rating": "negative",
-      "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.4,
-      "reason": "JPCL alleges recurring conveyor failures, seeks alternative coal handling; customer-loss risk",
-      "text_depth": "full",
-      "sources": [
-        "https://www.dawn.com/news/2051368/coal-terminal-failures-threaten-electricity-generation-jamshoro-power-company-ltd"
-      ]
-    }
-  },
-  "sectors": {
-    "Fertilizer": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.2,
-      "reason": "Wheat stock lifting directive has no fertilizer margin mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/MARI-charts-growth-across-Mari-Field-offshore-and-minerals-65657",
-        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
-        "https://www.dawn.com/news/2051362/food-security-ministry-directs-provinces-to-lift-allocated-wheat-stocks-from-passco-reserves",
-        "https://mettisglobal.news/PSX-Closing-Bell-A-Red-Brushstroke-65632"
-      ]
-    },
-    "Gas Distribution": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.2,
-      "reason": "Petrol/diesel price cut does not affect regulated gas utility returns",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/MARI-charts-growth-across-Mari-Field-offshore-and-minerals-65657",
-        "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre"
-      ]
-    },
-    "Logistics/Ports": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "correlated",
-      "confidence": 0.25,
-      "reason": "JFK collision, Ukraine bridge and coal terminal dispute are foreign or company-specific",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40453722/tails-of-two-planes-collide-on-ground-at-new-yorks-jfk-airport-three-people-slightly-hurt",
-        "https://www.brecorder.com/news/40453702/russia-hits-dnipro-river-bridge-in-ukraines-zaporizhzhia-defence-ministry-says",
-        "https://www.dawn.com/news/2051368/coal-terminal-failures-threaten-electricity-generation-jamshoro-power-company-ltd"
-      ]
-    },
-    "Islamic Banking": {
-      "rating": "positive",
-      "horizon": "multi_session",
-      "causality": "correlated",
-      "confidence": 0.3,
-      "reason": "Private credit +Rs128bn WoW across all channels with rate held at 12%; mild loan-volume support",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Private-sector-credit-rises-Rs128bn-WoW-to-Rs12tr-65656",
-        "https://mettisglobal.news/M2-falls-by-Rs225bn-in-a-week-65654",
-        "https://www.brecorder.com/news/40453712/australia-shares-hit-near-3-week-low-as-miners-and-banks-drag",
-        "https://mettisglobal.news/SBP-Governor-clarifies-UBL-has-met-all-obligations-no-LCs-refused-65646",
-        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
-        "https://propakistani.pk/2026/12/15/national-bank-of-pakistan-and-fauree-sign-agreement-to-digitise-supply-chain-finance-for-smes/"
-      ]
-    },
-    "Cement": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "correlated",
-      "confidence": 0.25,
-      "reason": "Only single-company solar capex and flat rate hold; no sector-wide repricing",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40453715/pakistans-fecto-cement-approves-5-mw-solar-plant-to-cut-power-costs",
-        "https://mettisglobal.news/Fecto-Cement-board-approves-5MW-solar-power-plant-65652",
-        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
-        "https://propakistani.pk/2026/12/15/vvip-route-upgrade-among-5-development-schemes-approved/",
-        "https://mettisglobal.news/PSX-Closing-Bell-A-Red-Brushstroke-65632"
-      ]
-    },
-    "Cement/Conglomerate": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.2,
-      "reason": "Matched items are single-company or market wrap stories; no conglomerate mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40453715/pakistans-fecto-cement-approves-5-mw-solar-plant-to-cut-power-costs",
-        "https://mettisglobal.news/Fecto-Cement-board-approves-5MW-solar-power-plant-65652",
-        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
-        "https://propakistani.pk/2026/12/15/vvip-route-upgrade-among-5-development-schemes-approved/",
-        "https://mettisglobal.news/PSX-Closing-Bell-A-Red-Brushstroke-65632"
-      ]
-    },
-    "Auto Assembler": {
-      "rating": "negative",
-      "horizon": "multi_session",
-      "causality": "causal",
-      "confidence": 0.45,
-      "reason": "IMF withholding clearance of Auto Policy 2026-31 over NEV tax cuts; incentives delayed",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Why-the-auto-policy-is-late-65653",
-        "https://mettisglobal.news/PSX-Closing-Bell-A-Red-Brushstroke-65632"
-      ]
-    },
-    "Textile": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.15,
-      "reason": "NCML name change is a routine corporate filing",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Nazir-Cotton-Mills-changes-name-to-Nazir-Ventures-65648"
-      ]
-    },
-    "Textile/Synthetic Fibre": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.15,
-      "reason": "NCML name change is a routine corporate filing",
-      "text_depth": "full",
-      "sources": [
-        "https://mettisglobal.news/Nazir-Cotton-Mills-changes-name-to-Nazir-Ventures-65648"
-      ]
-    },
-    "Refinery": {
-      "rating": "negative",
-      "horizon": "single_session",
-      "causality": "causal",
-      "confidence": 0.35,
-      "reason": "Diesel cut Rs5/l and softer crude imply small inventory losses this fortnight",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40453708/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields",
-        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
-        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65640",
-        "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre",
-        "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
-        "https://mettisglobal.news/PSX-Closing-Bell-A-Red-Brushstroke-65632"
-      ]
-    },
-    "Oil Marketing": {
-      "rating": "negative",
-      "horizon": "single_session",
-      "causality": "causal",
-      "confidence": 0.3,
-      "reason": "Rs2/Rs5 fuel price cuts imply minor inventory losses; volumes may firm",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40453708/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields",
-        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
-        "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65640",
-        "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre",
-        "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
-        "https://mettisglobal.news/SBP-keeps-policy-rate-unchanged-at-12-65631"
-      ]
-    },
-    "Oil & Gas Exploration": {
-      "rating": "negative",
-      "horizon": "multi_session",
-      "causality": "correlated",
-      "confidence": 0.35,
-      "reason": "Crude slipping on 2027 surplus expectations pressures realised prices",
-      "text_depth": "full",
-      "sources": [
-        "https://www.brecorder.com/news/40453708/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields",
-        "https://www.brecorder.com/news/40453699/psx-buying-returns-as-kse-100-gains-over-500-points",
-        "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
-        "https://mettisglobal.news/SBP-keeps-policy-rate-unchanged-at-12-65631"
-      ]
-    },
-    "Real Estate": {
-      "rating": "positive",
-      "horizon": "long_term",
-      "causality": "correlated",
-      "confidence": 0.3,
-      "reason": "SECP registered two more Shariah REIT schemes; deepens listed property channel",
-      "text_depth": "full",
-      "sources": [
-        "https://propakistani.pk/2026/12/15/punjab-officially-launches-electric-bike-sharing-service/",
-        "https://propakistani.pk/2026/12/15/vvip-route-upgrade-among-5-development-schemes-approved/",
-        "https://www.dawn.com/news/2051344/two-more-real-estate-investment-trust-schemes-registered"
-      ]
-    },
-    "Logistics/Transport": {
-      "rating": "neutral",
-      "horizon": "single_session",
-      "causality": "noise",
-      "confidence": 0.15,
-      "reason": "NBP-Fauree SME supply-chain finance pact has no logistics cash-flow mechanism",
-      "text_depth": "full",
-      "sources": [
-        "https://propakistani.pk/2026/12/15/national-bank-of-pakistan-and-fauree-sign-agreement-to-digitise-supply-chain-finance-for-smes/"
-      ]
-    }
+ "as_of": "2026-12-16T04:39:31Z",
+ "provider": "claude-routine",
+ "model": "claude-session",
+ "depth": "full-text",
+ "articles_read": 72,
+ "read_urls": [
+  "https://mettisglobal.news/ABHI-Microfinance-Bank-partners-with-Mahaana-to-distribute-Islamic-Gold-Fund-65658",
+  "https://mettisglobal.news/Agritech-extends-Rs5bn-TFC-redemption-by-3-years-65660",
+  "https://mettisglobal.news/Diesel-gets-cheaper-by-Rs4-per-litre-petrol-price-held-steady-65668",
+  "https://mettisglobal.news/Fecto-Cement-board-approves-5MW-solar-power-plant-65652",
+  "https://mettisglobal.news/First-Paramount-Modaraba-cleared-to-resume-fresh-COM-issuance-65647",
+  "https://mettisglobal.news/Gold-price-in-Pakistan-rises-Rs1800-per-tola-65666",
+  "https://mettisglobal.news/Govt-pushes-NBFC-lending-datadriven-credit-to-widen-SME-financing-65659",
+  "https://mettisglobal.news/Govt-retires-Rs109bn-debt-in-a-week-65655",
+  "https://mettisglobal.news/Grant-Thornton-resigns-as-Unity-Foods-auditor-65661",
+  "https://mettisglobal.news/M2-falls-by-Rs225bn-in-a-week-65654",
+  "https://mettisglobal.news/MARI-charts-growth-across-Mari-Field-offshore-and-minerals-65657",
+  "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65669",
+  "https://mettisglobal.news/National-Foods-directors-shareholdings-rise-fivefold-after-51-share-split-65650",
+  "https://mettisglobal.news/Nazir-Cotton-Mills-changes-name-to-Nazir-Ventures-65648",
+  "https://mettisglobal.news/PKR-gains-3-paisa-against-USD-settles-at-27622-65663",
+  "https://mettisglobal.news/PSX-Closing-Bell-A-Fractional-Retreat-65664",
+  "https://mettisglobal.news/Private-sector-credit-rises-Rs128bn-WoW-to-Rs12tr-65656",
+  "https://mettisglobal.news/SBP-Governor-clarifies-UBL-has-met-all-obligations-no-LCs-refused-65646",
+  "https://mettisglobal.news/SBP-projects-FY27-inflation-at-5575-growth-at-3545-65667",
+  "https://mettisglobal.news/SECP-opens-ETF-trading-through-mutual-fund-apps-65662",
+  "https://mettisglobal.news/Why-the-auto-policy-is-late-65653",
+  "https://propakistani.pk/2026/12/15/another-international-star-set-to-snub-ipl-for-psl/",
+  "https://propakistani.pk/2026/12/15/diesel-falls-below-rs-320-per-litre-petrol-unchanged/",
+  "https://propakistani.pk/2026/12/15/fbr-brings-crypto-and-digital-money-under-tax-reporting-net/",
+  "https://propakistani.pk/2026/12/15/financing-resilience-beyond-recovery/",
+  "https://propakistani.pk/2026/12/15/govt-to-end-fuel-subsidy/",
+  "https://propakistani.pk/2026/12/15/openais-new-500-chatgpt-subscription-comes-with-a-surprising-catch/",
+  "https://propakistani.pk/2026/12/15/rawalpindiz-sign-australian-pace-sensation-for-psl-12/",
+  "https://propakistani.pk/2026/12/15/sbp-allows-14-fintech-operators-to-join-raast-payment-system/",
+  "https://propakistani.pk/2026/12/15/sri-lankan-spin-sensation-and-australian-all-rounder-join-quetta-gladiators-for-psl-12/",
+  "https://propakistani.pk/2026/12/16/sbp-sees-minimal-risk-from-ubl-uae-probe-no-spillover-to-other-banks/",
+  "https://www.brecorder.com/news/40453772/kamal-says-his-party-supports-new-provinces",
+  "https://www.brecorder.com/news/40453773/ihcba-forms-journalist-defence-committee",
+  "https://www.brecorder.com/news/40453774/armys-assistance-has-been-sought-for-development-projects-in-kp",
+  "https://www.brecorder.com/news/40453776/pac-ii-directs-depts-to-expedite-recovery-of-govt-dues",
+  "https://www.brecorder.com/news/40453778/tribute-paid-to-aps-martyrs-sindh-assembly-calls-for-effective-blasphemy-laws",
+  "https://www.brecorder.com/news/40453779/fpcci-elections-tanveer-vows-to-strengthen-economy",
+  "https://www.brecorder.com/news/40453780/sindh-has-legal-right-to-fpcci-presidency-in-upcoming-polls-alvi",
+  "https://www.brecorder.com/news/40453783/small-traders-tax-scheme-mechanism-discussed",
+  "https://www.brecorder.com/news/40453784/climate-resilience-should-be-embedded-in-social-protection-policies-adb",
+  "https://www.brecorder.com/news/40453785/unauthorised-conversion-of-flare-gas-into-cng-pac-panel-directs-ogra-pd-to-formulate-transparent-framework",
+  "https://www.brecorder.com/news/40453855/lce-ogdcl-organise-cleantech-hackathon-2026",
+  "https://www.brecorder.com/news/40453859/murad-inaugurates-pakistans-first-comprehensive-stroke-centre",
+  "https://www.brecorder.com/news/40453860/nccia-hands-over-rs17m-to-online-fraud-victim",
+  "https://www.brecorder.com/news/40453861/new-provinces-must-be-created-through-national-consensus-kaira",
+  "https://www.brecorder.com/news/40453862/phma-north-zone-slams-maintaining-policy-rate",
+  "https://www.brecorder.com/news/40453863/pti-chief-rejects-reports-of-gandapurs-return-as-kp-cm",
+  "https://www.brecorder.com/news/40453864/chinese-bodys-visit-to-parliament-house-pti-seeks-explanation-from-ppp-over-alleged-removal-of-iks-portrait",
+  "https://www.brecorder.com/news/40453865/punjab-govt-committed-to-journalists-welfare-azma",
+  "https://www.brecorder.com/news/40453866/secp-enables-investors-to-buy-etfs-through-mutual-fund-apps",
+  "https://www.brecorder.com/news/40453867/seven-die-as-coach-plunges-into-deep-ravine-in-balochistan",
+  "https://www.brecorder.com/news/40453869/smeda-to-showcase-24-sme-clusters-at-national-expo",
+  "https://www.brecorder.com/news/40453872/gold-slips-on-fed-rate-hike-bets",
+  "https://www.brecorder.com/news/40453873/oil-prices-edge-higher-on-us-inventory-draw",
+  "https://www.brecorder.com/news/40453874/dollar-holds-ground-as-traders-brace-for-more-rate-rises",
+  "https://www.brecorder.com/news/40453875/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl",
+  "https://www.brecorder.com/news/40453876/india-coal-mine-blast-death-toll-rises-to-8-army-joins-rescue-effort",
+  "https://www.brecorder.com/news/40453877/indian-shares-likely-to-open-subdued-lower-crude-oil-prices-to-support",
+  "https://www.brecorder.com/news/40453878/trump-says-he-spoke-to-chinas-xi-about-nvidias-huang",
+  "https://www.brecorder.com/news/40453879/nvidia-ceo-huang-acknowledged-more-affairs-with-foreigners-sources-say",
+  "https://www.brecorder.com/news/40453880/us-fires-six-air-traffic-controllers-for-timecard-fraud-including-two-in-new-york-after-deadly-crash",
+  "https://www.dawn.com/news/2051403/finance-minister-stresses-facilitation-of-financing-for-smes-supporting-export-oriented-enterprises",
+  "https://www.dawn.com/news/2051434/fuel-subsidy-scheme-provided-direct-relief-to-20m-people-pm-told",
+  "https://www.dawn.com/news/2051441/govt-cuts-diesel-rate-by-rs4-per-litre-petrol-price-unchanged",
+  "https://www.dawn.com/news/2051444/senate-passes-bill-making-non-payment-of-petroleum-levy-criminal-offence-punishable-by-3-years-in-prison",
+  "https://www.dawn.com/news/2051527/stocks-extend-losses-amid-cautious-trading",
+  "https://www.dawn.com/news/2051532/national-coordination-and-management-council-takes-up-legal-hurdles-to-cheaper-coal-imports",
+  "https://www.dawn.com/news/2051533/state-bank-chief-eyes-12bn-from-imf-this-week",
+  "https://www.dawn.com/news/2051585/fbr-moves-to-bring-crypto-assets-into-tax-net",
+  "https://www.dawn.com/news/2051596/federal-tax-ombudsman-seeks-fbr-help-to-investigate-missing-fertiliser-stock-in-khuzdar",
+  "https://www.dawn.com/news/2051598/secp-enables-investors-to-buy-sell-etfs-directly-through-mobile-app",
+  "https://www.dawn.com/news/2051599/fbr-directs-tyre-manufacturers-to-install-cameras-at-3-points-on-production-lines"
+ ],
+ "count": 1,
+ "ratings": {
+  "MARI": {
+   "rating": "positive",
+   "horizon": "long_term",
+   "causality": "causal",
+   "confidence": 0.55,
+   "reason": "$246mn Mari PEF due Dec 2026 adds ~800bcf, field life to 2065; offshore/minerals plans",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/MARI-charts-growth-across-Mari-Field-offshore-and-minerals-65657"
+   ]
   }
+ },
+ "sectors": {
+  "Auto Assembler": {
+   "rating": "negative",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.6,
+   "reason": "IMF yet to clear Auto Policy 2026-31; car sales fell 45.9% MoM on delay",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40453785/unauthorised-conversion-of-flare-gas-into-cng-pac-panel-directs-ogra-pd-to-formulate-transparent-framework",
+    "https://mettisglobal.news/PSX-Closing-Bell-A-Fractional-Retreat-65664",
+    "https://mettisglobal.news/Why-the-auto-policy-is-late-65653"
+   ]
+  },
+  "Oil Marketing": {
+   "rating": "negative",
+   "horizon": "single_session",
+   "causality": "causal",
+   "confidence": 0.45,
+   "reason": "Diesel cut Rs4/l effective Dec 16 implies inventory losses; crude at 4-month lows",
+   "text_depth": "full",
+   "sources": [
+    "https://www.dawn.com/news/2051527/stocks-extend-losses-amid-cautious-trading",
+    "https://www.brecorder.com/news/40453877/indian-shares-likely-to-open-subdued-lower-crude-oil-prices-to-support",
+    "https://www.brecorder.com/news/40453873/oil-prices-edge-higher-on-us-inventory-draw",
+    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65669",
+    "https://www.brecorder.com/news/40453785/unauthorised-conversion-of-flare-gas-into-cng-pac-panel-directs-ogra-pd-to-formulate-transparent-framework",
+    "https://mettisglobal.news/Diesel-gets-cheaper-by-Rs4-per-litre-petrol-price-held-steady-65668"
+   ]
+  },
+  "Oil & Gas Exploration": {
+   "rating": "negative",
+   "horizon": "multi_session",
+   "causality": "correlated",
+   "confidence": 0.35,
+   "reason": "Crude near four-month lows weighs on oil-linked wellhead realisations",
+   "text_depth": "full",
+   "sources": [
+    "https://www.dawn.com/news/2051527/stocks-extend-losses-amid-cautious-trading",
+    "https://www.brecorder.com/news/40453877/indian-shares-likely-to-open-subdued-lower-crude-oil-prices-to-support",
+    "https://www.brecorder.com/news/40453873/oil-prices-edge-higher-on-us-inventory-draw",
+    "https://www.dawn.com/news/2051434/fuel-subsidy-scheme-provided-direct-relief-to-20m-people-pm-told"
+   ]
+  },
+  "Refinery": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "correlated",
+   "confidence": 0.3,
+   "reason": "Lower crude and diesel cut; no direct margin change for refiners reported",
+   "text_depth": "full",
+   "sources": [
+    "https://www.dawn.com/news/2051527/stocks-extend-losses-amid-cautious-trading",
+    "https://www.brecorder.com/news/40453877/indian-shares-likely-to-open-subdued-lower-crude-oil-prices-to-support",
+    "https://www.brecorder.com/news/40453873/oil-prices-edge-higher-on-us-inventory-draw",
+    "https://www.brecorder.com/news/40453855/lce-ogdcl-organise-cleantech-hackathon-2026",
+    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65669",
+    "https://www.brecorder.com/news/40453785/unauthorised-conversion-of-flare-gas-into-cng-pac-panel-directs-ogra-pd-to-formulate-transparent-framework"
+   ]
+  },
+  "Islamic Banking": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "correlated",
+   "confidence": 0.4,
+   "reason": "Policy rate held at 12% keeps spreads; $1.2bn IMF tranche due; SBP sees no UBL spillover",
+   "text_depth": "full",
+   "sources": [
+    "https://www.dawn.com/news/2051527/stocks-extend-losses-amid-cautious-trading",
+    "https://www.dawn.com/news/2051533/state-bank-chief-eyes-12bn-from-imf-this-week",
+    "https://www.brecorder.com/news/40453862/phma-north-zone-slams-maintaining-policy-rate",
+    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65669",
+    "https://propakistani.pk/2026/12/16/sbp-sees-minimal-risk-from-ubl-uae-probe-no-spillover-to-other-banks/",
+    "https://propakistani.pk/2026/12/15/sbp-allows-14-fintech-operators-to-join-raast-payment-system/"
+   ]
+  },
+  "Textile": {
+   "rating": "negative",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.35,
+   "reason": "Policy rate held at 12% keeps financing costs high, industry warns on export competitiveness",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40453862/phma-north-zone-slams-maintaining-policy-rate",
+    "https://mettisglobal.news/Nazir-Cotton-Mills-changes-name-to-Nazir-Ventures-65648"
+   ]
+  },
+  "Textile/Synthetic Fibre": {
+   "rating": "negative",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.3,
+   "reason": "Unchanged 12% policy rate keeps borrowing costs high for textile chain",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40453862/phma-north-zone-slams-maintaining-policy-rate",
+    "https://mettisglobal.news/Nazir-Cotton-Mills-changes-name-to-Nazir-Ventures-65648"
+   ]
+  },
+  "Tyre Manufacturing": {
+   "rating": "neutral",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.3,
+   "reason": "FBR camera monitoring by Dec 20 tightens documentation; compliance cost vs curb on evasion",
+   "text_depth": "full",
+   "sources": [
+    "https://www.dawn.com/news/2051599/fbr-directs-tyre-manufacturers-to-install-cameras-at-3-points-on-production-lines"
+   ]
+  },
+  "Fertilizer": {
+   "rating": "neutral",
+   "horizon": "multi_session",
+   "causality": "correlated",
+   "confidence": 0.3,
+   "reason": "Sector led index gains; MARI gas-supply plans long-dated; missing-stock probe immaterial",
+   "text_depth": "full",
+   "sources": [
+    "https://www.dawn.com/news/2051596/federal-tax-ombudsman-seeks-fbr-help-to-investigate-missing-fertiliser-stock-in-khuzdar",
+    "https://mettisglobal.news/PSX-Closing-Bell-A-Fractional-Retreat-65664",
+    "https://mettisglobal.news/MARI-charts-growth-across-Mari-Field-offshore-and-minerals-65657"
+   ]
+  },
+  "Gas Distribution": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
+   "confidence": 0.25,
+   "reason": "Levy-enforcement law and flare-gas framework directive; no tariff change for distributors",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65669",
+    "https://www.brecorder.com/news/40453785/unauthorised-conversion-of-flare-gas-into-cng-pac-panel-directs-ogra-pd-to-formulate-transparent-framework",
+    "https://mettisglobal.news/Diesel-gets-cheaper-by-Rs4-per-litre-petrol-price-held-steady-65668",
+    "https://www.dawn.com/news/2051444/senate-passes-bill-making-non-payment-of-petroleum-levy-criminal-offence-punishable-by-3-years-in-prison",
+    "https://www.dawn.com/news/2051441/govt-cuts-diesel-rate-by-rs4-per-litre-petrol-price-unchanged",
+    "https://propakistani.pk/2026/12/15/diesel-falls-below-rs-320-per-litre-petrol-unchanged/"
+   ]
+  },
+  "Electrical Goods": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "correlated",
+   "confidence": 0.2,
+   "reason": "Only an index-attribution mention of cable/electrical losses; no mechanism",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/PSX-Closing-Bell-A-Fractional-Retreat-65664"
+   ]
+  },
+  "Cement": {
+   "rating": "neutral",
+   "horizon": "long_term",
+   "causality": "noise",
+   "confidence": 0.2,
+   "reason": "Single-company 5MW solar plan (FECTC) does not reprice the sector",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Fecto-Cement-board-approves-5MW-solar-power-plant-65652"
+   ]
+  },
+  "Cement/Conglomerate": {
+   "rating": "neutral",
+   "horizon": "long_term",
+   "causality": "noise",
+   "confidence": 0.2,
+   "reason": "Single-company 5MW solar plan (FECTC) does not reprice the sector",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Fecto-Cement-board-approves-5MW-solar-power-plant-65652"
+   ]
+  }
+ }
 }
