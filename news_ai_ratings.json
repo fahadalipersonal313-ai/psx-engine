@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18T07:39:17Z",
+ "as_of": "2026-12-18T08:38:38Z",
  "provider": "claude-routine",
  "model": "claude-session",
  "depth": "full-text",
@@ -30,19 +30,18 @@
   "https://mettisglobal.news/USA-remains-Pakistans-top-export-destination-in-November-65736",
   "https://mettisglobal.news/VIS-maintains-ABHI-Microfinance-Banks-ratings-at-AA2-65723",
   "https://mettisglobal.news/Wilmar-Chief-Kuok-Khoon-Hong-expected-in-Pakistan-on-December-24-65746",
+  "https://mettisglobal.news/Zuma-Resources-signs-MOU-to-acquire-part-of-WorldCalls-fibre-optic-business-65749",
   "https://propakistani.pk/2026/12/18/airlines-to-file-goods-declarations-electronically/",
-  "https://propakistani.pk/2026/12/18/an-unstoppable-journey-muhammad-junaid-completes-all-six-world-marathon-majors-carries-pakistans-flag-to-new-york/",
-  "https://propakistani.pk/2026/12/18/canada-to-open-permanent-residency-pathway-for-waiters-and-emergency-call-operators/",
-  "https://propakistani.pk/2026/12/18/cda-shares-major-update-on-new-islamabad-convention-and-expo-centre/",
-  "https://propakistani.pk/2026/12/18/fresh-milk-price-increased-in-karachi-new-rate-announced/",
+  "https://propakistani.pk/2026/12/18/epa-imposes-rs-8-44-million-in-fines-on-smoke-emitting-vehicles/",
+  "https://propakistani.pk/2026/12/18/famous-ngo-faces-blacklist-over-rs-691-million-alleged-scam/",
   "https://propakistani.pk/2026/12/18/hyderabad-kingsmen-confirm-mitchell-marshs-8-4-million-psl-deal-is-fully-paid/",
+  "https://propakistani.pk/2026/12/18/ireland-announces-squad-for-historic-pakistan-tour/",
   "https://propakistani.pk/2026/12/18/islamabad-and-rawalpindi-record-coldest-day-of-the-year/",
+  "https://propakistani.pk/2026/12/18/orthopedic-research-grants-awarded-to-three-winners/",
+  "https://propakistani.pk/2026/12/18/pirwadhai-bus-stand-gets-five-new-routes/",
   "https://propakistani.pk/2026/12/18/pm-orders-new-credit-system-to-push-sme-loans-to-rs-2-trillion-by-2028/",
-  "https://propakistani.pk/2026/12/18/russia-eyes-5-billion-trade-with-pakistan-by-2030-says-envoy/",
-  "https://propakistani.pk/2026/12/18/secp-taps-malaysias-islamic-market-experience-in-push-for-interest-free-finance/",
+  "https://propakistani.pk/2026/12/18/zuma-resources-moves-to-acquire-worldcalls-fiber-business/",
   "https://www.brecorder.com/news/40454113/govt-is-online-but-citizens-are-still-unheard",
-  "https://www.brecorder.com/news/40454197/oil-prices-up-more-than-usd3-as-me-tanker-attacks-fan-supply-concerns",
-  "https://www.brecorder.com/news/40454209/me-war-driving-coal-consumption-to-new-high-iea",
   "https://www.brecorder.com/news/40454220/national-t20-cup-will-get-underway-today",
   "https://www.brecorder.com/news/40454222/pm-reaffirms-support-for-qatars-sovereignty-integrity",
   "https://www.brecorder.com/news/40454225/rain-snowfall-likely-this-weekend",
@@ -70,7 +69,8 @@
   "https://www.brecorder.com/news/40454247/south-korean-shares-end-flat-log-weekly-gain-on-tech-deals",
   "https://www.brecorder.com/news/40454248/japan-rubber-futures-rise-to-fresh-15-year-high-on-track-for-fourth-weekly-gain",
   "https://www.brecorder.com/news/40454249/zuma-resources-inks-mou-to-acquire-worldcall-fibre-business",
-  "https://www.dawn.com/news/2051866/adb-signs-45m-package-to-facilitate-financial-inclusion-for-women-in-pakistan",
+  "https://www.brecorder.com/news/40454250/iron-ore-set-for-second-weekly-loss-as-hot-metal-output-hits-nine-month-low",
+  "https://www.brecorder.com/news/40454252/pakistan-launches-its-first-iot-lpwan-network",
   "https://www.dawn.com/news/2051867/ogdc-makes-gas-and-condensate-discovery-in-punjabs-attock-district",
   "https://www.dawn.com/news/2051881/pm-orders-coordinated-action-to-remove-obstacles-facing-value-added-textile-sector",
   "https://www.dawn.com/news/2051882/bank-of-england-wrong-foots-investors-by-holding-rates-but-could-move-in-february",
@@ -93,18 +93,18 @@
    "horizon": "multi_session",
    "causality": "causal",
    "confidence": 0.55,
-   "reason": "Gas/condensate discovery at Garhi X-2 well; adds reserves, flow rates pending",
+   "reason": "Gas/condensate discovery at Garhi X-2 adds reserves; flow rates not yet quantified",
    "text_depth": "full",
    "sources": [
     "https://www.dawn.com/news/2051867/ogdc-makes-gas-and-condensate-discovery-in-punjabs-attock-district"
    ]
   },
   "SNGP": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "noise",
-   "confidence": 0.3,
-   "reason": "RLNG price cut 7% is pass-through; no clear margin effect",
+   "rating": "negative",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.4,
+   "reason": "RLNG price cut ~7-8% on easing crude trims pass-through revenue; effect on margin unclear",
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/RLNG-price-falls-over-7-in-December-65742"
@@ -123,12 +123,25 @@
   }
  },
  "sectors": {
-  "Oil & Gas Exploration": {
+  "Textile": {
    "rating": "positive",
    "horizon": "multi_session",
    "causality": "causal",
    "confidence": 0.5,
-   "reason": "Brent ~$89, +5% weekly on tanker attacks; higher realisations for E&Ps",
+   "reason": "PM orders action on value-added textile hurdles; exports +12% YoY Nov",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Pakistans-textile-exports-rise-12-YoY-in-November-65737",
+    "https://www.dawn.com/news/2052093/textile-exports-rise-721pc-yoy-in-first-five-months-of-fy27",
+    "https://www.dawn.com/news/2051881/pm-orders-coordinated-action-to-remove-obstacles-facing-value-added-textile-sector"
+   ]
+  },
+  "Oil & Gas Exploration": {
+   "rating": "positive",
+   "horizon": "single_session",
+   "causality": "causal",
+   "confidence": 0.5,
+   "reason": "Brent heading for ~5% weekly gain on Middle East tanker attacks lifts E&P realisations",
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/Oil-edges-down-to-89-despite-Middle-East-supply-fears-65747",
@@ -136,83 +149,86 @@
    ]
   },
   "Refinery": {
-   "rating": "positive",
-   "horizon": "multi_session",
+   "rating": "neutral",
+   "horizon": "single_session",
    "causality": "correlated",
-   "confidence": 0.35,
-   "reason": "Crude supply-risk premium may widen margins; PSX flat on oil worries",
+   "confidence": 0.3,
+   "reason": "Crude spike raises inventory gains but squeezes margins; mixed",
    "text_depth": "full",
    "sources": [
+    "https://mettisglobal.news/Oil-edges-down-to-89-despite-Middle-East-supply-fears-65747",
     "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
    ]
   },
-  "Fertilizer": {
+  "Oil Marketing": {
+   "rating": "negative",
+   "horizon": "single_session",
+   "causality": "correlated",
+   "confidence": 0.3,
+   "reason": "Higher crude raises working capital need; petrol price cut trims prices",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Oil-edges-down-to-89-despite-Middle-East-supply-fears-65747",
+    "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
+   ]
+  },
+  "Gas Distribution": {
    "rating": "negative",
    "horizon": "multi_session",
    "causality": "causal",
-   "confidence": 0.35,
-   "reason": "Nov urea offtake -6.5% YoY, nutrient offtake -2.3%; weaker volumes",
+   "confidence": 0.4,
+   "reason": "Ogra notifies ~8% RLNG cut for Sui companies on easing crude",
    "text_depth": "full",
    "sources": [
-    "https://mettisglobal.news/Fertilizer-offtake-falls-2-YoY-in-November-2026-65745"
+    "https://mettisglobal.news/RLNG-price-falls-over-7-in-December-65742",
+    "https://www.dawn.com/news/2051897/ogra-notifies-8pc-cut-in-rlng-rate-due-to-easing-oil-prices"
    ]
   },
-  "Textile": {
+  "Technology/Telecom": {
    "rating": "positive",
    "horizon": "multi_session",
    "causality": "causal",
-   "confidence": 0.45,
-   "reason": "5MFY27 textile exports +7.2%; PM directs action on value-added sector hurdles",
+   "confidence": 0.4,
+   "reason": "Zuma MoU for WorldCall fibre: 20-year rights on 1,248km; MoU stage only",
    "text_depth": "full",
    "sources": [
-    "https://www.dawn.com/news/2052093/textile-exports-rise-721pc-yoy-in-first-five-months-of-fy27",
-    "https://www.dawn.com/news/2051881/pm-orders-coordinated-action-to-remove-obstacles-facing-value-added-textile-sector"
+    "https://mettisglobal.news/Zuma-Resources-signs-MOU-to-acquire-part-of-WorldCalls-fibre-optic-business-65749",
+    "https://www.brecorder.com/news/40454249/zuma-resources-inks-mou-to-acquire-worldcall-fibre-business",
+    "https://propakistani.pk/2026/12/18/zuma-resources-moves-to-acquire-worldcalls-fiber-business/"
    ]
   },
   "Cement": {
    "rating": "negative",
    "horizon": "single_session",
    "causality": "correlated",
+   "confidence": 0.35,
+   "reason": "Heavy cement selling at close; LSM down 1.41% YoY in October",
+   "text_depth": "full",
+   "sources": [
+    "https://www.dawn.com/news/2052031/large-scale-manufacturing-contracts-by-141pc-in-october",
+    "https://mettisglobal.news/PSX-Closing-Bell-Bulls-Stumble-Again-65721"
+   ]
+  },
+  "Fertilizer": {
+   "rating": "negative",
+   "horizon": "single_session",
+   "causality": "causal",
+   "confidence": 0.35,
+   "reason": "Fertilizer offtake down 2% YoY in November (urea, nutrient 2.3% lower)",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Fertilizer-offtake-falls-2-YoY-in-November-2026-65745"
+   ]
+  },
+  "Auto Assembler": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
    "confidence": 0.3,
-   "reason": "Cement led index drag on Thursday; LSM contracted 1.41% in October",
+   "reason": "HCAR planned annual shutdown, routine",
    "text_depth": "full",
    "sources": [
-    "https://mettisglobal.news/PSX-Closing-Bell-Bulls-Stumble-Again-65721",
-    "https://www.dawn.com/news/2052031/large-scale-manufacturing-contracts-by-141pc-in-october"
-   ]
-  },
-  "Technology/IT": {
-   "rating": "positive",
-   "horizon": "multi_session",
-   "causality": "causal",
-   "confidence": 0.45,
-   "reason": "IT/telecom services exports +18.1% in 5MFY27; freelancer receipts +50%",
-   "text_depth": "full",
-   "sources": [
-    "https://www.brecorder.com/news/40454233/pakistan-it-telecom-services-exports-rise-over-18-to-213bn-in-5mfy27",
-    "https://mettisglobal.news/Freelancers-bring-in-966m-in-JulNov-FY27-up-50-YoY-65748"
-   ]
-  },
-  "Islamic Banking": {
-   "rating": "positive",
-   "horizon": "long_term",
-   "causality": "causal",
-   "confidence": 0.3,
-   "reason": "PM orders SME credit system targeting Rs2tr loans by 2028; early-stage plan",
-   "text_depth": "full",
-   "sources": [
-    "https://propakistani.pk/2026/12/18/pm-orders-new-credit-system-to-push-sme-loans-to-rs-2-trillion-by-2028/"
-   ]
-  },
-  "Logistics/Ports": {
-   "rating": "positive",
-   "horizon": "long_term",
-   "causality": "causal",
-   "confidence": 0.25,
-   "reason": "Pak-China agree to deepen maritime cooperation incl. port development; no figures",
-   "text_depth": "full",
-   "sources": [
-    "https://www.dawn.com/news/2052063/pakistan-china-agree-to-deepen-maritime-cooperation"
+    "https://mettisglobal.news/Honda-Atlas-Cars-to-shut-plant-from-December-21-to-January-3-65717"
    ]
   }
  }
