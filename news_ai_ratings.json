@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-21T05:38:21Z",
+ "as_of": "2026-12-21T06:38:25Z",
  "provider": "claude-routine",
  "model": "claude-session",
  "depth": "full-text",
@@ -17,11 +17,11 @@
   "https://propakistani.pk/2026/12/20/climate-innovation-pakistan-grows-portfolio-to-23-startups/",
   "https://propakistani.pk/2026/12/20/dolmen-shopping-festival-takes-shoppers-all-around-the-world/",
   "https://propakistani.pk/2026/12/20/imf-thinks-measuring-wealth-by-land-size-helps-rich-farmers-avoid-taxes/",
-  "https://propakistani.pk/2026/12/20/iran-bans-gta-6-over-nudity-and-violence/",
   "https://propakistani.pk/2026/12/20/islamabad-airport-overtakes-karachi-as-pakistans-busiest-airport/",
   "https://propakistani.pk/2026/12/20/pakistani-students-can-spend-2-weeks-at-the-un-in-switzerland/",
-  "https://propakistani.pk/2026/12/20/senior-bureaucrats-wealth-is-going-public/",
+  "https://propakistani.pk/2026/12/21/3-consecutive-holidays-announced-for-pakistanis/",
   "https://propakistani.pk/2026/12/21/bank-of-khyber-app-and-internet-banking-still-down-two-weeks-after-cyberattack/",
+  "https://propakistani.pk/2026/12/21/imf-wants-higher-taxes-on-solar-panels-and-fertilizers/",
   "https://propakistani.pk/2026/12/21/passco-wheat-theft-costs-national-treasury-rs-15-5-billion/",
   "https://propakistani.pk/2026/12/21/pm-bans-gas-load-shedding-in-balochistan/",
   "https://www.brecorder.com/news/40454508/the-weather",
@@ -32,13 +32,6 @@
   "https://www.brecorder.com/news/40454514/young-people-need-opportunities-to-learn-lead-and-grow",
   "https://www.brecorder.com/news/40454515/weekly-cotton-review-output-surpasses-last-years-level-at-5592m-bales",
   "https://www.brecorder.com/news/40454516/fuuast-researchers-earn-recognition-at-malta-science-conference",
-  "https://www.brecorder.com/news/40454517/free-transport-service-for-thalassemia-and-haemophilia-patients",
-  "https://www.brecorder.com/news/40454520/nccia-advises-citizens-to-avoid-buying-sims-from-street-vendors",
-  "https://www.brecorder.com/news/40454522/imfs-quarterly-review-documents",
-  "https://www.brecorder.com/news/40454523/took-a-long-time-coming",
-  "https://www.brecorder.com/news/40454526/ppp-kp-vows-to-make-organizational-structure-more-active",
-  "https://www.brecorder.com/news/40454527/senate-dy-chairman-for-promoting-public-welfare-ensuring-economic-stability",
-  "https://www.brecorder.com/news/40454528/loss-of-lives-in-massive-quake-pm-president-express-solidarity-with-turkiye",
   "https://www.brecorder.com/news/40454575/spacex-postpones-starship-test-flight-over-launchpad-glitch",
   "https://www.brecorder.com/news/40454576/dunesday-movie-battle-sets-hollywood-record",
   "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data",
@@ -54,6 +47,13 @@
   "https://www.brecorder.com/news/40454587/pakistan-refinery-halts-crude-unit-after-fire-at-plant",
   "https://www.brecorder.com/news/40454588/psx-selling-at-bourse-kse-100-down-over-300-points",
   "https://www.brecorder.com/news/40454589/pakistan-eyes-omani-investment-in-food-processing-to-boost-exports",
+  "https://www.brecorder.com/news/40454590/bangladesh-tightens-security-ahead-of-hasinas-possible-return",
+  "https://www.brecorder.com/news/40454591/india-bonds-tread-water-oil-rally-keeps-traders-wary",
+  "https://www.brecorder.com/news/40454592/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences",
+  "https://www.brecorder.com/news/40454593/australia-163-runs-from-victory-in-second-test-at-tea-after-smith-green-thwart-nz",
+  "https://www.brecorder.com/news/40454594/south-korean-shares-rise-more-than-2-as-chipmakers-jump",
+  "https://www.brecorder.com/news/40454595/palm-oil-jumps-on-firmer-crude-rival-oils",
+  "https://www.brecorder.com/news/40454596/china-hong-kong-stocks-edge-higher-join-regional-gains",
   "https://www.dawn.com/news/2052553/pia-privatisation-being-developed-into-academic-case-study-by-karachis-iba-pms-adviser",
   "https://www.dawn.com/news/2052568/bcci-reports-no-financial-loss-after-wider-10m-bank-cyberattack-impacts-cricket-board-govt-funds",
   "https://www.dawn.com/news/2052682/chinas-balancing-act-in-car-industry",
@@ -69,7 +69,7 @@
    "horizon": "multi_session",
    "causality": "causal",
    "confidence": 0.7,
-   "reason": "CDU and 3 units shut after fire; PSX notice, restart under review, lost throughput",
+   "reason": "CDU and three other units shut after furnace fire; restart under review, lost throughput",
    "text_depth": "full",
    "sources": [
     "https://www.brecorder.com/news/40454587/pakistan-refinery-halts-crude-unit-after-fire-at-plant",
@@ -80,10 +80,10 @@
  "sectors": {
   "Oil & Gas Exploration": {
    "rating": "positive",
-   "horizon": "single_session",
-   "causality": "correlated",
-   "confidence": 0.35,
-   "reason": "Brent up to $90.50 on Middle East attacks; supports E&P realisations",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.5,
+   "reason": "Crude rising on Gulf attacks lifts E&P realisations; supply-risk driven so may reverse",
    "text_depth": "full",
    "sources": [
     "https://www.brecorder.com/news/40454580/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks"
@@ -94,32 +94,21 @@
    "horizon": "long_term",
    "causality": "causal",
    "confidence": 0.3,
-   "reason": "IMF urges ending fertiliser tax exemption; early-stage policy push",
+   "reason": "IMF urges ending fertiliser tax exemption; reform pressure, no decision yet",
    "text_depth": "full",
    "sources": [
     "https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms"
    ]
   },
   "Food": {
-   "rating": "neutral",
+   "rating": "positive",
    "horizon": "multi_session",
    "causality": "causal",
-   "confidence": 0.3,
-   "reason": "Sugar export of 500k t approved but cane floor Rs425/maund lifts costs; mixed",
+   "confidence": 0.4,
+   "reason": "Govt approves extra 500k t sugar exports on surplus; cane floor Rs425 raises cost",
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/Govt-fixes-minimum-sugarcane-price-at-Rs425-per-maund-65780"
-   ]
-  },
-  "Auto Assembler": {
-   "rating": "negative",
-   "horizon": "long_term",
-   "causality": "causal",
-   "confidence": 0.3,
-   "reason": "Chinese EV brands eroding Japanese assemblers' share; structural pressure",
-   "text_depth": "full",
-   "sources": [
-    "https://www.dawn.com/news/2052682/chinas-balancing-act-in-car-industry"
    ]
   }
  }
