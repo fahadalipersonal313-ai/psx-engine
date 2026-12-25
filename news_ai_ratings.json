@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T08:38:09+00:00",
+ "as_of": "2026-12-25T09:37:56+00:00",
  "provider": "claude-routine",
  "model": "claude-session",
  "depth": "full-text",
@@ -28,7 +28,6 @@
   "https://mettisglobal.news/Weekly-Market-Roundup-65885",
   "https://propakistani.pk/2026/12/24/ahsan-iqbal-announces-ptv-revival-plan-with-new-drama-series/",
   "https://propakistani.pk/2026/12/24/ai-is-inventing-research-sources-and-famous-scientists-are-quietly-benefiting/",
-  "https://propakistani.pk/2026/12/24/apples-latest-emergency-iphone-fix-has-an-unexpected-openai-connection/",
   "https://propakistani.pk/2026/12/24/chatgpt-can-now-create-sound-for-your-videos-but-theres-a-catch/",
   "https://propakistani.pk/2026/12/24/chinas-hidden-weapon-could-make-your-next-phone-harder-to-buy/",
   "https://propakistani.pk/2026/12/24/chinas-z-ai-just-gave-away-an-ai-that-thinks-in-loops/",
@@ -36,6 +35,7 @@
   "https://propakistani.pk/2026/12/24/how-golden-reev-and-i-awd-help-the-icaur-v27-take-on-winter-roads/",
   "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/",
   "https://propakistani.pk/2026/12/24/punjabs-ai-office-just-opened-talks-with-an-unexpected-global-partner/",
+  "https://propakistani.pk/2026/12/25/foreign-currency-worth-rs-40-million-seized-at-islamabad-airport/",
   "https://www.brecorder.com/news/40455274/cm-slams-blast-in-bara",
   "https://www.brecorder.com/news/40455276/growing-dog-bite-cases-reviewed-at-new-dc-complex-hyderabad",
   "https://www.brecorder.com/news/40455277/ihc-bars-hospitals-from-recycling-medical-waste",
@@ -83,8 +83,8 @@
    "rating": "positive",
    "horizon": "multi_session",
    "causality": "causal",
-   "confidence": 0.7,
-   "reason": "Plans on-market buyback of up to 60m shares (5.14%), adding demand; needs shareholder approval",
+   "confidence": 0.65,
+   "reason": "Plans on-exchange buyback of up to 60m shares (5.14%), adding demand; shareholder approval still pending",
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/Engro-Holdings-plans-buyback-of-up-to-60m-shares-65872"
@@ -92,68 +92,6 @@
   }
  },
  "sectors": {
-  "Cement": {
-   "rating": "negative",
-   "horizon": "single_session",
-   "causality": "correlated",
-   "confidence": 0.35,
-   "reason": "Cement among main index drags as selling persists on Reko Diq force majeure and weak sentiment",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/Weekly-Market-Roundup-65885",
-    "https://mettisglobal.news/PSX-Closing-Bell-Barely-Adrift-in-Red-65878"
-   ]
-  },
-  "Cement/Conglomerate": {
-   "rating": "negative",
-   "horizon": "single_session",
-   "causality": "correlated",
-   "confidence": 0.35,
-   "reason": "LUCK took 49.8 points off KSE-100; cement selling persists amid Reko Diq uncertainty",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/Weekly-Market-Roundup-65885",
-    "https://mettisglobal.news/PSX-Closing-Bell-Barely-Adrift-in-Red-65878"
-   ]
-  },
-  "Fertilizer": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "noise",
-   "confidence": 0.2,
-   "reason": "EFERT gained in a flat market; youth/farm loan totals are cumulative, with no new sector mechanism",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/PSX-Closing-Bell-Barely-Adrift-in-Red-65878",
-    "https://mettisglobal.news/PM-Youth-Loan-Scheme-disbursements-reach-Rs287bn-65876"
-   ]
-  },
-  "Gas Distribution": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "noise",
-   "confidence": 0.2,
-   "reason": "Petrol price revision has no direct mechanism to gas utility returns",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/Petrol-climbs-Rs2-to-Rs305-per-litre-as-diesel-stays-at-Rs314-65884",
-    "https://www.dawn.com/news/2053508/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged-at-rs314",
-    "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/"
-   ]
-  },
-  "Islamic Banking": {
-   "rating": "positive",
-   "horizon": "multi_session",
-   "causality": "correlated",
-   "confidence": 0.3,
-   "reason": "SBP reserves up $703m on IMF funds, Rs205bn Shariah OMO liquidity, SME lending growing with lower NPLs",
-   "text_depth": "full",
-   "sources": [
-    "https://www.dawn.com/news/2053616/sme-borrowers-jump-by-81pc-in-two-years",
-    "https://mettisglobal.news/SBP-reserves-rise-703m-to-2255bn-65883",
-    "https://mettisglobal.news/OMO-Result-SBP-injects-Rs465bn-65873"
-   ]
-  },
   "Logistics/Ports": {
    "rating": "neutral",
    "horizon": "multi_session",
@@ -166,17 +104,20 @@
     "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886"
    ]
   },
-  "Oil & Gas Exploration": {
+  "Refinery": {
    "rating": "negative",
    "horizon": "multi_session",
    "causality": "causal",
-   "confidence": 0.4,
-   "reason": "Brent down 27% from October peak to $86-90 lowers oil-linked realisations; Gulf supply risk remains",
+   "confidence": 0.55,
+   "reason": "Diesel cracks down nearly 60% from peak and gasoline cracks from $63 to $18, squeezing refining margins",
    "text_depth": "full",
    "sources": [
     "https://www.brecorder.com/news/40455291/japans-nikkei-slips-as-tech-shares-track-declines-for-us-peers",
     "https://mettisglobal.news/Petrol-climbs-Rs2-to-Rs305-per-litre-as-diesel-stays-at-Rs314-65884",
-    "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886"
+    "https://www.dawn.com/news/2053508/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged-at-rs314",
+    "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886",
+    "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/",
+    "https://mettisglobal.news/PSX-Closing-Bell-Barely-Adrift-in-Red-65878"
    ]
   },
   "Oil Marketing": {
@@ -194,38 +135,78 @@
     "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/"
    ]
   },
+  "Oil & Gas Exploration": {
+   "rating": "negative",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.35,
+   "reason": "Brent down 27% from October peak to $86-90 cuts oil-linked realisations; Gulf supply risk limits downside",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40455291/japans-nikkei-slips-as-tech-shares-track-declines-for-us-peers",
+    "https://mettisglobal.news/Petrol-climbs-Rs2-to-Rs305-per-litre-as-diesel-stays-at-Rs314-65884",
+    "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886"
+   ]
+  },
   "Power Generation": {
    "rating": "positive",
    "horizon": "long_term",
    "causality": "causal",
    "confidence": 0.4,
-   "reason": "Fesco, Gepco, Iesco bids due Mar-May 2027; private discos could cut losses and circular debt",
+   "reason": "Fesco, Gepco, Iesco bids planned Mar-May 2027; private discos could cut losses and circular debt",
    "text_depth": "full",
    "sources": [
     "https://www.dawn.com/news/2053685/govt-to-hold-bids-for-faisalabad-gujranwala-islamabad-discos-by-may-2027"
    ]
   },
-  "Real Estate": {
+  "Islamic Banking": {
    "rating": "positive",
    "horizon": "multi_session",
-   "causality": "causal",
-   "confidence": 0.55,
-   "reason": "Rs723bn subsidised housing loans approved, Rs152bn disbursed, lifting housing demand",
+   "causality": "correlated",
+   "confidence": 0.25,
+   "reason": "Reserves up $703m on IMF funds and SME bad loans down to 12%, but MEBL and banks were sold this week",
    "text_depth": "full",
    "sources": [
-    "https://propakistani.pk/2026/12/24/govt-approves-nearly-rs-1-trillion-housing-loans-for-121000-families/"
+    "https://www.dawn.com/news/2053616/sme-borrowers-jump-by-81pc-in-two-years",
+    "https://mettisglobal.news/SBP-reserves-rise-703m-to-2255bn-65883",
+    "https://mettisglobal.news/OMO-Result-SBP-injects-Rs465bn-65873"
    ]
   },
-  "Refinery": {
+  "Cement": {
    "rating": "negative",
-   "horizon": "multi_session",
-   "causality": "causal",
-   "confidence": 0.55,
-   "reason": "Diesel cracks down nearly 60% from peak and gasoline cracks $63 to $18, squeezing refining margins",
+   "horizon": "single_session",
+   "causality": "correlated",
+   "confidence": 0.35,
+   "reason": "Cement took 281 points off KSE-100 this week as Reko Diq force majeure drove broad selling",
    "text_depth": "full",
    "sources": [
-    "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886",
+    "https://mettisglobal.news/Weekly-Market-Roundup-65885",
     "https://mettisglobal.news/PSX-Closing-Bell-Barely-Adrift-in-Red-65878"
+   ]
+  },
+  "Cement/Conglomerate": {
+   "rating": "negative",
+   "horizon": "single_session",
+   "causality": "correlated",
+   "confidence": 0.35,
+   "reason": "Cement took 281 points off KSE-100 this week as Reko Diq force majeure drove broad selling",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Weekly-Market-Roundup-65885",
+    "https://mettisglobal.news/PSX-Closing-Bell-Barely-Adrift-in-Red-65878"
+   ]
+  },
+  "Gas Distribution": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
+   "confidence": 0.15,
+   "reason": "Petrol price revision has no direct mechanism to gas utility returns",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Petrol-climbs-Rs2-to-Rs305-per-litre-as-diesel-stays-at-Rs314-65884",
+    "https://www.dawn.com/news/2053508/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged-at-rs314",
+    "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/"
    ]
   },
   "Technology/Telecom": {
@@ -233,7 +214,7 @@
    "horizon": "single_session",
    "causality": "noise",
    "confidence": 0.1,
-   "reason": "Matched story is a petrol price change; no telecom mechanism",
+   "reason": "Matched story is a petrol price change; no sector mechanism",
    "text_depth": "full",
    "sources": [
     "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/"
@@ -244,10 +225,34 @@
    "horizon": "single_session",
    "causality": "noise",
    "confidence": 0.1,
-   "reason": "Matched story is a petrol price change; no device mechanism",
+   "reason": "Matched story is a petrol price change; no sector mechanism",
    "text_depth": "full",
    "sources": [
     "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/"
+   ]
+  },
+  "Real Estate": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.55,
+   "reason": "Rs723bn subsidised housing loans approved, Rs152bn disbursed, lifting housing demand",
+   "text_depth": "full",
+   "sources": [
+    "https://propakistani.pk/2026/12/24/govt-approves-nearly-rs-1-trillion-housing-loans-for-121000-families/",
+    "https://mettisglobal.news/Packages-to-book-Rs15bn-gain-on-land-swap-with-DHA-Lahore-65877"
+   ]
+  },
+  "Fertilizer": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
+   "confidence": 0.2,
+   "reason": "EFERT rose in a flat market; farm and youth loan totals are cumulative, no new sector mechanism",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/PSX-Closing-Bell-Barely-Adrift-in-Red-65878",
+    "https://mettisglobal.news/PM-Youth-Loan-Scheme-disbursements-reach-Rs287bn-65876"
    ]
   },
   "Textile": {
