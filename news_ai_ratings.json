@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-25T06:38:16+00:00",
+ "as_of": "2026-12-25T07:38:08+00:00",
  "provider": "claude-routine",
  "model": "claude-session",
  "depth": "full-text",
- "articles_read": 70,
+ "articles_read": 71,
  "read_urls": [
   "https://mettisglobal.news/Cherat-Packaging-retains-AA1-ratings-with-Positive-outlook-65870",
   "https://mettisglobal.news/Engro-Holdings-plans-buyback-of-up-to-60m-shares-65872",
@@ -36,14 +36,6 @@
   "https://propakistani.pk/2026/12/24/how-golden-reev-and-i-awd-help-the-icaur-v27-take-on-winter-roads/",
   "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/",
   "https://propakistani.pk/2026/12/24/punjabs-ai-office-just-opened-talks-with-an-unexpected-global-partner/",
-  "https://www.brecorder.com/news/40455209/gohar-confirms-govt-pti-talks",
-  "https://www.brecorder.com/news/40455210/ogdc-signs-contract-with-slb-to-deploy-digital-drilling-platform",
-  "https://www.brecorder.com/news/40455212/the-quaids-unrealised-promise",
-  "https://www.brecorder.com/news/40455213/the-disunited-nations",
-  "https://www.brecorder.com/news/40455217/ji-urges-govt-to-extend-fuel-relief-package-for-three-more-months",
-  "https://www.brecorder.com/news/40455219/corporate-sector-offered-free-tool-to-detect-cybersecurity-risks",
-  "https://www.brecorder.com/news/40455272/birth-anniversary-of-quaid-e-azam-ahsan-dissatisfied-with-lack-of-visible-preparations-in-capital-for-celebrations",
-  "https://www.brecorder.com/news/40455273/bok-celebrates-christmas-with-staff",
   "https://www.brecorder.com/news/40455274/cm-slams-blast-in-bara",
   "https://www.brecorder.com/news/40455275/dg-pfa-extends-christmas-greetings-to-christian-community",
   "https://www.brecorder.com/news/40455276/growing-dog-bite-cases-reviewed-at-new-dc-complex-hyderabad",
@@ -65,6 +57,15 @@
   "https://www.brecorder.com/news/40455292/iron-ore-set-for-third-weekly-loss-as-china-demand-sags-supply-looms",
   "https://www.brecorder.com/news/40455293/australias-east-coast-battered-by-rare-christmas-day-storms",
   "https://www.brecorder.com/news/40455294/five-jailed-over-thai-school-bus-fire-that-killed-23",
+  "https://www.brecorder.com/news/40455295/kishan-carries-india-to-t20-series-victory-over-sri-lanka",
+  "https://www.brecorder.com/news/40455296/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions",
+  "https://www.brecorder.com/news/40455297/cinema-revival-2026-was-box-offices-best-year-of-the-decade",
+  "https://www.brecorder.com/news/40455298/proud-latham-joins-elite-few-new-zealanders-to-play-100-tests",
+  "https://www.brecorder.com/news/40455299/trump-says-we-will-find-out-cause-of-deadly-serbia-blast",
+  "https://www.brecorder.com/news/40455300/britains-draper-pulls-out-of-australian-open",
+  "https://www.brecorder.com/news/40455301/pope-hopes-peace-of-christmas-will-spread-around-the-world",
+  "https://www.brecorder.com/news/40455302/china-shares-lab-findings-on-mers-cases-who",
+  "https://www.brecorder.com/news/40455303/norad-tracks-santas-christmas-eve-sleigh-ride-for-71st-year",
   "https://www.dawn.com/news/2053508/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged-at-rs314",
   "https://www.dawn.com/news/2053608/equity-investors-cautious-amid-volatility",
   "https://www.dawn.com/news/2053616/sme-borrowers-jump-by-81pc-in-two-years",
@@ -76,25 +77,14 @@
   "https://www.dawn.com/news/2053687/secp-names-82-illegal-investment-schemes-involved-in-unauthorised-deposit-taking-activities",
   "https://www.dawn.com/news/2053689/world-bank-affiliated-think-tank-questions-imf-call-to-lower-income-tax-threshold"
  ],
- "count": 2,
+ "count": 1,
  "ratings": {
-  "OGDC": {
-   "rating": "positive",
-   "horizon": "long_term",
-   "causality": "causal",
-   "confidence": 0.35,
-   "reason": "Signed 3-yr SLB digital drilling contract; efficiency gain likely but unquantified",
-   "text_depth": "full",
-   "sources": [
-    "https://www.brecorder.com/news/40455210/ogdc-signs-contract-with-slb-to-deploy-digital-drilling-platform"
-   ]
-  },
   "ENGROH": {
    "rating": "positive",
    "horizon": "multi_session",
    "causality": "causal",
-   "confidence": 0.75,
-   "reason": "Plans buyback of up to 60m shares (5.14% of capital) via PSX; needs shareholder approval",
+   "confidence": 0.7,
+   "reason": "Plans on-market buyback of up to 60m shares (5.14%), adding demand; needs shareholder approval",
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/Engro-Holdings-plans-buyback-of-up-to-60m-shares-65872"
@@ -102,73 +92,12 @@
   }
  },
  "sectors": {
-  "Refinery": {
-   "rating": "negative",
-   "horizon": "multi_session",
-   "causality": "causal",
-   "confidence": 0.5,
-   "reason": "Diesel, jet and gasoline cracks have dropped sharply, squeezing refining margins",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886"
-   ]
-  },
-  "Oil Marketing": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "correlated",
-   "confidence": 0.35,
-   "reason": "Petrol up Rs2, diesel flat: marginal inventory gain, no change to regulated margins",
-   "text_depth": "full",
-   "sources": [
-    "https://www.brecorder.com/news/40455217/ji-urges-govt-to-extend-fuel-relief-package-for-three-more-months",
-    "https://mettisglobal.news/Petrol-climbs-Rs2-to-Rs305-per-litre-as-diesel-stays-at-Rs314-65884",
-    "https://www.dawn.com/news/2053508/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged-at-rs314",
-    "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886",
-    "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/"
-   ]
-  },
-  "Oil & Gas Exploration": {
-   "rating": "negative",
-   "horizon": "multi_session",
-   "causality": "causal",
-   "confidence": 0.35,
-   "reason": "Brent down 27% from October peak to about $86-89 trims realised prices; Gulf supply risk remains",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886"
-   ]
-  },
-  "Power Generation": {
-   "rating": "positive",
-   "horizon": "long_term",
-   "causality": "causal",
-   "confidence": 0.4,
-   "reason": "Bids for three Discos planned Mar-May 2027; better recovery would ease circular debt",
-   "text_depth": "full",
-   "sources": [
-    "https://www.dawn.com/news/2053685/govt-to-hold-bids-for-faisalabad-gujranwala-islamabad-discos-by-may-2027"
-   ]
-  },
-  "Islamic Banking": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "correlated",
-   "confidence": 0.35,
-   "reason": "SBP injects Rs205bn via Shariah OMO at 12.12%, reserves up, SME bad loans down; no new margin driver",
-   "text_depth": "full",
-   "sources": [
-    "https://www.dawn.com/news/2053616/sme-borrowers-jump-by-81pc-in-two-years",
-    "https://mettisglobal.news/SBP-reserves-rise-703m-to-2255bn-65883",
-    "https://mettisglobal.news/OMO-Result-SBP-injects-Rs465bn-65873"
-   ]
-  },
   "Cement": {
-   "rating": "neutral",
+   "rating": "negative",
    "horizon": "single_session",
    "causality": "correlated",
-   "confidence": 0.3,
-   "reason": "Cement sold off in weekly and daily market wraps; price action already traded, no new driver",
+   "confidence": 0.35,
+   "reason": "Cement among main index drags as selling persists on Reko Diq force majeure and weak sentiment",
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/Weekly-Market-Roundup-65885",
@@ -176,23 +105,35 @@
    ]
   },
   "Cement/Conglomerate": {
-   "rating": "neutral",
+   "rating": "negative",
    "horizon": "single_session",
    "causality": "correlated",
-   "confidence": 0.3,
-   "reason": "Market wraps report past cement selling only; no new cash-flow driver",
+   "confidence": 0.35,
+   "reason": "LUCK took 49.8 points off KSE-100; cement selling persists amid Reko Diq uncertainty",
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/Weekly-Market-Roundup-65885",
     "https://mettisglobal.news/PSX-Closing-Bell-Barely-Adrift-in-Red-65878"
    ]
   },
+  "Fertilizer": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
+   "confidence": 0.2,
+   "reason": "EFERT gained in a flat market; youth/farm loan totals are cumulative, with no new sector mechanism",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/PSX-Closing-Bell-Barely-Adrift-in-Red-65878",
+    "https://mettisglobal.news/PM-Youth-Loan-Scheme-disbursements-reach-Rs287bn-65876"
+   ]
+  },
   "Gas Distribution": {
    "rating": "neutral",
    "horizon": "single_session",
    "causality": "noise",
-   "confidence": 0.15,
-   "reason": "Only matched stories are petrol price changes; no gas tariff or distribution mechanism",
+   "confidence": 0.2,
+   "reason": "Petrol price revision has no direct mechanism to gas utility returns",
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/Petrol-climbs-Rs2-to-Rs305-per-litre-as-diesel-stays-at-Rs314-65884",
@@ -200,15 +141,91 @@
     "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/"
    ]
   },
-  "Logistics/Ports": {
-   "rating": "neutral",
-   "horizon": "long_term",
-   "causality": "noise",
-   "confidence": 0.2,
-   "reason": "Global oil flow report only; no direct link to Pakistani port earnings",
+  "Islamic Banking": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "correlated",
+   "confidence": 0.3,
+   "reason": "SBP reserves up $703m on IMF funds, Rs205bn Shariah OMO liquidity, SME lending growing with lower NPLs",
    "text_depth": "full",
    "sources": [
+    "https://www.dawn.com/news/2053616/sme-borrowers-jump-by-81pc-in-two-years",
+    "https://mettisglobal.news/SBP-reserves-rise-703m-to-2255bn-65883",
+    "https://mettisglobal.news/OMO-Result-SBP-injects-Rs465bn-65873"
+   ]
+  },
+  "Logistics/Ports": {
+   "rating": "neutral",
+   "horizon": "multi_session",
+   "causality": "noise",
+   "confidence": 0.2,
+   "reason": "Gulf shipping attacks and US-China truce are global context; no stated effect on Pakistani port volumes",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40455296/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions",
     "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886"
+   ]
+  },
+  "Oil & Gas Exploration": {
+   "rating": "negative",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.4,
+   "reason": "Brent down 27% from October peak to $86-90 lowers oil-linked realisations; Gulf supply risk remains",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40455291/japans-nikkei-slips-as-tech-shares-track-declines-for-us-peers",
+    "https://mettisglobal.news/Petrol-climbs-Rs2-to-Rs305-per-litre-as-diesel-stays-at-Rs314-65884",
+    "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886"
+   ]
+  },
+  "Oil Marketing": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "causal",
+   "confidence": 0.3,
+   "reason": "Petrol up Rs2 gives a marginal inventory gain; diesel flat and no change to OMC margins",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40455291/japans-nikkei-slips-as-tech-shares-track-declines-for-us-peers",
+    "https://mettisglobal.news/Petrol-climbs-Rs2-to-Rs305-per-litre-as-diesel-stays-at-Rs314-65884",
+    "https://www.dawn.com/news/2053508/govt-raises-petrol-price-by-rs2-per-litre-keeps-diesel-rate-unchanged-at-rs314",
+    "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886",
+    "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/"
+   ]
+  },
+  "Power Generation": {
+   "rating": "positive",
+   "horizon": "long_term",
+   "causality": "causal",
+   "confidence": 0.4,
+   "reason": "Fesco, Gepco, Iesco bids due Mar-May 2027; private discos could cut losses and circular debt",
+   "text_depth": "full",
+   "sources": [
+    "https://www.dawn.com/news/2053685/govt-to-hold-bids-for-faisalabad-gujranwala-islamabad-discos-by-may-2027"
+   ]
+  },
+  "Real Estate": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.55,
+   "reason": "Rs723bn subsidised housing loans approved, Rs152bn disbursed, lifting housing demand",
+   "text_depth": "full",
+   "sources": [
+    "https://propakistani.pk/2026/12/24/govt-approves-nearly-rs-1-trillion-housing-loans-for-121000-families/"
+   ]
+  },
+  "Refinery": {
+   "rating": "negative",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.55,
+   "reason": "Diesel cracks down nearly 60% from peak and gasoline cracks $63 to $18, squeezing refining margins",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Oil-market-adequately-supplied-despite-Gulf-attacks-JP-Morgan-65886",
+    "https://mettisglobal.news/PSX-Closing-Bell-Barely-Adrift-in-Red-65878"
    ]
   },
   "Technology/Telecom": {
@@ -216,7 +233,7 @@
    "horizon": "single_session",
    "causality": "noise",
    "confidence": 0.1,
-   "reason": "Only matched story is a petrol price rise; no technology mechanism",
+   "reason": "Matched story is a petrol price change; no telecom mechanism",
    "text_depth": "full",
    "sources": [
     "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/"
@@ -227,33 +244,10 @@
    "horizon": "single_session",
    "causality": "noise",
    "confidence": 0.1,
-   "reason": "Only matched story is a petrol price rise; no device-sector mechanism",
+   "reason": "Matched story is a petrol price change; no device mechanism",
    "text_depth": "full",
    "sources": [
     "https://propakistani.pk/2026/12/24/petrol-price-increased-3rd-day-in-a-row/"
-   ]
-  },
-  "Real Estate": {
-   "rating": "positive",
-   "horizon": "multi_session",
-   "causality": "causal",
-   "confidence": 0.5,
-   "reason": "Housing scheme approvals reach Rs723bn, Rs152bn disbursed; large undrawn pipeline supports demand",
-   "text_depth": "full",
-   "sources": [
-    "https://propakistani.pk/2026/12/24/govt-approves-nearly-rs-1-trillion-housing-loans-for-121000-families/"
-   ]
-  },
-  "Fertilizer": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "noise",
-   "confidence": 0.2,
-   "reason": "Past session gains and cumulative youth/farm loan totals; no new fertilizer driver",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/PSX-Closing-Bell-Barely-Adrift-in-Red-65878",
-    "https://mettisglobal.news/PM-Youth-Loan-Scheme-disbursements-reach-Rs287bn-65876"
    ]
   },
   "Textile": {
@@ -261,18 +255,18 @@
    "horizon": "long_term",
    "causality": "causal",
    "confidence": 0.3,
-   "reason": "Govt cutting input tariffs and pitching global brands for apparel orders; early stage, no order value",
+   "reason": "Input tariff cuts incl. MMF and $1.3bn export financing pitched to global buyers; no new orders yet",
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/Pakistan-pitches-reforms-to-global-brands-to-boost-apparel-sourcing-65869"
    ]
   },
   "Textile/Synthetic Fibre": {
-   "rating": "negative",
+   "rating": "positive",
    "horizon": "long_term",
    "causality": "causal",
    "confidence": 0.3,
-   "reason": "Tariff rationalisation on man-made fibre inputs could cut protection for local fibre makers; early stage",
+   "reason": "Input tariff cuts incl. MMF and $1.3bn export financing pitched to global buyers; no new orders yet",
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/Pakistan-pitches-reforms-to-global-brands-to-boost-apparel-sourcing-65869"
