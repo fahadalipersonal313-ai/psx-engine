@@ -1,35 +1,37 @@
 {
- "as_of": "2026-12-29T05:38:43+00:00",
+ "as_of": "2026-12-29T06:38:39+00:00",
  "provider": "claude-routine",
  "model": "claude-session",
  "depth": "full-text",
- "articles_read": 75,
+ "articles_read": 78,
  "read_urls": [
   "https://mettisglobal.news/Asian-markets-advance-Japan-South-Korea-lead-gains-65916",
   "https://mettisglobal.news/Bawany-Airs-sugar-unit-to-start-crushing-on-January-10-65901",
   "https://mettisglobal.news/ECC-approves-Rs129bn-for-circular-debt-Rs15bn-for-digital-learning-65910",
   "https://mettisglobal.news/FFC-tops-PSXs-Top-25-Companies-list-for-2025-65920",
   "https://mettisglobal.news/Gold-eases-to-3617-on-sticky-US-inflation-65897",
+  "https://mettisglobal.news/Gold-holds-above-3600-as-dollar-stalls-65923",
   "https://mettisglobal.news/Gold-price-in-Pakistan-falls-Rs3600-per-tola-65903",
   "https://mettisglobal.news/Govt-borrows-Rs32bn-debt-in-a-week-65918",
-  "https://mettisglobal.news/Govt-committed-to-conducive-business-environment-65904",
   "https://mettisglobal.news/How-did-Pakistans-economy-survive-2026-65906",
   "https://mettisglobal.news/M2-falls-by-Rs205bn-in-a-week-65917",
   "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65912",
   "https://mettisglobal.news/NBP-issues-foreign-exchange-rates-65915",
   "https://mettisglobal.news/OMO-Result-SBP-injects-Rs13tr-65905",
+  "https://mettisglobal.news/Oil-climbs-to-91-on-Strait-of-Hormuz-tensions-65922",
   "https://mettisglobal.news/PSX-Closing-Bell-A-RedLetter-Blip-65908",
   "https://mettisglobal.news/Panther-Tyres-issues-Rs3bn-shortterm-Sukuk-65907",
   "https://mettisglobal.news/Petrol-steady-at-Rs305-diesel-at-Rs314-65911",
   "https://mettisglobal.news/Private-sector-credit-rises-Rs815bn-WoW-to-Rs12tr-65919",
   "https://mettisglobal.news/SBPs-net-FX-purchases-rise-to-759m-in-September-65913",
   "https://mettisglobal.news/SECP-orders-TRG-to-hold-five-AGMs-Board-election-65900",
+  "https://mettisglobal.news/SECP-tightens-consumer-protection-rules-for-microfinance-companies-65924",
   "https://mettisglobal.news/Senator-Aurangzeb-urges-timely-preparations-for-AMLCFT-mutual-evaluation-65914",
   "https://mettisglobal.news/TPL-REIT-Fund-I-clarifies-misleading-notice-on-Saima-Mangrove-project-65895",
   "https://mettisglobal.news/Treet-Battery-partners-with-Haball-to-digitize-distribution-network-65902",
   "https://mettisglobal.news/US-Tribunal-dismisses-all-Zia-Chishti-claims-65898",
   "https://mettisglobal.news/Zia-Chishti-to-challenge-US-Award-eyes-TRG-Board-seat-65899",
-  "https://propakistani.pk/2026/12/28/anthropic-quietly-pulls-hidden-claude-feature-after-developers-catch-it-scanning-pcs/",
+  "https://mettisglobal.news/easypaisa-Charcoal-join-hands-to-promote-cashless-shopping-65921",
   "https://propakistani.pk/2026/12/28/anthropic-tried-to-explain-claudes-hidden-pc-scanner-it-backfired-badly/",
   "https://propakistani.pk/2026/12/28/fuel-prices-stable-after-long-weekend/",
   "https://propakistani.pk/2026/12/28/major-banks-are-handing-cyber-chiefs-unlimited-budgets-over-a-growing-ai-threat/",
@@ -38,6 +40,7 @@
   "https://propakistani.pk/2026/12/29/crypto-industry-proposes-10-investor-and-15-trader-tax-to-fbr/",
   "https://propakistani.pk/2026/12/29/govt-expands-anti-money-laundering-powers-to-islamabad-ctd-pushes-ai-monitoring/",
   "https://propakistani.pk/2026/12/29/govt-to-announce-rs-7-per-unit-electricity-tariff-cut-for-industries-today/",
+  "https://propakistani.pk/2026/12/29/mg-ships-pakistan-made-cars-to-bangladesh/",
   "https://propakistani.pk/2026/12/29/pakistan-to-receive-4th-qatari-lng-cargo-as-spot-tender-fails/",
   "https://www.brecorder.com/news/40455714/motorcycle-driving-licences-itp-ends-42-day-learner-period-requirement",
   "https://www.brecorder.com/news/40455715/over-67pc-work-on-islamabad-expressway-road-completed",
@@ -83,17 +86,6 @@
  ],
  "count": 4,
  "ratings": {
-  "FFC": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "noise",
-   "confidence": 0.3,
-   "reason": "PSX Top 25 Companies 2025 award; recognition only, no cash-flow mechanism",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/FFC-tops-PSXs-Top-25-Companies-list-for-2025-65920"
-   ]
-  },
   "HUBC": {
    "rating": "neutral",
    "horizon": "single_session",
@@ -105,7 +97,7 @@
     "https://mettisglobal.news/FFC-tops-PSXs-Top-25-Companies-list-for-2025-65920"
    ]
   },
-  "SAZEW": {
+  "FFC": {
    "rating": "neutral",
    "horizon": "single_session",
    "causality": "noise",
@@ -126,53 +118,34 @@
    "sources": [
     "https://mettisglobal.news/FFC-tops-PSXs-Top-25-Companies-list-for-2025-65920"
    ]
+  },
+  "SAZEW": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
+   "confidence": 0.3,
+   "reason": "PSX Top 25 Companies 2025 award; recognition only, no cash-flow mechanism",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/FFC-tops-PSXs-Top-25-Companies-list-for-2025-65920"
+   ]
   }
  },
  "sectors": {
-  "Power Generation": {
-   "rating": "positive",
-   "horizon": "multi_session",
-   "causality": "causal",
-   "confidence": 0.65,
-   "reason": "ECC approved Rs129bn circular-debt clearance; improves IPP receivables and liquidity",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65912",
-    "https://propakistani.pk/2026/12/29/govt-to-announce-rs-7-per-unit-electricity-tariff-cut-for-industries-today/",
-    "https://mettisglobal.news/ECC-approves-Rs129bn-for-circular-debt-Rs15bn-for-digital-learning-65910",
-    "https://www.dawn.com/news/2054370/ecc-approves-rs129bn-grant-to-clear-power-sector-circular-debt-rs15bn-to-promote-digital-learning"
-   ]
-  },
-  "Oil & Gas Exploration": {
-   "rating": "positive",
-   "horizon": "single_session",
-   "causality": "correlated",
-   "confidence": 0.4,
-   "reason": "Hormuz tanker attacks lift crude; supports E&P realised prices if sustained",
-   "text_depth": "full",
-   "sources": [
-    "https://www.brecorder.com/news/40455783/indian-rupee-may-deepen-slide-with-year-end-dollar-bids-oil-prices-in-focus",
-    "https://www.brecorder.com/news/40455782/indian-shares-see-muted-start-as-hormuz-attacks-lift-oil-prices",
-    "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern",
-    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65912",
-    "https://www.brecorder.com/news/40455720/russian-oil-exports-beyond-china-india-remain-limited-in-2026",
-    "https://www.brecorder.com/news/40455726/japans-nov-oil-imports-rise-as-us-shipments-surge"
-   ]
-  },
   "Refinery": {
    "rating": "neutral",
    "horizon": "single_session",
    "causality": "correlated",
    "confidence": 0.3,
-   "reason": "Crude edging up on Hormuz risk; domestic fuel prices unchanged, no margin change",
+   "reason": "Brent up on Hormuz risk; domestic fuel prices unchanged, no clear margin change",
    "text_depth": "full",
    "sources": [
+    "https://mettisglobal.news/Oil-climbs-to-91-on-Strait-of-Hormuz-tensions-65922",
     "https://www.brecorder.com/news/40455783/indian-rupee-may-deepen-slide-with-year-end-dollar-bids-oil-prices-in-focus",
     "https://www.brecorder.com/news/40455782/indian-shares-see-muted-start-as-hormuz-attacks-lift-oil-prices",
     "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern",
     "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65912",
-    "https://www.brecorder.com/news/40455720/russian-oil-exports-beyond-china-india-remain-limited-in-2026",
-    "https://www.brecorder.com/news/40455726/japans-nov-oil-imports-rise-as-us-shipments-surge"
+    "https://www.brecorder.com/news/40455720/russian-oil-exports-beyond-china-india-remain-limited-in-2026"
    ]
   },
   "Oil Marketing": {
@@ -183,42 +156,28 @@
    "reason": "Petrol/diesel prices held unchanged for Dec 29; no margin or inventory change",
    "text_depth": "full",
    "sources": [
+    "https://mettisglobal.news/Oil-climbs-to-91-on-Strait-of-Hormuz-tensions-65922",
     "https://www.brecorder.com/news/40455797/psx-buying-at-equities-kse-100-up-400-points",
+    "https://www.brecorder.com/news/40455783/indian-rupee-may-deepen-slide-with-year-end-dollar-bids-oil-prices-in-focus",
+    "https://www.brecorder.com/news/40455782/indian-shares-see-muted-start-as-hormuz-attacks-lift-oil-prices",
+    "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern",
+    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65912"
+   ]
+  },
+  "Oil & Gas Exploration": {
+   "rating": "positive",
+   "horizon": "single_session",
+   "causality": "correlated",
+   "confidence": 0.4,
+   "reason": "Hormuz tanker strikes lift Brent to $91; supports E&P realised prices if sustained",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Oil-climbs-to-91-on-Strait-of-Hormuz-tensions-65922",
     "https://www.brecorder.com/news/40455783/indian-rupee-may-deepen-slide-with-year-end-dollar-bids-oil-prices-in-focus",
     "https://www.brecorder.com/news/40455782/indian-shares-see-muted-start-as-hormuz-attacks-lift-oil-prices",
     "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern",
     "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65912",
     "https://www.brecorder.com/news/40455720/russian-oil-exports-beyond-china-india-remain-limited-in-2026"
-   ]
-  },
-  "Gas Distribution": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "noise",
-   "confidence": 0.35,
-   "reason": "Only fuel price-hold notices; no gas tariff or UFG mechanism",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65912",
-    "https://mettisglobal.news/Petrol-steady-at-Rs305-diesel-at-Rs314-65911",
-    "https://www.dawn.com/news/2054376/govt-keeps-petrol-diesel-rates-unchanged",
-    "https://propakistani.pk/2026/12/28/fuel-prices-stable-after-long-weekend/"
-   ]
-  },
-  "Islamic Banking": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "correlated",
-   "confidence": 0.3,
-   "reason": "Routine SBP OMO injection, M2 and credit data; no policy change",
-   "text_depth": "full",
-   "sources": [
-    "https://mettisglobal.news/Private-sector-credit-rises-Rs815bn-WoW-to-Rs12tr-65919",
-    "https://mettisglobal.news/M2-falls-by-Rs205bn-in-a-week-65917",
-    "https://mettisglobal.news/SBPs-net-FX-purchases-rise-to-759m-in-September-65913",
-    "https://mettisglobal.news/Panther-Tyres-issues-Rs3bn-shortterm-Sukuk-65907",
-    "https://mettisglobal.news/How-did-Pakistans-economy-survive-2026-65906",
-    "https://mettisglobal.news/OMO-Result-SBP-injects-Rs13tr-65905"
    ]
   },
   "Fertilizer": {
@@ -238,12 +197,13 @@
    "horizon": "multi_session",
    "causality": "correlated",
    "confidence": 0.3,
-   "reason": "Unlisted MG JW begins Bangladesh exports; positive sentiment, no listed earnings link",
+   "reason": "Unlisted MG JW ships first cars to Bangladesh; no listed earnings link",
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/FFC-tops-PSXs-Top-25-Companies-list-for-2025-65920",
     "https://www.brecorder.com/news/40455797/psx-buying-at-equities-kse-100-up-400-points",
     "https://www.dawn.com/news/2054462/pakistan-made-mg-vehicles-head-to-bangladesh",
+    "https://propakistani.pk/2026/12/29/mg-ships-pakistan-made-cars-to-bangladesh/",
     "https://mettisglobal.news/PSX-Closing-Bell-A-RedLetter-Blip-65908"
    ]
   },
@@ -273,6 +233,22 @@
     "https://mettisglobal.news/PSX-Closing-Bell-A-RedLetter-Blip-65908"
    ]
   },
+  "Islamic Banking": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "correlated",
+   "confidence": 0.3,
+   "reason": "Routine SBP OMO injection, M2 and credit data; no policy change",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/Private-sector-credit-rises-Rs815bn-WoW-to-Rs12tr-65919",
+    "https://mettisglobal.news/M2-falls-by-Rs205bn-in-a-week-65917",
+    "https://mettisglobal.news/SBPs-net-FX-purchases-rise-to-759m-in-September-65913",
+    "https://mettisglobal.news/Panther-Tyres-issues-Rs3bn-shortterm-Sukuk-65907",
+    "https://mettisglobal.news/How-did-Pakistans-economy-survive-2026-65906",
+    "https://mettisglobal.news/OMO-Result-SBP-injects-Rs13tr-65905"
+   ]
+  },
   "Logistics/Ports": {
    "rating": "neutral",
    "horizon": "single_session",
@@ -299,17 +275,6 @@
     "https://propakistani.pk/2026/12/28/fuel-prices-stable-after-long-weekend/"
    ]
   },
-  "Technology/Telecom Devices": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "noise",
-   "confidence": 0.2,
-   "reason": "Matched story is a fuel price notice; not about the sector",
-   "text_depth": "full",
-   "sources": [
-    "https://propakistani.pk/2026/12/28/fuel-prices-stable-after-long-weekend/"
-   ]
-  },
   "Electrical Goods": {
    "rating": "neutral",
    "horizon": "long_term",
@@ -319,6 +284,56 @@
    "text_depth": "full",
    "sources": [
     "https://www.dawn.com/news/2054526/arab-power-ncd-to-set-up-electronics-home-appliances-assembly-unit-in-faisalabad-following-merger"
+   ]
+  },
+  "Power Generation": {
+   "rating": "positive",
+   "horizon": "multi_session",
+   "causality": "causal",
+   "confidence": 0.65,
+   "reason": "ECC approved Rs129bn circular-debt clearance; improves IPP receivables and liquidity",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65912",
+    "https://propakistani.pk/2026/12/29/govt-to-announce-rs-7-per-unit-electricity-tariff-cut-for-industries-today/",
+    "https://mettisglobal.news/ECC-approves-Rs129bn-for-circular-debt-Rs15bn-for-digital-learning-65910",
+    "https://www.dawn.com/news/2054370/ecc-approves-rs129bn-grant-to-clear-power-sector-circular-debt-rs15bn-to-promote-digital-learning"
+   ]
+  },
+  "Gas Distribution": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
+   "confidence": 0.35,
+   "reason": "Only fuel price-hold notices; no gas tariff or UFG mechanism",
+   "text_depth": "full",
+   "sources": [
+    "https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65912",
+    "https://mettisglobal.news/Petrol-steady-at-Rs305-diesel-at-Rs314-65911",
+    "https://www.dawn.com/news/2054376/govt-keeps-petrol-diesel-rates-unchanged",
+    "https://propakistani.pk/2026/12/28/fuel-prices-stable-after-long-weekend/"
+   ]
+  },
+  "Real Estate": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
+   "confidence": 0.3,
+   "reason": "Small CDA road project progress; immaterial to sector",
+   "text_depth": "full",
+   "sources": [
+    "https://www.brecorder.com/news/40455715/over-67pc-work-on-islamabad-expressway-road-completed"
+   ]
+  },
+  "Technology/Telecom Devices": {
+   "rating": "neutral",
+   "horizon": "single_session",
+   "causality": "noise",
+   "confidence": 0.2,
+   "reason": "Matched story is a fuel price notice; not about the sector",
+   "text_depth": "full",
+   "sources": [
+    "https://propakistani.pk/2026/12/28/fuel-prices-stable-after-long-weekend/"
    ]
   },
   "Tyre Manufacturing": {
@@ -341,17 +356,6 @@
    "text_depth": "full",
    "sources": [
     "https://mettisglobal.news/Bawany-Airs-sugar-unit-to-start-crushing-on-January-10-65901"
-   ]
-  },
-  "Real Estate": {
-   "rating": "neutral",
-   "horizon": "single_session",
-   "causality": "noise",
-   "confidence": 0.3,
-   "reason": "Small CDA road project progress; immaterial to sector",
-   "text_depth": "full",
-   "sources": [
-    "https://www.brecorder.com/news/40455715/over-67pc-work-on-islamabad-expressway-road-completed"
    ]
   }
  }
